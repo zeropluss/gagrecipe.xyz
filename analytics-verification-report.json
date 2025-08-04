@@ -1,0 +1,193 @@
+{
+  "timestamp": "2025/8/4 19:29:58",
+  "expectedTrackingId": "G-8CL2LCLZEP",
+  "summary": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "pages": [
+      {
+        "fileName": "index.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "Google tag注释": true,
+          "gtag.js脚本": true,
+          "跟踪ID配置": true,
+          "dataLayer初始化": true,
+          "gtag函数定义": true,
+          "gtag时间戳": true,
+          "gtag配置": true,
+          "Plausible Analytics": true
+        }
+      },
+      {
+        "fileName": "privacy.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "Google tag注释": true,
+          "gtag.js脚本": true,
+          "跟踪ID配置": true,
+          "dataLayer初始化": true,
+          "gtag函数定义": true,
+          "gtag时间戳": true,
+          "gtag配置": true,
+          "Plausible Analytics": true
+        }
+      },
+      {
+        "fileName": "terms.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "Google tag注释": true,
+          "gtag.js脚本": true,
+          "跟踪ID配置": true,
+          "dataLayer初始化": true,
+          "gtag函数定义": true,
+          "gtag时间戳": true,
+          "gtag配置": true,
+          "Plausible Analytics": true
+        }
+      },
+      {
+        "fileName": "test.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "Google tag注释": true,
+          "gtag.js脚本": true,
+          "跟踪ID配置": true,
+          "dataLayer初始化": true,
+          "gtag函数定义": true,
+          "gtag时间戳": true,
+          "gtag配置": true,
+          "Plausible Analytics": true
+        }
+      },
+      {
+        "fileName": "link-test.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "Google tag注释": true,
+          "gtag.js脚本": true,
+          "跟踪ID配置": true,
+          "dataLayer初始化": true,
+          "gtag函数定义": true,
+          "gtag时间戳": true,
+          "gtag配置": true,
+          "Plausible Analytics": true
+        }
+      },
+      {
+        "fileName": "image-test.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "Google tag注释": true,
+          "gtag.js脚本": true,
+          "跟踪ID配置": true,
+          "dataLayer初始化": true,
+          "gtag函数定义": true,
+          "gtag时间戳": true,
+          "gtag配置": true,
+          "Plausible Analytics": true
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "fileName": "index.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "Google tag注释": true,
+        "gtag.js脚本": true,
+        "跟踪ID配置": true,
+        "dataLayer初始化": true,
+        "gtag函数定义": true,
+        "gtag时间戳": true,
+        "gtag配置": true,
+        "Plausible Analytics": true
+      }
+    },
+    {
+      "fileName": "privacy.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "Google tag注释": true,
+        "gtag.js脚本": true,
+        "跟踪ID配置": true,
+        "dataLayer初始化": true,
+        "gtag函数定义": true,
+        "gtag时间戳": true,
+        "gtag配置": true,
+        "Plausible Analytics": true
+      }
+    },
+    {
+      "fileName": "terms.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "Google tag注释": true,
+        "gtag.js脚本": true,
+        "跟踪ID配置": true,
+        "dataLayer初始化": true,
+        "gtag函数定义": true,
+        "gtag时间戳": true,
+        "gtag配置": true,
+        "Plausible Analytics": true
+      }
+    },
+    {
+      "fileName": "test.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "Google tag注释": true,
+        "gtag.js脚本": true,
+        "跟踪ID配置": true,
+        "dataLayer初始化": true,
+        "gtag函数定义": true,
+        "gtag时间戳": true,
+        "gtag配置": true,
+        "Plausible Analytics": true
+      }
+    },
+    {
+      "fileName": "link-test.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "Google tag注释": true,
+        "gtag.js脚本": true,
+        "跟踪ID配置": true,
+        "dataLayer初始化": true,
+        "gtag函数定义": true,
+        "gtag时间戳": true,
+        "gtag配置": true,
+        "Plausible Analytics": true
+      }
+    },
+    {
+      "fileName": "image-test.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "Google tag注释": true,
+        "gtag.js脚本": true,
+        "跟踪ID配置": true,
+        "dataLayer初始化": true,
+        "gtag函数定义": true,
+        "gtag时间戳": true,
+        "gtag配置": true,
+        "Plausible Analytics": true
+      }
+    }
+  ]
+}
