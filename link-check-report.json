@@ -1,0 +1,192 @@
+{
+  "timestamp": "2025-08-04T08:16:49.296Z",
+  "summary": {
+    "total": 30,
+    "success": 30,
+    "error": 0,
+    "warning": 0,
+    "successRate": "100.0%"
+  },
+  "details": [
+    {
+      "type": "directory",
+      "name": "assets",
+      "status": "checked",
+      "message": "目录结构检查"
+    },
+    {
+      "type": "directory",
+      "name": "assets/js",
+      "status": "checked",
+      "message": "目录结构检查"
+    },
+    {
+      "type": "directory",
+      "name": "assets/css",
+      "status": "checked",
+      "message": "目录结构检查"
+    },
+    {
+      "type": "directory",
+      "name": "api",
+      "status": "checked",
+      "message": "目录结构检查"
+    },
+    {
+      "type": "file",
+      "name": "index.html",
+      "status": "success",
+      "message": "文件存在 (43358 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "test.html",
+      "status": "success",
+      "message": "文件存在 (8473 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "link-test.html",
+      "status": "success",
+      "message": "文件存在 (17997 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "README.md",
+      "status": "success",
+      "message": "文件存在 (6593 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "robots.txt",
+      "status": "success",
+      "message": "文件存在 (1103 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "sitemap.xml",
+      "status": "success",
+      "message": "文件存在 (4592 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "llms.txt",
+      "status": "success",
+      "message": "文件存在 (3970 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "manifest.json",
+      "status": "success",
+      "message": "文件存在 (3122 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "sw.js",
+      "status": "success",
+      "message": "文件存在 (13018 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "favicon.ico",
+      "status": "success",
+      "message": "文件存在 (1649 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "assets/js/main.js",
+      "status": "success",
+      "message": "文件存在 (23243 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "assets/css/components.css",
+      "status": "success",
+      "message": "文件存在 (7927 bytes)"
+    },
+    {
+      "type": "file",
+      "name": "api/recipes.json",
+      "status": "success",
+      "message": "文件存在 (10218 bytes)"
+    },
+    {
+      "type": "anchor",
+      "name": "index.html#hero",
+      "status": "success",
+      "message": "锚点元素存在"
+    },
+    {
+      "type": "anchor",
+      "name": "index.html#chrisp-timer",
+      "status": "success",
+      "message": "锚点元素存在"
+    },
+    {
+      "type": "anchor",
+      "name": "index.html#top-recipes",
+      "status": "success",
+      "message": "锚点元素存在"
+    },
+    {
+      "type": "anchor",
+      "name": "index.html#recipe-finder",
+      "status": "success",
+      "message": "锚点元素存在"
+    },
+    {
+      "type": "anchor",
+      "name": "index.html#recipes",
+      "status": "success",
+      "message": "锚点元素存在"
+    },
+    {
+      "type": "anchor",
+      "name": "index.html#community",
+      "status": "success",
+      "message": "锚点元素存在"
+    },
+    {
+      "type": "content",
+      "name": "DOCTYPE声明",
+      "status": "success",
+      "message": "关键内容检查"
+    },
+    {
+      "type": "content",
+      "name": "Alpine.js",
+      "status": "success",
+      "message": "关键内容检查"
+    },
+    {
+      "type": "content",
+      "name": "Tailwind CSS",
+      "status": "success",
+      "message": "关键内容检查"
+    },
+    {
+      "type": "content",
+      "name": "GAG Recipe标题",
+      "status": "success",
+      "message": "关键内容检查"
+    },
+    {
+      "type": "content",
+      "name": "Chris P计时器",
+      "status": "success",
+      "message": "关键内容检查"
+    },
+    {
+      "type": "content",
+      "name": "食谱查找器",
+      "status": "success",
+      "message": "关键内容检查"
+    },
+    {
+      "type": "content",
+      "name": "Service Worker注册",
+      "status": "success",
+      "message": "关键内容检查"
+    }
+  ]
+}

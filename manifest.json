@@ -1,0 +1,108 @@
+{
+  "name": "GAG Recipe Guide",
+  "short_name": "GAGRecipe",
+  "description": "Complete guide for Grow a Garden cooking recipes in Roblox",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0E0E14",
+  "theme_color": "#7B5CFF",
+  "orientation": "portrait-primary",
+  "categories": ["games", "reference", "utilities"],
+  "lang": "en",
+  "dir": "ltr",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/image/ChatGPT Image Aug 4, 2025, 05_03_11 PM.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/image/ChatGPT Image Aug 4, 2025, 05_03_11 PM.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/image/ChatGPT Image Aug 4, 2025, 05_03_11 PM.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/image/ChatGPT Image Aug 4, 2025, 05_03_11 PM.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/image/ChatGPT Image Aug 4, 2025, 05_03_11 PM.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Chris P Timer",
+      "short_name": "Timer",
+      "description": "Check Chris P's current order and countdown",
+      "url": "/#chrisp-timer",
+      "icons": [
+        {
+          "src": "/icons/timer-96x96.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Recipe Finder",
+      "short_name": "Finder",
+      "description": "Find recipes with your ingredients",
+      "url": "/#recipe-finder",
+      "icons": [
+        {
+          "src": "/icons/search-96x96.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Top Recipes",
+      "short_name": "Top",
+      "description": "View highest profit recipes",
+      "url": "/#top-recipes",
+      "icons": [
+        {
+          "src": "/icons/star-96x96.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop-home.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "GAG Recipe homepage showing recipe search and Chris P timer"
+    },
+    {
+      "src": "/screenshots/mobile-recipes.png",
+      "sizes": "360x640",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Recipe list view on mobile with rarity filtering"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  }
+}

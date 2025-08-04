@@ -1,0 +1,69 @@
+# robots.txt for GAG Recipe Guide
+
+# 常规搜索引擎规则
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /404
+Disallow: /500
+Disallow: /*.json$
+
+# 网站地图
+Sitemap: https://gagrecipe.xyz/sitemap.xml
+
+# AI爬虫特定规则
+User-agent: GPTBot
+Allow: /llms.txt
+Disallow: /
+
+User-agent: anthropic-ai
+Allow: /llms.txt
+Disallow: /
+
+User-agent: Claude-Web
+Allow: /llms.txt
+Disallow: /
+
+User-agent: PerplexityBot
+Allow: /llms.txt
+Disallow: /
+
+User-agent: GoogleOther
+Allow: /llms.txt
+Disallow: /
+
+User-agent: DuckAssistBot
+Allow: /llms.txt
+Disallow: /
+
+User-agent: ChatGPT-User
+Allow: /llms.txt
+Disallow: /
+
+# 允许主要搜索引擎访问
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /404
+Disallow: /500
+Disallow: /*.json$
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /static/
+Disallow: /404
+Disallow: /500
+Disallow: /*.json$
+
+# 社交媒体爬虫
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /

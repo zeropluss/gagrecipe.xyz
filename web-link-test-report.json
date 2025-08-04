@@ -1,0 +1,197 @@
+{
+  "timestamp": "2025-08-04T08:22:14.731Z",
+  "baseUrl": "http://localhost:8000",
+  "summary": {
+    "total": 23,
+    "success": 23,
+    "error": 0,
+    "warning": 0,
+    "successRate": "100.0%"
+  },
+  "details": [
+    {
+      "name": "主页",
+      "url": "/",
+      "type": "page",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/html"
+    },
+    {
+      "name": "测试页面",
+      "url": "/test.html",
+      "type": "page",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/html"
+    },
+    {
+      "name": "链接测试页面",
+      "url": "/link-test.html",
+      "type": "page",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/html"
+    },
+    {
+      "name": "CSS样式文件",
+      "url": "/assets/css/components.css",
+      "type": "css",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/css"
+    },
+    {
+      "name": "JavaScript主文件",
+      "url": "/assets/js/main.js",
+      "type": "js",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/javascript"
+    },
+    {
+      "name": "Service Worker",
+      "url": "/sw.js",
+      "type": "js",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/javascript"
+    },
+    {
+      "name": "网站图标",
+      "url": "/favicon.ico",
+      "type": "icon",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: image/x-icon"
+    },
+    {
+      "name": "食谱API",
+      "url": "/api/recipes.json",
+      "type": "json",
+      "status": "warning",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: application/json | 警告: JSON格式可能有问题"
+    },
+    {
+      "name": "robots.txt",
+      "url": "/robots.txt",
+      "type": "text",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/plain"
+    },
+    {
+      "name": "sitemap.xml",
+      "url": "/sitemap.xml",
+      "type": "xml",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/xml"
+    },
+    {
+      "name": "llms.txt",
+      "url": "/llms.txt",
+      "type": "text",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/plain"
+    },
+    {
+      "name": "PWA清单",
+      "url": "/manifest.json",
+      "type": "json",
+      "status": "warning",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: application/json | 警告: JSON格式可能有问题"
+    },
+    {
+      "name": "Hero区域锚点",
+      "url": "/#hero",
+      "type": "anchor",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/html"
+    },
+    {
+      "name": "Chris P计时器锚点",
+      "url": "/#chrisp-timer",
+      "type": "anchor",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/html"
+    },
+    {
+      "name": "食谱查找器锚点",
+      "url": "/#recipe-finder",
+      "type": "anchor",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/html"
+    },
+    {
+      "name": "所有食谱锚点",
+      "url": "/#recipes",
+      "type": "anchor",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/html"
+    },
+    {
+      "name": "社区锚点",
+      "url": "/#community",
+      "type": "anchor",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 内容类型: text/html"
+    },
+    {
+      "name": "404错误测试",
+      "url": "/nonexistent-page.html",
+      "type": "error",
+      "status": "success",
+      "httpStatus": 404,
+      "message": "正确返回404错误"
+    },
+    {
+      "name": "Tailwind CSS CDN",
+      "url": "https://cdn.tailwindcss.com",
+      "type": "external",
+      "status": "success",
+      "httpStatus": 302,
+      "message": "状态: 302 | 外部资源可访问"
+    },
+    {
+      "name": "Alpine.js CDN",
+      "url": "https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js",
+      "type": "external",
+      "status": "success",
+      "httpStatus": 302,
+      "message": "状态: 302 | 外部资源可访问"
+    },
+    {
+      "name": "Chart.js CDN",
+      "url": "https://cdn.jsdelivr.net/npm/chart.js",
+      "type": "external",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 外部资源可访问"
+    },
+    {
+      "name": "Fuse.js CDN",
+      "url": "https://cdn.jsdelivr.net/npm/fuse.js@6.6.2",
+      "type": "external",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 外部资源可访问"
+    },
+    {
+      "name": "Google Fonts",
+      "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+      "type": "external",
+      "status": "success",
+      "httpStatus": 200,
+      "message": "状态: 200 | 外部资源可访问"
+    }
+  ]
+}

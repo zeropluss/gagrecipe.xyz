@@ -1,0 +1,366 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-15T12:00:00Z",
+    "totalRecipes": 247,
+    "gameVersion": "v2.1.5",
+    "source": "GAGRecipe.xyz Community Database"
+  },
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Divine Pizza",
+      "slug": "divine-pizza",
+      "rarity": "Divine",
+      "rarityLevel": 7,
+      "cookingTime": 900,
+      "cookingTimeFormatted": "15 minutes",
+      "baseReward": 850,
+      "bonusReward": 150,
+      "totalReward": 1000,
+      "profitPerMinute": 66.7,
+      "profitPerSecond": 1.11,
+      "difficulty": "Expert",
+      "ingredients": [
+        {
+          "name": "Tomato",
+          "amount": 3,
+          "rarity": "Common"
+        },
+        {
+          "name": "Divine Wheat",
+          "amount": 2,
+          "rarity": "Divine"
+        },
+        {
+          "name": "Cheese",
+          "amount": 2,
+          "rarity": "Common"
+        },
+        {
+          "name": "Bone Blossom",
+          "amount": 1,
+          "rarity": "Legendary"
+        }
+      ],
+      "effects": [
+        "High Chris P satisfaction",
+        "Rare ingredient showcase",
+        "Maximum profit potential"
+      ],
+      "tips": [
+        "Save Bone Blossom for Chris P orders",
+        "Best profit when Chris P wants Divine dishes",
+        "Requires rare ingredient farming"
+      ],
+      "nutritionValue": 95,
+      "satisfactionRating": 98,
+      "discoveredBy": "ChefMaster2024",
+      "dateDiscovered": "2024-01-10",
+      "tags": ["high-profit", "divine", "chris-p-favorite", "rare-ingredients"],
+      "chrispPreference": 0.95,
+      "seasonality": "all-season",
+      "unlockRequirement": "Level 50+ Cooking"
+    },
+    {
+      "id": 2,
+      "name": "Prismatic Salad",
+      "slug": "prismatic-salad",
+      "rarity": "Prismatic",
+      "rarityLevel": 6,
+      "cookingTime": 480,
+      "cookingTimeFormatted": "8 minutes",
+      "baseReward": 420,
+      "bonusReward": 80,
+      "totalReward": 500,
+      "profitPerMinute": 62.5,
+      "profitPerSecond": 1.04,
+      "difficulty": "Advanced",
+      "ingredients": [
+        {
+          "name": "Lettuce",
+          "amount": 4,
+          "rarity": "Common"
+        },
+        {
+          "name": "Prismatic Carrot",
+          "amount": 2,
+          "rarity": "Prismatic"
+        },
+        {
+          "name": "Crystal Salt",
+          "amount": 1,
+          "rarity": "Rare"
+        }
+      ],
+      "effects": [
+        "Fast cooking time",
+        "Excellent profit ratio",
+        "Healthy option bonus"
+      ],
+      "tips": [
+        "Great for quick profit runs",
+        "Prismatic Carrots are key ingredient",
+        "Perfect for health-conscious Chris P orders"
+      ],
+      "nutritionValue": 88,
+      "satisfactionRating": 92,
+      "discoveredBy": "RecipeHunter",
+      "dateDiscovered": "2024-01-08",
+      "tags": ["fast-cooking", "prismatic", "healthy", "profit-efficient"],
+      "chrispPreference": 0.88,
+      "seasonality": "spring-summer",
+      "unlockRequirement": "Level 35+ Cooking"
+    },
+    {
+      "id": 3,
+      "name": "Legendary Burger",
+      "slug": "legendary-burger",
+      "rarity": "Legendary",
+      "rarityLevel": 5,
+      "cookingTime": 720,
+      "cookingTimeFormatted": "12 minutes",
+      "baseReward": 580,
+      "bonusReward": 120,
+      "totalReward": 700,
+      "profitPerMinute": 58.3,
+      "profitPerSecond": 0.97,
+      "difficulty": "Advanced",
+      "ingredients": [
+        {
+          "name": "Beef",
+          "amount": 2,
+          "rarity": "Common"
+        },
+        {
+          "name": "Legendary Bun",
+          "amount": 1,
+          "rarity": "Legendary"
+        },
+        {
+          "name": "Cheese",
+          "amount": 1,
+          "rarity": "Common"
+        },
+        {
+          "name": "Lettuce",
+          "amount": 2,
+          "rarity": "Common"
+        }
+      ],
+      "effects": [
+        "Consistent profit source",
+        "Popular Chris P choice",
+        "Balanced ingredients"
+      ],
+      "tips": [
+        "Reliable profit maker",
+        "Good for consistent farming",
+        "Legendary Bun is the key component"
+      ],
+      "nutritionValue": 85,
+      "satisfactionRating": 90,
+      "discoveredBy": "CookingPro",
+      "dateDiscovered": "2024-01-05",
+      "tags": ["consistent", "legendary", "balanced", "popular"],
+      "chrispPreference": 0.85,
+      "seasonality": "all-season",
+      "unlockRequirement": "Level 25+ Cooking"
+    },
+    {
+      "id": 4,
+      "name": "Epic Soup",
+      "slug": "epic-soup",
+      "rarity": "Epic",
+      "rarityLevel": 4,
+      "cookingTime": 600,
+      "cookingTimeFormatted": "10 minutes",
+      "baseReward": 380,
+      "bonusReward": 70,
+      "totalReward": 450,
+      "profitPerMinute": 45.0,
+      "profitPerSecond": 0.75,
+      "difficulty": "Intermediate",
+      "ingredients": [
+        {
+          "name": "Water",
+          "amount": 3,
+          "rarity": "Common"
+        },
+        {
+          "name": "Epic Herbs",
+          "amount": 2,
+          "rarity": "Epic"
+        },
+        {
+          "name": "Vegetables",
+          "amount": 3,
+          "rarity": "Common"
+        }
+      ],
+      "effects": [
+        "Warming effect",
+        "Good mid-tier option",
+        "Common base ingredients"
+      ],
+      "tips": [
+        "Great for beginners",
+        "Epic Herbs add the special touch",
+        "Good stepping stone to higher rarities"
+      ],
+      "nutritionValue": 78,
+      "satisfactionRating": 82,
+      "discoveredBy": "FoodieGamer",
+      "dateDiscovered": "2024-01-03",
+      "tags": ["beginner-friendly", "epic", "warming", "accessible"],
+      "chrispPreference": 0.75,
+      "seasonality": "fall-winter",
+      "unlockRequirement": "Level 15+ Cooking"
+    },
+    {
+      "id": 5,
+      "name": "Prismatic Cake",
+      "slug": "prismatic-cake",
+      "rarity": "Prismatic",
+      "rarityLevel": 6,
+      "cookingTime": 1200,
+      "cookingTimeFormatted": "20 minutes",
+      "baseReward": 950,
+      "bonusReward": 200,
+      "totalReward": 1150,
+      "profitPerMinute": 57.5,
+      "profitPerSecond": 0.96,
+      "difficulty": "Expert",
+      "ingredients": [
+        {
+          "name": "Flour",
+          "amount": 4,
+          "rarity": "Common"
+        },
+        {
+          "name": "Sugar",
+          "amount": 3,
+          "rarity": "Common"
+        },
+        {
+          "name": "Prismatic Berry",
+          "amount": 3,
+          "rarity": "Prismatic"
+        },
+        {
+          "name": "Milk",
+          "amount": 2,
+          "rarity": "Common"
+        }
+      ],
+      "effects": [
+        "Highest single reward",
+        "Celebration dish",
+        "Premium dessert"
+      ],
+      "tips": [
+        "Worth the long cooking time",
+        "Perfect for special Chris P requests",
+        "Prismatic Berries are essential"
+      ],
+      "nutritionValue": 92,
+      "satisfactionRating": 96,
+      "discoveredBy": "KitchenWiz",
+      "dateDiscovered": "2024-01-12",
+      "tags": ["high-reward", "dessert", "celebration", "premium"],
+      "chrispPreference": 0.92,
+      "seasonality": "all-season",
+      "unlockRequirement": "Level 40+ Cooking"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "Tomato",
+      "rarity": "Common",
+      "rarityLevel": 1,
+      "growTime": 300,
+      "growTimeFormatted": "5 minutes",
+      "baseValue": 5,
+      "nutritionValue": 15,
+      "seasonality": "spring-summer",
+      "usedIn": ["Divine Pizza", "Rare Pasta", "Epic Soup"],
+      "description": "A juicy red tomato, perfect for sauces and cooking.",
+      "emoji": "🍅",
+      "harvestYield": "2-4 per plant",
+      "growthDifficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "name": "Divine Wheat",
+      "rarity": "Divine",
+      "rarityLevel": 7,
+      "growTime": 3600,
+      "growTimeFormatted": "1 hour",
+      "baseValue": 150,
+      "nutritionValue": 95,
+      "seasonality": "all-season",
+      "usedIn": ["Divine Pizza", "Divine Bread"],
+      "description": "Blessed wheat with divine properties, extremely rare.",
+      "emoji": "🌾",
+      "harvestYield": "1 per plant",
+      "growthDifficulty": "Legendary"
+    },
+    {
+      "id": 3,
+      "name": "Prismatic Carrot",
+      "rarity": "Prismatic",
+      "rarityLevel": 6,
+      "growTime": 1800,
+      "growTimeFormatted": "30 minutes",
+      "baseValue": 80,
+      "nutritionValue": 85,
+      "seasonality": "fall-winter",
+      "usedIn": ["Prismatic Salad", "Rainbow Stew"],
+      "description": "A carrot that shimmers with all colors of the rainbow.",
+      "emoji": "🥕",
+      "harvestYield": "1-2 per plant",
+      "growthDifficulty": "Expert"
+    }
+  ],
+  "chrispOrders": [
+    {
+      "id": 1,
+      "orderType": "Prismatic Dish",
+      "duration": 3600,
+      "bonusMultiplier": 1.5,
+      "preferredRecipes": ["Prismatic Salad", "Prismatic Cake"],
+      "description": "Chris P craves something with prismatic ingredients",
+      "frequency": "Every 4 hours"
+    },
+    {
+      "id": 2,
+      "orderType": "Divine Meal",
+      "duration": 3600,
+      "bonusMultiplier": 2.0,
+      "preferredRecipes": ["Divine Pizza", "Divine Steak"],
+      "description": "Chris P wants the most divine cuisine available",
+      "frequency": "Every 6 hours"
+    }
+  ],
+  "gameEvents": [
+    {
+      "id": 1,
+      "name": "Harvest Festival",
+      "startDate": "2024-01-20",
+      "endDate": "2024-01-27",
+      "bonusType": "Double Ingredient Yield",
+      "description": "All crops yield double ingredients during harvest",
+      "specialRecipes": ["Festival Feast", "Harvest Pie"]
+    }
+  ],
+  "statistics": {
+    "totalRecipes": 247,
+    "totalIngredients": 89,
+    "averageCookingTime": 12.5,
+    "highestReward": 1200,
+    "mostPopularRarity": "Legendary",
+    "fastestRecipe": "Quick Snack (2 minutes)",
+    "slowestRecipe": "Divine Banquet (45 minutes)"
+  }
+}

@@ -1,0 +1,35 @@
+# GAG Recipe Guide
+
+> GAG Recipe Guide is the ultimate resource for Grow a Garden (Roblox game) cooking recipes, providing comprehensive guides, Chris P. Bacon order tracking, ingredient calculators, and community-driven recipe sharing to help players maximize their gaming rewards and cooking efficiency.
+
+GAG Recipe Guide serves as an essential external tool for Roblox's "Grow a Garden" game players. Our platform focuses on helping players optimize their cooking strategies, track time-sensitive opportunities like Chris P. Bacon orders, and discover the most profitable recipe combinations. We maintain real-time recipe databases, provide ingredient reverse-lookup tools, and foster a community where players can share newly discovered recipes and cooking strategies.
+
+## Core Features
+- [Recipe Database](https://gagrecipe.xyz/#recipes): Complete collection of GAG cooking recipes with rarity classifications (Common, Uncommon, Rare, Epic, Legendary, Prismatic, Divine)
+- [Chris P. Bacon Timer](https://gagrecipe.xyz/#chrisp-timer): Real-time countdown timer for optimal reward timing and order tracking
+- [Recipe Finder](https://gagrecipe.xyz/#recipe-finder): Reverse ingredient lookup tool to find optimal recipes based on available ingredients
+- [Community Submissions](https://gagrecipe.xyz/#community): Platform for players to submit and share newly discovered recipes
+
+## Game Strategy Resources
+- [Top Profitable Recipes](https://gagrecipe.xyz/#top-recipes): Recipes sorted by profit-per-minute for maximum efficiency
+- [Ingredient Guide](https://gagrecipe.xyz/ingredients): Comprehensive ingredient database with growing tips and rarity information
+- [Cooking Optimization](https://gagrecipe.xyz/tools): Tools for calculating optimal cooking sequences and reward maximization
+
+## Community Features
+- [Recipe Submission](https://gagrecipe.xyz/#community): Form for contributing new recipe discoveries
+- [Top Contributors](https://gagrecipe.xyz/#community): Leaderboard of community members with most recipe contributions
+- [Discussion Forum](https://gagrecipe.xyz/community): Community discussions about game updates and strategies
+
+## Game Information
+- [About Grow a Garden](https://gagrecipe.xyz/#about): Information about the Roblox game and how to get started
+- [Game Updates](https://gagrecipe.xyz/news): Latest news about game patches and new recipe releases
+- [FAQ](https://gagrecipe.xyz/faq): Frequently asked questions about cooking mechanics and recipe strategies
+
+## Legal
+- [Privacy Policy](https://gagrecipe.xyz/privacy.html): How we handle user data and privacy
+- [Terms of Service](https://gagrecipe.xyz/terms.html): Terms and conditions for using our platform
+
+## Optional
+- [API Documentation](https://gagrecipe.xyz/api): JSON API endpoints for developers wanting to integrate recipe data
+- [Mobile App](https://gagrecipe.xyz/mobile): Information about our progressive web app features
+- [Advanced Strategies](https://gagrecipe.xyz/advanced): In-depth guides for experienced players
