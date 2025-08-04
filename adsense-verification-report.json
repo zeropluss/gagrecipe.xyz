@@ -1,0 +1,169 @@
+{
+  "timestamp": "2025/8/4 19:56:36",
+  "expectedClientId": "ca-pub-6762879731814955",
+  "summary": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "pages": [
+      {
+        "fileName": "index.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "AdSense脚本URL": true,
+          "发布商ID": true,
+          "crossorigin属性": true,
+          "async属性": true,
+          "Google AdSense注释": true,
+          "代码位置": true
+        }
+      },
+      {
+        "fileName": "privacy.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "AdSense脚本URL": true,
+          "发布商ID": true,
+          "crossorigin属性": true,
+          "async属性": true,
+          "Google AdSense注释": true,
+          "代码位置": true
+        }
+      },
+      {
+        "fileName": "terms.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "AdSense脚本URL": true,
+          "发布商ID": true,
+          "crossorigin属性": true,
+          "async属性": true,
+          "Google AdSense注释": true,
+          "代码位置": true
+        }
+      },
+      {
+        "fileName": "test.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "AdSense脚本URL": true,
+          "发布商ID": true,
+          "crossorigin属性": true,
+          "async属性": true,
+          "Google AdSense注释": true,
+          "代码位置": true
+        }
+      },
+      {
+        "fileName": "link-test.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "AdSense脚本URL": true,
+          "发布商ID": true,
+          "crossorigin属性": true,
+          "async属性": true,
+          "Google AdSense注释": true,
+          "代码位置": true
+        }
+      },
+      {
+        "fileName": "image-test.html",
+        "passed": true,
+        "issues": [],
+        "checks": {
+          "AdSense脚本URL": true,
+          "发布商ID": true,
+          "crossorigin属性": true,
+          "async属性": true,
+          "Google AdSense注释": true,
+          "代码位置": true
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "fileName": "index.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "AdSense脚本URL": true,
+        "发布商ID": true,
+        "crossorigin属性": true,
+        "async属性": true,
+        "Google AdSense注释": true,
+        "代码位置": true
+      }
+    },
+    {
+      "fileName": "privacy.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "AdSense脚本URL": true,
+        "发布商ID": true,
+        "crossorigin属性": true,
+        "async属性": true,
+        "Google AdSense注释": true,
+        "代码位置": true
+      }
+    },
+    {
+      "fileName": "terms.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "AdSense脚本URL": true,
+        "发布商ID": true,
+        "crossorigin属性": true,
+        "async属性": true,
+        "Google AdSense注释": true,
+        "代码位置": true
+      }
+    },
+    {
+      "fileName": "test.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "AdSense脚本URL": true,
+        "发布商ID": true,
+        "crossorigin属性": true,
+        "async属性": true,
+        "Google AdSense注释": true,
+        "代码位置": true
+      }
+    },
+    {
+      "fileName": "link-test.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "AdSense脚本URL": true,
+        "发布商ID": true,
+        "crossorigin属性": true,
+        "async属性": true,
+        "Google AdSense注释": true,
+        "代码位置": true
+      }
+    },
+    {
+      "fileName": "image-test.html",
+      "passed": true,
+      "issues": [],
+      "checks": {
+        "AdSense脚本URL": true,
+        "发布商ID": true,
+        "crossorigin属性": true,
+        "async属性": true,
+        "Google AdSense注释": true,
+        "代码位置": true
+      }
+    }
+  ]
+}
