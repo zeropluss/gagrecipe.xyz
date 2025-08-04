@@ -1,0 +1,521 @@
+{
+  "timestamp": "2025/8/4 19:15:06",
+  "baseUrl": "http://localhost:8000",
+  "summary": {
+    "total": 27,
+    "passed": 27,
+    "failed": 0,
+    "warnings": 0,
+    "tests": [
+      {
+        "url": "http://localhost:8000",
+        "description": "服务器根路径",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 16,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/",
+        "description": "主页",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/privacy.html",
+        "description": "隐私政策页面",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/terms.html",
+        "description": "服务条款页面",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/test.html",
+        "description": "测试页面",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/link-test.html",
+        "description": "链接测试页面",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/assets/js/main.js",
+        "description": "JavaScript主文件",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/javascript"
+      },
+      {
+        "url": "http://localhost:8000/assets/css/components.css",
+        "description": "CSS样式文件",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/css"
+      },
+      {
+        "url": "http://localhost:8000/favicon.ico",
+        "description": "网站图标",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "image/x-icon"
+      },
+      {
+        "url": "http://localhost:8000/favicon.png",
+        "description": "PNG图标",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 15,
+        "contentType": "image/png"
+      },
+      {
+        "url": "http://localhost:8000/sw.js",
+        "description": "Service Worker",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 4,
+        "contentType": "text/javascript"
+      },
+      {
+        "url": "http://localhost:8000/manifest.json",
+        "description": "PWA清单",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "application/json"
+      },
+      {
+        "url": "http://localhost:8000/api/recipes.json",
+        "description": "食谱API数据",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "application/json"
+      },
+      {
+        "url": "http://localhost:8000/robots.txt",
+        "description": "robots.txt",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/plain"
+      },
+      {
+        "url": "http://localhost:8000/sitemap.xml",
+        "description": "网站地图",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/xml"
+      },
+      {
+        "url": "http://localhost:8000/llms.txt",
+        "description": "LLM指南文件",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/plain"
+      },
+      {
+        "url": "http://localhost:8000/#hero",
+        "description": "Hero区域锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#chrisp-timer",
+        "description": "Chris P计时器锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#top-recipes",
+        "description": "热门食谱锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#recipe-finder",
+        "description": "食谱查找器锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 1,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#recipes",
+        "description": "所有食谱锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 1,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#community",
+        "description": "社区锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/image/ChatGPT%20Image%20Aug%204,%202025,%2005_03_11%20PM.png",
+        "description": "网站Logo图片",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "image/png"
+      },
+      {
+        "url": "http://localhost:8000/image/%E4%B8%8B%E8%BD%BD.jpg",
+        "description": "装饰图片1",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "image/jpeg"
+      },
+      {
+        "url": "http://localhost:8000/image/%E4%B8%8B%E8%BD%BD%20(1).jpg",
+        "description": "装饰图片2",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "image/jpeg"
+      },
+      {
+        "url": "http://localhost:8000/image/%E4%B8%8B%E8%BD%BD%20(2).jpg",
+        "description": "装饰图片3",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "image/jpeg"
+      },
+      {
+        "url": "http://localhost:8000/nonexistent-page.html",
+        "description": "404错误测试",
+        "statusCode": 404,
+        "expectedStatus": 404,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/html;charset=utf-8"
+      }
+    ]
+  },
+  "categories": {
+    "页面": [
+      {
+        "url": "http://localhost:8000/",
+        "description": "主页",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/privacy.html",
+        "description": "隐私政策页面",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/terms.html",
+        "description": "服务条款页面",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/test.html",
+        "description": "测试页面",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/link-test.html",
+        "description": "链接测试页面",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/nonexistent-page.html",
+        "description": "404错误测试",
+        "statusCode": 404,
+        "expectedStatus": 404,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/html;charset=utf-8"
+      }
+    ],
+    "资源文件": [
+      {
+        "url": "http://localhost:8000/assets/js/main.js",
+        "description": "JavaScript主文件",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/javascript"
+      },
+      {
+        "url": "http://localhost:8000/assets/css/components.css",
+        "description": "CSS样式文件",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/css"
+      },
+      {
+        "url": "http://localhost:8000/favicon.ico",
+        "description": "网站图标",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "image/x-icon"
+      },
+      {
+        "url": "http://localhost:8000/favicon.png",
+        "description": "PNG图标",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 15,
+        "contentType": "image/png"
+      },
+      {
+        "url": "http://localhost:8000/sw.js",
+        "description": "Service Worker",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 4,
+        "contentType": "text/javascript"
+      },
+      {
+        "url": "http://localhost:8000/manifest.json",
+        "description": "PWA清单",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "application/json"
+      }
+    ],
+    "数据文件": [
+      {
+        "url": "http://localhost:8000/manifest.json",
+        "description": "PWA清单",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "application/json"
+      },
+      {
+        "url": "http://localhost:8000/api/recipes.json",
+        "description": "食谱API数据",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "application/json"
+      },
+      {
+        "url": "http://localhost:8000/robots.txt",
+        "description": "robots.txt",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/plain"
+      },
+      {
+        "url": "http://localhost:8000/sitemap.xml",
+        "description": "网站地图",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/xml"
+      },
+      {
+        "url": "http://localhost:8000/llms.txt",
+        "description": "LLM指南文件",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/plain"
+      }
+    ],
+    "锚点链接": [
+      {
+        "url": "http://localhost:8000/#hero",
+        "description": "Hero区域锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#chrisp-timer",
+        "description": "Chris P计时器锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#top-recipes",
+        "description": "热门食谱锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#recipe-finder",
+        "description": "食谱查找器锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 1,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#recipes",
+        "description": "所有食谱锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 1,
+        "contentType": "text/html"
+      },
+      {
+        "url": "http://localhost:8000/#community",
+        "description": "社区锚点",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "text/html"
+      }
+    ],
+    "图片文件": [
+      {
+        "url": "http://localhost:8000/image/ChatGPT%20Image%20Aug%204,%202025,%2005_03_11%20PM.png",
+        "description": "网站Logo图片",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "image/png"
+      },
+      {
+        "url": "http://localhost:8000/image/%E4%B8%8B%E8%BD%BD.jpg",
+        "description": "装饰图片1",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "image/jpeg"
+      },
+      {
+        "url": "http://localhost:8000/image/%E4%B8%8B%E8%BD%BD%20(1).jpg",
+        "description": "装饰图片2",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 2,
+        "contentType": "image/jpeg"
+      },
+      {
+        "url": "http://localhost:8000/image/%E4%B8%8B%E8%BD%BD%20(2).jpg",
+        "description": "装饰图片3",
+        "statusCode": 200,
+        "expectedStatus": 200,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "image/jpeg"
+      }
+    ],
+    "错误测试": [
+      {
+        "url": "http://localhost:8000/nonexistent-page.html",
+        "description": "404错误测试",
+        "statusCode": 404,
+        "expectedStatus": 404,
+        "success": true,
+        "responseTime": 3,
+        "contentType": "text/html;charset=utf-8"
+      }
+    ]
+  }
+}

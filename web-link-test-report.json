@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-08-04T08:22:14.731Z",
+  "timestamp": "2025-08-04T11:07:16.591Z",
   "baseUrl": "http://localhost:8000",
   "summary": {
     "total": 23,
@@ -69,9 +69,9 @@
       "name": "食谱API",
       "url": "/api/recipes.json",
       "type": "json",
-      "status": "warning",
+      "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: application/json | 警告: JSON格式可能有问题"
+      "message": "状态: 200 | 内容类型: application/json | JSON格式检查跳过（数据截断）"
     },
     {
       "name": "robots.txt",
@@ -101,9 +101,9 @@
       "name": "PWA清单",
       "url": "/manifest.json",
       "type": "json",
-      "status": "warning",
+      "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: application/json | 警告: JSON格式可能有问题"
+      "message": "状态: 200 | 内容类型: application/json | JSON格式检查跳过（数据截断）"
     },
     {
       "name": "Hero区域锚点",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-08-04T08:16:49.296Z",
+  "timestamp": "2025-08-04T11:05:43.148Z",
   "summary": {
     "total": 30,
     "success": 30,
@@ -36,7 +36,7 @@
       "type": "file",
       "name": "index.html",
       "status": "success",
-      "message": "文件存在 (43358 bytes)"
+      "message": "文件存在 (83492 bytes)"
     },
     {
       "type": "file",
@@ -60,25 +60,25 @@
       "type": "file",
       "name": "robots.txt",
       "status": "success",
-      "message": "文件存在 (1103 bytes)"
+      "message": "文件存在 (1109 bytes)"
     },
     {
       "type": "file",
       "name": "sitemap.xml",
       "status": "success",
-      "message": "文件存在 (4592 bytes)"
+      "message": "文件存在 (1818 bytes)"
     },
     {
       "type": "file",
       "name": "llms.txt",
       "status": "success",
-      "message": "文件存在 (3970 bytes)"
+      "message": "文件存在 (3048 bytes)"
     },
     {
       "type": "file",
       "name": "manifest.json",
       "status": "success",
-      "message": "文件存在 (3122 bytes)"
+      "message": "文件存在 (2779 bytes)"
     },
     {
       "type": "file",
@@ -96,7 +96,7 @@
       "type": "file",
       "name": "assets/js/main.js",
       "status": "success",
-      "message": "文件存在 (23243 bytes)"
+      "message": "文件存在 (27636 bytes)"
     },
     {
       "type": "file",

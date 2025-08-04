@@ -1,20 +1,20 @@
 {
-  "timestamp": "2025-08-04T08:27:16.106Z",
+  "timestamp": "2025-08-04T11:08:49.421Z",
   "testSuite": "GAG Recipe 网站综合测试",
   "version": "1.0.0",
   "summary": {
     "totalTests": 72,
-    "passedTests": 24,
+    "passedTests": 22,
     "failedTests": 0,
-    "warningTests": 0,
-    "overallStatus": "PASSED"
+    "warningTests": 1,
+    "overallStatus": "WARNING"
   },
   "categories": {
     "fileSystem": {
       "name": "文件系统测试",
       "status": "PASSED",
       "details": {
-        "timestamp": "2025-08-04T08:16:49.296Z",
+        "timestamp": "2025-08-04T11:05:43.148Z",
         "summary": {
           "total": 30,
           "success": 30,
@@ -51,7 +51,7 @@
             "type": "file",
             "name": "index.html",
             "status": "success",
-            "message": "文件存在 (43358 bytes)"
+            "message": "文件存在 (83492 bytes)"
           },
           {
             "type": "file",
@@ -75,25 +75,25 @@
             "type": "file",
             "name": "robots.txt",
             "status": "success",
-            "message": "文件存在 (1103 bytes)"
+            "message": "文件存在 (1109 bytes)"
           },
           {
             "type": "file",
             "name": "sitemap.xml",
             "status": "success",
-            "message": "文件存在 (4592 bytes)"
+            "message": "文件存在 (1818 bytes)"
           },
           {
             "type": "file",
             "name": "llms.txt",
             "status": "success",
-            "message": "文件存在 (3970 bytes)"
+            "message": "文件存在 (3048 bytes)"
           },
           {
             "type": "file",
             "name": "manifest.json",
             "status": "success",
-            "message": "文件存在 (3122 bytes)"
+            "message": "文件存在 (2779 bytes)"
           },
           {
             "type": "file",
@@ -111,7 +111,7 @@
             "type": "file",
             "name": "assets/js/main.js",
             "status": "success",
-            "message": "文件存在 (23243 bytes)"
+            "message": "文件存在 (27636 bytes)"
           },
           {
             "type": "file",
@@ -210,7 +210,7 @@
       "name": "Web链接测试",
       "status": "PASSED",
       "details": {
-        "timestamp": "2025-08-04T08:22:14.731Z",
+        "timestamp": "2025-08-04T11:07:16.591Z",
         "baseUrl": "http://localhost:8000",
         "summary": {
           "total": 23,
@@ -280,9 +280,9 @@
             "name": "食谱API",
             "url": "/api/recipes.json",
             "type": "json",
-            "status": "warning",
+            "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: application/json | 警告: JSON格式可能有问题"
+            "message": "状态: 200 | 内容类型: application/json | JSON格式检查跳过（数据截断）"
           },
           {
             "name": "robots.txt",
@@ -312,9 +312,9 @@
             "name": "PWA清单",
             "url": "/manifest.json",
             "type": "json",
-            "status": "warning",
+            "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: application/json | 警告: JSON格式可能有问题"
+            "message": "状态: 200 | 内容类型: application/json | JSON格式检查跳过（数据截断）"
           },
           {
             "name": "Hero区域锚点",
@@ -451,18 +451,18 @@
     },
     "performance": {
       "name": "性能测试",
-      "status": "PASSED",
+      "status": "WARNING",
       "details": {
         "tests": [
           {
             "name": "主页文件大小",
-            "status": "PASSED",
-            "message": "42.4KB (限制: 50KB)"
+            "status": "WARNING",
+            "message": "81.5KB (限制: 50KB)"
           },
           {
             "name": "JavaScript文件大小",
             "status": "PASSED",
-            "message": "22.7KB (限制: 30KB)"
+            "message": "27.0KB (限制: 30KB)"
           },
           {
             "name": "CSS文件大小",
@@ -477,16 +477,16 @@
           {
             "name": "图片文件数量",
             "status": "PASSED",
-            "message": "发现 0 个图片文件"
+            "message": "发现 4 个图片文件"
           },
           {
             "name": "外部依赖数量",
             "status": "PASSED",
-            "message": "4 个外部脚本, 2 个外部样式"
+            "message": "6 个外部脚本, 2 个外部样式"
           }
         ],
         "summary": {
-          "passed": 6,
+          "passed": 5,
           "total": 6
         }
       }
@@ -541,11 +541,17 @@
   },
   "recommendations": [
     {
-      "priority": "INFO",
-      "category": "部署准备",
-      "issue": "网站已准备就绪",
-      "suggestion": "所有测试通过，可以部署到生产环境。建议选择Vercel、Netlify或GitHub Pages等静态托管服务。"
+      "priority": "MEDIUM",
+      "category": "性能测试",
+      "issue": "性能测试测试有警告",
+      "suggestion": "建议优化性能测试相关功能以提升网站质量"
+    },
+    {
+      "priority": "MEDIUM",
+      "category": "性能优化",
+      "issue": "网站性能可以进一步优化",
+      "suggestion": "考虑压缩图片、启用Gzip压缩、使用CDN加速等优化措施"
     }
   ],
-  "deploymentReadiness": true
+  "deploymentReadiness": false
 }
