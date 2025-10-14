@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - GAG Recipe Guide | Get in Touch</title>
+    <meta name="description" content="Contact GAG Recipe Guide for questions, feedback, or support. We're here to help you master Grow a Garden recipes in Roblox.">
+    <meta name="keywords" content="contact gag recipe, grow a garden support, recipe guide help">
+    <meta name="theme-color" content="#7B5CFF">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact GAG Recipe Guide - We're Here to Help">
+    <meta property="og:description" content="Get in touch with our team for support, feedback, or questions about Grow a Garden recipes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gagrecipe.xyz/contact.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="icon" type="image/png" href="./favicon.png">
+    
+    <!-- Analytics Scripts -->
+    <script defer data-domain="gagrecipe.xyz" src="https://click.pageview.click/js/script.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CL2LCLZEP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-8CL2LCLZEP');
+    </script>
+    
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6762879731814955"
+         crossorigin="anonymous"></script>
+    
+    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script src="./assets/js/language-switcher.js" defer></script>
+    
+    <style>
+        body {
+            background: linear-gradient(135deg, #0E0E14 0%, #1A1A22 100%);
+            color: #EAEAF2;
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #7B5CFF 0%, #9F88FF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-bg {
+            background: linear-gradient(135deg, #1E1E27 0%, #2A2A36 100%);
+            border: 1px solid rgba(123, 92, 255, 0.2);
+        }
+        
+        .input-field {
+            background: rgba(30, 30, 39, 0.8);
+            border: 1px solid rgba(123, 92, 255, 0.3);
+            color: #EAEAF2;
+            transition: all 0.3s ease;
+        }
+        
+        .input-field:focus {
+            outline: none;
+            border-color: rgba(123, 92, 255, 0.6);
+            box-shadow: 0 0 0 3px rgba(123, 92, 255, 0.1);
+        }
+        
+        .contact-card {
+            background: rgba(123, 92, 255, 0.1);
+            border: 1px solid rgba(123, 92, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(123, 92, 255, 0.3);
+            border-color: rgba(123, 92, 255, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-gray-900/80 backdrop-blur-md border-b border-purple-500/20">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="/" class="flex items-center space-x-3">
+                    <img src="./favicon.png" alt="GAG Recipe Logo" class="w-10 h-10 rounded-lg">
+                    <span class="text-xl font-bold gradient-text">GAG Recipe Guide</span>
+                </a>
+                <div class="hidden md:flex items-center space-x-6">
+                    <div class="flex items-center space-x-8">
+                        <a href="/" class="text-gray-300 hover:text-purple-400 transition">Home</a>
+                        <a href="/about.html" class="text-gray-300 hover:text-purple-400 transition">About</a>
+                        <a href="/blog/" class="text-gray-300 hover:text-purple-400 transition">Blog</a>
+                        <a href="/contact.html" class="text-purple-400 font-medium">Contact</a>
+                    </div>
+                    <div data-language-switcher></div>
+                </div>
+                <div class="md:hidden" data-language-switcher></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-24 pb-16">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <!-- Hero Section -->
+            <section class="text-center mb-16">
+                <h1 class="text-5xl font-bold mb-6 gradient-text">Get in Touch</h1>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Have questions, feedback, or suggestions? We'd love to hear from you! Our team is here to help you make the most of your Grow a Garden experience.
+                </p>
+            </section>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <section>
+                    <div class="card-bg rounded-2xl p-8">
+                        <h2 class="text-2xl font-bold mb-6 text-purple-400">Send Us a Message</h2>
+                        
+                        <form id="contact-form" class="space-y-6" x-data="{ 
+                            formData: {
+                                name: '',
+                                email: '',
+                                subject: '',
+                                message: ''
+                            },
+                            submitting: false,
+                            submitted: false,
+                            handleSubmit() {
+                                this.submitting = true;
+                                // Simulate form submission
+                                setTimeout(() => {
+                                    this.submitting = false;
+                                    this.submitted = true;
+                                    this.formData = { name: '', email: '', subject: '', message: '' };
+                                }, 2000);
+                            }
+                        }" @submit.prevent="handleSubmit">
+                            
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Your Name</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    x-model="formData.name"
+                                    required 
+                                    class="w-full px-4 py-3 rounded-lg input-field"
+                                    placeholder="John Doe"
+                                >
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email Address</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    x-model="formData.email"
+                                    required 
+                                    class="w-full px-4 py-3 rounded-lg input-field"
+                                    placeholder="john@example.com"
+                                >
+                            </div>
+                            
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-gray-300 mb-2">Subject</label>
+                                <select 
+                                    id="subject" 
+                                    name="subject" 
+                                    x-model="formData.subject"
+                                    required 
+                                    class="w-full px-4 py-3 rounded-lg input-field"
+                                >
+                                    <option value="">Select a topic</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="bug">Bug Report</option>
+                                    <option value="feature">Feature Request</option>
+                                    <option value="recipe">Recipe Question</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Message</label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    x-model="formData.message"
+                                    rows="6" 
+                                    required 
+                                    class="w-full px-4 py-3 rounded-lg input-field resize-none"
+                                    placeholder="Tell us how we can help..."
+                                ></textarea>
+                            </div>
+                            
+                            <div>
+                                <button 
+                                    type="submit" 
+                                    :disabled="submitting"
+                                    class="w-full px-6 py-3 bg-purple-600 hover:bg-purple-700 disabled:bg-purple-600/50 text-white font-semibold rounded-lg transition-all transform hover:scale-105 disabled:scale-100 disabled:cursor-not-allowed"
+                                >
+                                    <span x-show="!submitting">Send Message</span>
+                                    <span x-show="submitting">Sending...</span>
+                                </button>
+                            </div>
+                            
+                            <div x-show="submitted" x-cloak class="mt-4 p-4 bg-green-500/20 border border-green-500/50 rounded-lg">
+                                <p class="text-green-400 text-sm">Thank you for your message! We'll get back to you soon.</p>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- Contact Information -->
+                <section class="space-y-8">
+                    <!-- Quick Contact -->
+                    <div class="card-bg rounded-2xl p-8">
+                        <h2 class="text-2xl font-bold mb-6 text-purple-400">Quick Contact</h2>
+                        
+                        <div class="space-y-6">
+                            <div class="contact-card rounded-lg p-6">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-semibold text-purple-300 mb-1">Email Us</h3>
+                                        <p class="text-gray-400">support@gagrecipe.xyz</p>
+                                        <p class="text-sm text-gray-500 mt-1">We typically respond within 24 hours</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-card rounded-lg p-6">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-semibold text-purple-300 mb-1">Response Time</h3>
+                                        <p class="text-gray-400">Monday - Friday: 9AM - 6PM EST</p>
+                                        <p class="text-sm text-gray-500 mt-1">Weekend responses may be delayed</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-card rounded-lg p-6">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-semibold text-purple-300 mb-1">Community</h3>
+                                        <p class="text-gray-400">Join our Discord server</p>
+                                        <p class="text-sm text-gray-500 mt-1">Connect with other GAG players</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Preview -->
+                    <div class="card-bg rounded-2xl p-8">
+                        <h2 class="text-2xl font-bold mb-6 text-purple-400">Common Questions</h2>
+                        
+                        <div class="space-y-4">
+                            <div class="border-b border-gray-700 pb-4">
+                                <h3 class="font-semibold text-purple-300 mb-2">How often are recipes updated?</h3>
+                                <p class="text-gray-400 text-sm">We update our recipe database immediately after any game updates to ensure accuracy.</p>
+                            </div>
+                            
+                            <div class="border-b border-gray-700 pb-4">
+                                <h3 class="font-semibold text-purple-300 mb-2">Can I contribute recipes?</h3>
+                                <p class="text-gray-400 text-sm">Yes! We welcome community contributions. Use the contact form to submit new recipes.</p>
+                            </div>
+                            
+                            <div class="border-b border-gray-700 pb-4">
+                                <h3 class="font-semibold text-purple-300 mb-2">Is this site officially affiliated with Roblox?</h3>
+                                <p class="text-gray-400 text-sm">No, we are an independent fan site created by the community for the community.</p>
+                            </div>
+                            
+                            <div>
+                                <h3 class="font-semibold text-purple-300 mb-2">How can I report a bug?</h3>
+                                <p class="text-gray-400 text-sm">Please use the contact form above and select "Bug Report" as the subject.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <a href="/faq" class="text-purple-400 hover:text-purple-300 font-medium transition">
+                                View all FAQs →
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Additional CTA Section -->
+            <section class="mt-16 text-center">
+                <div class="card-bg rounded-2xl p-10">
+                    <h2 class="text-3xl font-bold mb-4 gradient-text">Stay Connected</h2>
+                    <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                        Follow us on social media for the latest updates, tips, and community highlights.
+                    </p>
+                    <div class="flex flex-wrap gap-4 justify-center">
+                        <a href="#" class="px-6 py-3 bg-purple-600 hover:bg-purple-700 text-white font-semibold rounded-lg transition transform hover:scale-105">
+                            Join Discord
+                        </a>
+                        <a href="#" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition transform hover:scale-105">
+                            Follow on Twitter
+                        </a>
+                        <a href="#" class="px-6 py-3 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-lg transition transform hover:scale-105">
+                            YouTube Channel
+                        </a>
+                        <a href="#newsletter" class="px-6 py-3 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-lg transition transform hover:scale-105">
+                            Newsletter
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900/50 border-t border-purple-500/20 py-12 mt-20">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-purple-400">GAG Recipe Guide</h3>
+                    <p class="text-gray-400 text-sm">Your ultimate Grow a Garden recipe resource.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-purple-400">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="/" class="text-gray-400 hover:text-purple-400 text-sm transition">Home</a></li>
+                        <li><a href="/about.html" class="text-gray-400 hover:text-purple-400 text-sm transition">About</a></li>
+                        <li><a href="/blog" class="text-gray-400 hover:text-purple-400 text-sm transition">Blog</a></li>
+                        <li><a href="/contact.html" class="text-gray-400 hover:text-purple-400 text-sm transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-purple-400">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="/privacy.html" class="text-gray-400 hover:text-purple-400 text-sm transition">Privacy Policy</a></li>
+                        <li><a href="/terms.html" class="text-gray-400 hover:text-purple-400 text-sm transition">Terms of Service</a></li>
+                        <li><a href="/cookie-policy.html" class="text-gray-400 hover:text-purple-400 text-sm transition">Cookie Policy</a></li>
+                        <li><a href="/disclaimer.html" class="text-gray-400 hover:text-purple-400 text-sm transition">Disclaimer</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-purple-400">Connect</h4>
+                    <p class="text-gray-400 text-sm mb-4">Stay updated with the latest recipes and features.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-purple-400 transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-purple-400 transition">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 GAG Recipe Guide. All rights reserved. Not affiliated with Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Worker -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js').catch(() => {});
+        }
+    </script>
+</body>
+</html>

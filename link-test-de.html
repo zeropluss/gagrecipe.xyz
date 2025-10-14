@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GAG Recipe 链ÿeze Verwandtschaft</title>
+<!-- Analytics Scripts -->
+<!-- Plausible Analytics -->
+<script data-domain="gagrecipe.xyz" defer="" src="https://click.pageview.click/js/script.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-8CL2LCLZEP"></script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-8CL2LCLZEP');
+    </script>
+<!-- Google AdSense -->
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6762879731814955"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+        .test-item {
+            transition: all 0.3s ease;
+        }
+        .test-success {
+            background-color: #d1fae5;
+            border-color: #10b981;
+        }
+        .test-error {
+            background-color: #fee2e2;
+            border-color: #ef4444;
+        }
+        .test-warning {
+            background-color: #fef3c7;
+            border-color: #f59e0b;
+        }
+        .test-loading {
+            background-color: #e0e7ff;
+            border-color: #6366f1;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 p-6">
+<div class="max-w-6xl mx-auto">
+<div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+<h1 class="text-3xl font-bold text-center mb-4">GAG Recipe körpereigene Konzentration</h1>
+<p class="text-gray-600 text-center mb-6">Es ist wichtig, dass es sich lohnt, sich zu qualifizieren.</p>
+<div class="flex justify-center space-x-4 mb-6">
+<button class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-lg transition-colors" onclick="runAllTests()">
+                      ¢ 全 全
+                </button>
+<button class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-2 rounded-lg transition-colors" onclick="clearResults()">
+                    🗑️ 清
+                </button>
+<button class="bg-green-500 hover:bg-green-600 text-white px-6 py-2 rounded-lg transition-colors" onclick="exportResults()">
+                    📊
+                </button>
+</div>
+<!-- 总体统计 -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6 hidden" id="summary">
+<div class="bg-green-50 border border-green-200 rounded-lg p-4 text-center">
+<div class="text-2xl font-bold text-green-600" id="success-count">0</div>
+<div class="text-sm text-green-600">成</div>
+</div>
+<div class="bg-red-50 border border-red-200 rounded-lg p-4 text-center">
+<div class="text-2xl font-bold text-red-600" id="error-count">0</div>
+<div class="text-sm text-red-600">!</div>
+</div>
+<div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 text-center">
+<div class="text-2xl font-bold text-yellow-600" id="warning-count">0</div>
+<div class="text-sm text-yellow-600">警</div>
+</div>
+<div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-center">
+<div class="text-2xl font-bold text-blue-600" id="total-count">0</div>
+<div class="text-sm text-blue-600">STRUKTUR</div>
+</div>
+</div>
+</div>
+<!-- 测试结果区域 -->
+<div class="grid lg:grid-cols-2 gap-6">
+<!-- 导航链接测试 -->
+<div class="bg-white rounded-lg shadow p-6">
+<h2 class="text-xl font-semibold mb-4">🧭</h2>
+<div class="space-y-3" id="nav-tests">
+<!-- 测试结果将在这里显示 -->
+</div>
+</div>
+<!-- 锚点链接测试 -->
+<div class="bg-white rounded-lg shadow p-6">
+<h2 class="text-xl font-semibold mb-4">⚓οης</h2>
+<div class="space-y-3" id="anchor-tests">
+<!-- 测试结果将在这里显示 -->
+</div>
+</div>
+<!-- 文件链接测试 -->
+<div class="bg-white rounded-lg shadow p-6">
+<h2 class="text-xl font-semibold mb-4">文 ↓</h2>
+<div class="space-y-3" id="file-tests">
+<!-- 测试结果将在这里显示 -->
+</div>
+</div>
+<!-- API端点测试 -->
+<div class="bg-white rounded-lg shadow p-6">
+<h2 class="text-xl font-semibold mb-4">🔌 API betreffend</h2>
+<div class="space-y-3" id="api-tests">
+<!-- 测试结果将在这里显示 -->
+</div>
+</div>
+<!-- 外部链接测试 -->
+<div class="bg-white rounded-lg shadow p-6">
+<h2 class="text-xl font-semibold mb-4">外 外 κ 外 外 外 外</h2>
+<div class="space-y-3" id="external-tests">
+<!-- 测试结果将在这里显示 -->
+</div>
+</div>
+<!-- SEO文件测试 -->
+<div class="bg-white rounded-lg shadow p-6">
+<h2 class="text-xl font-semibold mb-4">🔍 SEO文 Eigenschaften</h2>
+<div class="space-y-3" id="seo-tests">
+<!-- 测试结果将在这里显示 -->
+</div>
+</div>
+</div>
+<!-- 详细日志 -->
+<div class="bg-white rounded-lg shadow p-6 mt-6">
+<h2 class="text-xl font-semibold mb-4">📋 详 详 详</h2>
+<div class="bg-gray-50 p-4 rounded-lg h-64 overflow-y-auto font-mono text-sm" id="test-log">
+                Das ist ein...
+            </div>
+</div>
+</div>
+<script>
+        // 测试配置
+        const testConfig = {
+            // 导航链接
+            navigation: [
+                { name: '主页', url: 'index.html', type: 'page' },
+                { name: '测试页面', url: 'test.html', type: 'page' },
+                { name: 'README', url: 'README.md', type: 'file' }
+            ],
+            
+            // 锚点链接（主页内的锚点）
+            anchors: [
+                { name: 'Hero区域', url: 'index.html#hero', element: '#hero' },
+                { name: 'Chris P计时器', url: 'index.html#chrisp-timer', element: '#chrisp-timer' },
+                { name: '热门食谱', url: 'index.html#top-recipes', element: '#top-recipes' },
+                { name: '食谱查找器', url: 'index.html#recipe-finder', element: '#recipe-finder' },
+                { name: '所有食谱', url: 'index.html#recipes', element: '#recipes' },
+                { name: '社区', url: 'index.html#community', element: '#community' }
+            ],
+            
+            // 文件链接
+            files: [
+                { name: 'CSS组件', url: 'assets/css/components.css', type: 'css' },
+                { name: 'JavaScript主文件', url: 'assets/js/main.js', type: 'js' },
+                { name: 'Service Worker', url: 'sw.js', type: 'js' },
+                { name: 'PWA清单', url: 'manifest.json', type: 'json' },
+                { name: '网站图标', url: 'favicon.ico', type: 'icon' }
+            ],
+            
+            // API端点
+            apis: [
+                { name: '食谱数据', url: 'api/recipes.json', type: 'json' }
+            ],
+            
+            // SEO文件
+            seo: [
+                { name: 'robots.txt', url: 'robots.txt', type: 'text' },
+                { name: 'sitemap.xml', url: 'sitemap.xml', type: 'xml' },
+                { name: 'llms.txt', url: 'llms.txt', type: 'text' }
+            ],
+            
+            // 外部链接
+            external: [
+                { name: 'Tailwind CSS CDN', url: 'https://cdn.tailwindcss.com', type: 'external' },
+                { name: 'Alpine.js CDN', url: 'https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js', type: 'external' },
+                { name: 'Chart.js CDN', url: 'https://cdn.jsdelivr.net/npm/chart.js', type: 'external' },
+                { name: 'Fuse.js CDN', url: 'https://cdn.jsdelivr.net/npm/fuse.js@6.6.2', type: 'external' },
+                { name: 'Google Fonts', url: 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap', type: 'external' }
+            ]
+        };
+
+        let testResults = {
+            success: 0,
+            error: 0,
+            warning: 0,
+            total: 0,
+            details: []
+        };
+
+        function log(message) {
+            const logElement = document.getElementById('test-log');
+            const timestamp = new Date().toLocaleTimeString();
+            logElement.innerHTML += `[${timestamp}] ${message}\n`;
+            logElement.scrollTop = logElement.scrollHeight;
+        }
+
+        function updateSummary() {
+            document.getElementById('success-count').textContent = testResults.success;
+            document.getElementById('error-count').textContent = testResults.error;
+            document.getElementById('warning-count').textContent = testResults.warning;
+            document.getElementById('total-count').textContent = testResults.total;
+            document.getElementById('summary').classList.remove('hidden');
+        }
+
+        function createTestItem(name, status, message, url) {
+            const statusClass = {
+                'success': 'test-success',
+                'error': 'test-error',
+                'warning': 'test-warning',
+                'loading': 'test-loading'
+            }[status] || '';
+
+            const statusIcon = {
+                'success': '✅',
+                'error': '❌',
+                'warning': '⚠️',
+                'loading': '🔄'
+            }[status] || '❓';
+
+            return `
+                <div class="test-item border-2 rounded-lg p-3 ${statusClass}">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-lg">${statusIcon}</span>
+                            <span class="font-medium">${name}</span>
+                        </div>
+                        <div class="text-sm text-gray-600">
+                            ${url ? `<a href="${url}" target="_blank" class="text-blue-600 hover:underline">测试</a>` : ''}
+                        </div>
+                    </div>
+                    <div class="text-sm text-gray-600 mt-1">${message}</div>
+                </div>
+            `;
+        }
+
+        async function testUrl(url, type = 'GET') {
+            try {
+                const response = await fetch(url, { 
+                    method: type,
+                    mode: 'cors',
+                    cache: 'no-cache'
+                });
+                return {
+                    success: response.ok,
+                    status: response.status,
+                    statusText: response.statusText,
+                    contentType: response.headers.get('content-type')
+                };
+            } catch (error) {
+                return {
+                    success: false,
+                    error: error.message
+                };
+            }
+        }
+
+        function testAnchor(elementId) {
+            try {
+                // 检查当前页面是否有该元素
+                const element = document.querySelector(elementId);
+                if (element) {
+                    return { success: true, message: '锚点元素存在于当前页面' };
+                }
+                
+                // 如果当前页面没有，可能在主页面
+                return { success: false, message: '需要在主页面测试锚点' };
+            } catch (error) {
+                return { success: false, message: error.message };
+            }
+        }
+
+        async function runTestCategory(category, containerId) {
+            const container = document.getElementById(containerId);
+            container.innerHTML = '';
+            
+            log(`开始测试 ${category} 类别...`);
+            
+            for (const test of testConfig[category]) {
+                testResults.total++;
+                
+                // 显示加载状态
+                container.innerHTML += createTestItem(test.name, 'loading', '测试中...', test.url);
+                
+                let result;
+                let status, message;
+                
+                if (category === 'anchors') {
+                    // 锚点测试
+                    result = testAnchor(test.element);
+                    if (result.success) {
+                        status = 'success';
+                        message = result.message;
+                        testResults.success++;
+                    } else {
+                        status = 'warning';
+                        message = result.message;
+                        testResults.warning++;
+                    }
+                } else {
+                    // URL测试
+                    result = await testUrl(test.url);
+                    
+                    if (result.success) {
+                        status = 'success';
+                        message = `状态: ${result.status} | 类型: ${result.contentType || '未知'}`;
+                        testResults.success++;
+                    } else {
+                        status = 'error';
+                        message = result.error || `状态: ${result.status} - ${result.statusText}`;
+                        testResults.error++;
+                    }
+                }
+                
+                // 更新测试项显示
+                container.innerHTML = container.innerHTML.replace(
+                    container.lastElementChild.outerHTML,
+                    createTestItem(test.name, status, message, test.url)
+                );
+                
+                // 记录详细结果
+                testResults.details.push({
+                    category,
+                    name: test.name,
+                    url: test.url,
+                    status,
+                    message
+                });
+                
+                log(`${test.name}: ${status === 'success' ? '✅ 成功' : status === 'warning' ? '⚠️ 警告' : '❌ 失败'} - ${message}`);
+                
+                // 短暂延迟避免请求过快
+                await new Promise(resolve => setTimeout(resolve, 100));
+            }
+            
+            updateSummary();
+        }
+
+        async function runAllTests() {
+            log('开始全面链接检测...');
+            
+            // 重置结果
+            testResults = { success: 0, error: 0, warning: 0, total: 0, details: [] };
+            
+            // 按顺序运行各类测试
+            await runTestCategory('navigation', 'nav-tests');
+            await runTestCategory('anchors', 'anchor-tests');
+            await runTestCategory('files', 'file-tests');
+            await runTestCategory('apis', 'api-tests');
+            await runTestCategory('seo', 'seo-tests');
+            await runTestCategory('external', 'external-tests');
+            
+            log('所有测试完成！');
+            
+            // 显示最终总结
+            const successRate = ((testResults.success / testResults.total) * 100).toFixed(1);
+            log(`测试总结: ${testResults.total}个链接中，${testResults.success}个成功，${testResults.error}个失败，${testResults.warning}个警告。成功率: ${successRate}%`);
+        }
+
+        function clearResults() {
+            document.getElementById('nav-tests').innerHTML = '';
+            document.getElementById('anchor-tests').innerHTML = '';
+            document.getElementById('file-tests').innerHTML = '';
+            document.getElementById('api-tests').innerHTML = '';
+            document.getElementById('seo-tests').innerHTML = '';
+            document.getElementById('external-tests').innerHTML = '';
+            document.getElementById('test-log').innerHTML = '等待开始测试...';
+            document.getElementById('summary').classList.add('hidden');
+            
+            testResults = { success: 0, error: 0, warning: 0, total: 0, details: [] };
+            log('测试结果已清除');
+        }
+
+        function exportResults() {
+            if (testResults.total === 0) {
+                alert('请先运行测试再导出结果');
+                return;
+            }
+            
+            const report = {
+                timestamp: new Date().toISOString(),
+                summary: {
+                    total: testResults.total,
+                    success: testResults.success,
+                    error: testResults.error,
+                    warning: testResults.warning,
+                    successRate: ((testResults.success / testResults.total) * 100).toFixed(1) + '%'
+                },
+                details: testResults.details
+            };
+            
+            const blob = new Blob([JSON.stringify(report, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `gag-recipe-link-test-${new Date().toISOString().split('T')[0]}.json`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            
+            log('测试报告已导出');
+        }
+
+        // 页面加载完成后自动开始测试
+        window.addEventListener('load', () => {
+            log('链接检测工具已加载，点击"开始全面检测"按钮开始测试');
+        });
+    </script>
+</body>
+</html>

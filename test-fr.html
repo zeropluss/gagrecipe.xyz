@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GAG Page d'essai de recette</title>
+<!-- Analytics Scripts -->
+<!-- Plausible Analytics -->
+<script data-domain="gagrecipe.xyz" defer="" src="https://click.pageview.click/js/script.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-8CL2LCLZEP"></script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-8CL2LCLZEP');
+    </script>
+<!-- Google AdSense -->
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6762879731814955"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+<div class="max-w-4xl mx-auto">
+<h1 class="text-3xl font-bold mb-8 text-center">GAG Test du site Web de la recette</h1>
+<div class="grid md:grid-cols-2 gap-6">
+<!-- Main Site Test -->
+<div class="bg-white p-6 rounded-lg shadow">
+<h2 class="text-xl font-semibold mb-4">Site principal</h2>
+<p class="text-gray-600 mb-4">Tester l'application principale de la recette GAG</p>
+<a class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition-colors" href="/index-fr.html">
+                    Ouvrir le site principal
+                </a>
+</div>
+<!-- API Test -->
+<div class="bg-white p-6 rounded-lg shadow">
+<h2 class="text-xl font-semibold mb-4">API Essai</h2>
+<p class="text-gray-600 mb-4">Tester le paramètre API recette</p>
+<button class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600 transition-colors" onclick="testAPI()">
+                    API d'essai
+                </button>
+<div class="mt-4 p-3 bg-gray-50 rounded text-sm hidden" id="api-result"></div>
+</div>
+<!-- PWA Test -->
+<div class="bg-white p-6 rounded-lg shadow">
+<h2 class="text-xl font-semibold mb-4">PWA Caractéristiques</h2>
+<p class="text-gray-600 mb-4">Tester les fonctionnalités de l'application Web progressive</p>
+<button class="bg-purple-500 text-white px-4 py-2 rounded hover:bg-purple-600 transition-colors" onclick="testPWA()">
+                    Essai PWA
+                </button>
+<div class="mt-4 p-3 bg-gray-50 rounded text-sm hidden" id="pwa-result"></div>
+</div>
+<!-- SEO Test -->
+<div class="bg-white p-6 rounded-lg shadow">
+<h2 class="text-xl font-semibold mb-4">Fichiers SEO</h2>
+<p class="text-gray-600 mb-4">Vérifier le référencement et les fichiers de configuration</p>
+<div class="space-y-2">
+<a class="block text-blue-600 hover:underline" href="robots.txt" target="_blank">robots.txt</a>
+<a class="block text-blue-600 hover:underline" href="sitemap.xml" target="_blank">sitemap.xml</a>
+<a class="block text-blue-600 hover:underline" href="llms.txt" target="_blank">Ilms.txt</a>
+<a class="block text-blue-600 hover:underline" href="manifest.json" target="_blank">manifeste.json</a>
+</div>
+</div>
+</div>
+<!-- File Structure -->
+<div class="bg-white p-6 rounded-lg shadow mt-6">
+<h2 class="text-xl font-semibold mb-4">Structure du fichier</h2>
+<div class="bg-gray-50 p-4 rounded font-mono text-sm">
+<div class="text-green-600">gagrecipe.xyz/</div>
+<div class="ml-4">- Index.html <span class="text-gray-500">(Principaux SPA)</span></div>
+<div class="ml-4">Manifeste. Json <span class="text-gray-500">(Manifeste PWA)</span></div>
+<div class="ml-4">* Sw.js <span class="text-gray-500">(Travailleurs de services)</span></div>
+<div class="ml-4">Des robots. Txt <span class="text-gray-500">(SEO)</span></div>
+<div class="ml-4">Sitemap.xml <span class="text-gray-500">(SEO)</span></div>
+<div class="ml-4">- Oui, c'est ça. <span class="text-gray-500">(Crawlers de l'IA)</span></div>
+<div class="ml-4">Biens/</div>
+<div class="ml-8">│ - - js/main. js <span class="text-gray-500">(App logique)</span></div>
+<div class="ml-8">│ - - - css/composants.css <span class="text-gray-500">(Styles)</span></div>
+<div class="ml-4">Api/</div>
+<div class="ml-8">    Recettes.json <span class="text-gray-500">(base de données des recettes)</span></div>
+</div>
+</div>
+<!-- Feature Checklist -->
+<div class="bg-white p-6 rounded-lg shadow mt-6">
+<h2 class="text-xl font-semibold mb-4">Liste de contrôle des fonctions</h2>
+<div class="grid md:grid-cols-2 gap-4">
+<div>
+<h3 class="font-semibold mb-2 text-green-600">Caractéristiques essentielles</h3>
+<ul class="space-y-1 text-sm">
+<li>• Base de données complète des recettes</li>
+<li>• Chronomètre de commande Chris P</li>
+<li>• Outil de recherche de recettes</li>
+<li>• Calculateur de bénéfices</li>
+<li>• Support en mode sombre</li>
+<li>• Conception sensible</li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold mb-2 text-green-600">Caractéristiques techniques</h3>
+<ul class="space-y-1 text-sm">
+<li>• Soutien PWA</li>
+<li>• Travailleur de services</li>
+<li>• Optimisation du référencement</li>
+<li>• Données structurées</li>
+<li>• Points d'extrémité de l'API</li>
+<li>• Caractéristiques communautaires</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<script>
+        async function testAPI() {
+            const resultDiv = document.getElementById('api-result');
+            resultDiv.classList.remove('hidden');
+            resultDiv.innerHTML = 'Testing API...';
+            
+            try {
+                const response = await fetch('/api/recipes.json');
+                const data = await response.json();
+                resultDiv.innerHTML = `
+                    <strong>API Test Result:</strong><br>
+                    Status: ${response.status}<br>
+                    Total Recipes: ${data.recipes?.length || 'N/A'}<br>
+                    Last Updated: ${data.meta?.lastUpdated || 'N/A'}
+                `;
+                resultDiv.className = 'mt-4 p-3 bg-green-50 border border-green-200 rounded text-sm';
+            } catch (error) {
+                resultDiv.innerHTML = `<strong>API Test Failed:</strong><br>${error.message}`;
+                resultDiv.className = 'mt-4 p-3 bg-red-50 border border-red-200 rounded text-sm';
+            }
+        }
+        
+        async function testPWA() {
+            const resultDiv = document.getElementById('pwa-result');
+            resultDiv.classList.remove('hidden');
+            
+            const tests = [];
+            
+            // Test Service Worker
+            if ('serviceWorker' in navigator) {
+                tests.push('✅ Service Worker supported');
+            } else {
+                tests.push('❌ Service Worker not supported');
+            }
+            
+            // Test Manifest
+            try {
+                const manifestResponse = await fetch('/manifest.json');
+                if (manifestResponse.ok) {
+                    tests.push('✅ Manifest file accessible');
+                } else {
+                    tests.push('❌ Manifest file not found');
+                }
+            } catch {
+                tests.push('❌ Manifest file error');
+            }
+            
+            // Test Notifications
+            if ('Notification' in window) {
+                tests.push('✅ Notifications supported');
+            } else {
+                tests.push('❌ Notifications not supported');
+            }
+            
+            // Test Local Storage
+            if ('localStorage' in window) {
+                tests.push('✅ Local Storage supported');
+            } else {
+                tests.push('❌ Local Storage not supported');
+            }
+            
+            resultDiv.innerHTML = `<strong>PWA Test Results:</strong><br>${tests.join('<br>')}`;
+            resultDiv.className = 'mt-4 p-3 bg-blue-50 border border-blue-200 rounded text-sm';
+        }
+    </script>
+</body>
+</html>

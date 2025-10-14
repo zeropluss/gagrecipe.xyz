@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Anfängerführer für Gartenkochen - GAG Rezeptführer</title>
+<meta content="Neu im Garten wachsen? Dieser umfassende Leitfaden umfasst alles, was Sie wissen müssen, um Ihre Kochreise erfolgreich zu starten. Perfekt für Anfänger!" name="description"/>
+<meta content="gag Anfänger Guide, wachsen ein Garten Tutorial, roblox Kochen Anfänger, gag Kochen Grundlagen, wachsen einen Garten wie zu starten" name="keywords"/>
+<meta content="#7B5CFF" name="theme-color"/>
+<!-- Open Graph Meta Tags -->
+<meta content="Anfängerführer für Gartenkochen - GAG Rezeptführer" property="og:title"/>
+<meta content="Kompletter Anfängerführer für Grow a Garden Kochen. Beginnen Sie Ihre Reise mit Vertrauen mit unserem umfassenden Tutorial." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://gagrecipe.xyz/blog/beginners-guide-gag-de.html" property="og:url"/>
+<!-- Twitter Card Meta Tags -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Anfängerführer für Gartenkochen - GAG Rezeptführer" name="twitter:title"/>
+<meta content="Kompletter Anfängerführer für Grow a Garden Kochen. Beginnen Sie Ihre Reise mit Vertrauen mit unserem umfassenden Tutorial." name="twitter:description"/>
+<!-- Favicon -->
+<link href="../favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="../favicon.png" rel="icon" type="image/png"/>
+<!-- Analytics Scripts -->
+<script data-domain="gagrecipe.xyz" defer="" src="https://click.pageview.click/js/script.js"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-8CL2LCLZEP"></script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-8CL2LCLZEP');
+    </script>
+<!-- Google AdSense -->
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6762879731814955"></script>
+<!-- Stylesheets -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="../assets/css/components.css" rel="stylesheet"/>
+<script defer="" src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<!-- Custom Tailwind Config -->
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rarity': {
+                            'common': '#9CA3AF',
+                            'uncommon': '#10B981',
+                            'rare': '#3B82F6',
+                            'epic': '#8B5CF6',
+                            'legendary': '#F59E0B',
+                            'prismatic': '#EC4899',
+                            'divine': '#EF4444'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background: linear-gradient(135deg, #0E0E14 0%, #1A1A22 100%);
+            color: #EAEAF2;
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #7B5CFF 0%, #9F88FF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .article-content {
+            background: rgba(30, 30, 39, 0.8);
+            border: 1px solid rgba(123, 92, 255, 0.3);
+            backdrop-filter: blur(12px);
+        }
+        
+        .toc-card {
+            background: rgba(26, 26, 34, 0.9);
+            border: 1px solid rgba(123, 92, 255, 0.2);
+            backdrop-filter: blur(8px);
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(123, 92, 255, 0.1), rgba(236, 72, 153, 0.05));
+            border-left: 4px solid #7B5CFF;
+        }
+        
+        .beginner-card {
+            background: rgba(26, 26, 34, 0.7);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 12px;
+            backdrop-filter: blur(8px);
+            transition: all 0.3s ease;
+        }
+        
+        .beginner-card:hover {
+            border-color: rgba(16, 185, 129, 0.5);
+            transform: translateY(-2px);
+        }
+        
+        .step-card {
+            background: rgba(26, 26, 34, 0.6);
+            border-radius: 12px;
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .step-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #10B981, #059669);
+        }
+        
+        .step-number {
+            background: linear-gradient(135deg, #10B981, #059669);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        
+        .difficulty-badge {
+            background: linear-gradient(90deg, #10B981, #059669);
+            border-radius: 20px;
+            padding: 2px 8px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        
+        .reward-badge {
+            background: linear-gradient(90deg, #F59E0B, #D97706);
+            border-radius: 20px;
+            padding: 2px 8px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        
+        .warning-box {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            border-radius: 8px;
+        }
+        
+        .tip-box {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 8px;
+        }
+        
+        .recipe-demo {
+            background: rgba(26, 26, 34, 0.5);
+            border: 1px solid rgba(123, 92, 255, 0.3);
+            border-radius: 8px;
+        }
+    </style>
+<!-- Structured Data -->
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Beginner's Guide to Grow a Garden Cooking",
+        "description": "Comprehensive beginner's guide covering all the basics of cooking in Grow a Garden, from first steps to intermediate techniques.",
+        "author": {
+            "@type": "Organization",
+            "name": "GAG Recipe Guide"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "GAG Recipe Guide"
+        },
+        "datePublished": "2024-12-08",
+        "dateModified": "2024-12-08",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://gagrecipe.xyz/blog/beginners-guide-gag.html"
+        }
+    }
+    </script>
+</head>
+<body>
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-gray-900/80 backdrop-blur-md border-b border-purple-500/20">
+<div class="container mx-auto px-4 py-4">
+<div class="flex items-center justify-between">
+<a class="flex items-center space-x-3" href="/index-de.html">
+<img alt="GAG Rezept Logo" class="w-10 h-10 rounded-lg" src="../favicon.png"/>
+<span class="text-xl font-bold gradient-text">GAG Rezeptführer</span>
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-gray-300 hover:text-purple-400 transition" href="/index-de.html">Home</a>
+<a class="text-gray-300 hover:text-purple-400 transition" href="/about-de.html">Über uns</a>
+<a class="text-purple-400 font-medium" href="/blog/">Blog</a>
+<a class="text-gray-300 hover:text-purple-400 transition" href="/contact-de.html">Kontakt</a>
+</div>
+</div>
+</div>
+</nav>
+<!-- Article Header -->
+<header class="pt-32 pb-16 text-center">
+<div class="container mx-auto px-4 max-w-4xl">
+<div class="mb-6">
+<span class="inline-flex px-4 py-2 bg-green-600/20 text-green-300 rounded-full text-sm font-medium">
+                    Leitfaden für Anfänger
+                </span>
+</div>
+<h1 class="text-4xl md:text-6xl font-bold mb-6 gradient-text leading-tight">
+                Leitfaden für Anfänger zum GAG Kochen
+            </h1>
+<p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                Neu im Garten wachsen? Starten Sie Ihre kulinarische Reise mit Vertrauen mit unserem umfangreichen Anfänger-freundlichen Guide
+            </p>
+<div class="flex items-center justify-center space-x-6 text-gray-400 text-sm">
+<div class="flex items-center space-x-2">
+<svg class="w-4 h-4" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" fill-rule="evenodd"></path>
+</svg>
+<time>8. Dezember 2024</time>
+</div>
+<div class="flex items-center space-x-2">
+<svg class="w-4 h-4" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" fill-rule="evenodd"></path>
+</svg>
+<span>20 min lesen</span>
+</div>
+<div class="flex items-center space-x-2">
+<svg class="w-4 h-4" fill="currentColor" viewbox="0 0 20 20">
+<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+</svg>
+<span>Vollständiger Anfänger</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pb-20">
+<div class="container mx-auto px-4 max-w-7xl">
+<div class="grid lg:grid-cols-4 gap-8">
+<!-- Table of Contents -->
+<aside class="lg:col-span-1">
+<div class="toc-card rounded-2xl p-6 sticky top-24">
+<h3 class="text-lg font-bold mb-4 text-purple-400">Inhaltsverzeichnis</h3>
+<nav class="space-y-2 text-sm">
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#welcome">Willkommen bei GAG</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#getting-started">Erste Schritte</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#first-steps">Ihre ersten Schritte</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#basic-cooking">Grundkochen</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#understanding-ingredients">Zutaten verstehen</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#recipe-rarities">Recipe Rarities</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#skill-progression">Skill Progression</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#earning-money">Geld verdienen</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#common-mistakes">Häufige Fehler</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#next-steps">Nächste Schritte</a>
+</nav>
+</div>
+</aside>
+<!-- Article Content -->
+<article class="lg:col-span-3">
+<div class="article-content rounded-2xl p-8 md:p-12">
+<!-- Welcome Section -->
+<section class="mb-12" id="welcome">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Willkommen in Grow a Garden!</h2>
+<p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                                Herzlichen Glückwunsch, dass Sie Ihre Reise in einem der interessantesten Kochspiele von Roblox beginnen! Grow a Garden (GAG) kombiniert Landwirtschaft, Kochen und Geschäftsmanagement in einer Weise, die sowohl entspannend als auch lohnend ist. Dieser Leitfaden wird Ihnen helfen, gemeinsame Einsteiger-Pistenfälle zu vermeiden und Sie für einen langfristigen Erfolg einzurichten.
+                            </p>
+<div class="highlight-box p-6 rounded-lg mb-6">
+<h3 class="text-xl font-semibold mb-3 text-yellow-400">🎯 Was macht GAG Special</h3>
+<div class="grid md:grid-cols-3 gap-4">
+<div class="text-center">
+<div class="text-3xl mb-2">🌱</div>
+<div class="font-semibold text-green-400">Bauernhof &amp;amp; wachsen</div>
+<div class="text-sm text-gray-300">Kultivierende Zutaten</div>
+</div>
+<div class="text-center">
+<div class="text-3xl mb-2">👨 🍳</div>
+<div class="font-semibold text-blue-400">Kochen &amp;amp; Erstellen</div>
+<div class="text-sm text-gray-300">Craft erstaunliche Gerichte</div>
+</div>
+<div class="text-center">
+<div class="text-3xl mb-2">💰</div>
+<div class="font-semibold text-yellow-400">Verkauf und Gewinn</div>
+<div class="text-sm text-gray-300">Baue dein Reich</div>
+</div>
+</div>
+</div>
+<p class="text-gray-300 leading-relaxed mb-6">
+                                Im Gegensatz zu anderen Kochspielen, die sich rein auf Geschwindigkeit konzentrieren, belohnt GAG strategisches Denken, Planung und Geduld. Die erfolgreichsten Spieler sind nicht unbedingt die schnellsten – sie sind die klügsten darüber, wie sie Ressourcen verwalten, Rezepte wählen und ihre kulinarischen Reiche bauen.
+                            </p>
+<div class="tip-box p-4 rounded-lg">
+<h4 class="font-semibold text-green-400 mb-2">Vor dem Start</h4>
+<p class="text-sm text-gray-300">
+                                    Dieser Führer nimmt an, Sie sind völlig neu zu GAG. Wenn Sie bereits einige Stunden gespielt haben, fühlen Sie sich frei, auf die Abschnitte zu überspringen, die für Ihre aktuelle Ebene am relevantesten sind. Mach dir keine Sorgen um alles zu merken – Lesezeichen diese Seite und verweise dich nach Bedarf zurück!
+                                </p>
+</div>
+</section>
+<!-- Getting Started -->
+<section class="mb-12" id="getting-started">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Beginnen: Ihr erstes Login</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Wenn Sie GAG zuerst eingeben, fühlen Sie sich vielleicht überwältigt von allen verfügbaren Optionen. Lassen Sie uns abbrechen, was Sie sehen und worauf Sie sich zunächst konzentrieren sollten.
+                            </p>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Das Interface verstehen</h3>
+<div class="grid md:grid-cols-2 gap-6 mb-8">
+<div class="beginner-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-blue-400">🖥️ Hauptelemente</h4>
+<ul class="space-y-2 text-sm text-gray-300">
+<li>• <strong>Hotbar:</strong> Schneller Zugang zu Werkzeugen und Zutaten</li>
+<li>• <strong>Chatten:</strong> Kommunikation mit anderen Spielern</li>
+<li>• <strong>Menü Button:</strong> Zugriffseinstellungen und Spieleigenschaften</li>
+<li>• <strong>Inventar:</strong> Ihre Artikel und Ausrüstung anzeigen</li>
+<li>• <strong>Geldanzeige:</strong> Verfolgen Sie Ihre aktuellen Fonds</li>
+</ul>
+</div>
+<div class="beginner-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-green-400">🏠 Schlüsselbereiche</h4>
+<ul class="space-y-2 text-sm text-gray-300">
+<li>• <strong>Spawn Area:</strong> Wo Sie jede Sitzung beginnen</li>
+<li>• <strong>Geschäfte:</strong> Zutaten und Ausrüstung kaufen</li>
+<li>• <strong>Kochstellen:</strong> Wo die Magie passiert</li>
+<li>• <strong>Garten Grundstücke:</strong> Wachsen Sie Ihre eigenen Zutaten</li>
+<li>• <strong>Verkaufsbereiche:</strong> Die Gerichte in Gewinn verwandeln</li>
+</ul>
+</div>
+</div>
+<div class="warning-box p-4 rounded-lg mb-6">
+<h4 class="font-semibold text-red-400 mb-2">Neue Spielerkonfusion</h4>
+<p class="text-sm text-gray-300">
+                                    Keine Panik, wenn alles zuerst chaotisch aussieht! GAG Server können mit vielen Spielern beschäftigt sein, die gleichzeitig kochen. Nehmen Sie sich Zeit, um zu erkunden und sich keine Sorgen darüber machen, mit anderen zunächst aufrechtzuerhalten.
+                                </p>
+</div>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Auswahl Ihrer Startstrategie</h3>
+<p class="text-gray-300 mb-4 leading-relaxed">
+                                GAG bietet mehrere Wege zum Erfolg. Hier sind die drei wichtigsten Ansätze Anfänger können:
+                            </p>
+<div class="space-y-4">
+<div class="beginner-card p-6 border-l-4 border-green-400">
+<h4 class="text-lg font-bold mb-3 text-green-400">🌱 Der Weg des Bauern</h4>
+<div class="grid md:grid-cols-2 gap-4 mb-3">
+<div>
+<p class="text-sm text-gray-300 mb-2"><strong>Schwerpunkt:</strong> Zutaten wachsen und verkaufen</p>
+<p class="text-sm text-gray-300 mb-2"><strong>Beste für:</strong> Patientenspieler, die gerne planen</p>
+<div class="flex space-x-2">
+<span class="difficulty-badge text-white">Niedriges Risiko</span>
+<span class="text-xs bg-green-600/20 px-2 py-1 rounded text-green-300">Steady Income</span>
+</div>
+</div>
+<div>
+<p class="text-xs text-gray-400"><strong>Positiv::</strong> Vorhersehbares Einkommen, geringer Stress, lehrt Ressourcenmanagement</p>
+<p class="text-xs text-gray-400"><strong>Negativ:</strong> Langsames Gewinnwachstum, kann sich wiederholen</p>
+</div>
+</div>
+</div>
+<div class="beginner-card p-6 border-l-4 border-blue-400">
+<h4 class="text-lg font-bold mb-3 text-blue-400">👨 🍳 Der Weg des Chefs</h4>
+<div class="grid md:grid-cols-2 gap-4 mb-3">
+<div>
+<p class="text-sm text-gray-300 mb-2"><strong>Schwerpunkt:</strong> Gerichte kochen und verkaufen</p>
+<p class="text-sm text-gray-300 mb-2"><strong>Beste für:</strong> Aktive Spieler, die Vielfalt genießen</p>
+<div class="flex space-x-2">
+<span class="text-xs bg-blue-600/20 px-2 py-1 rounded text-blue-300">Mittleres Risiko</span>
+<span class="reward-badge text-white">Höhere Gewinne</span>
+</div>
+</div>
+<div>
+<p class="text-xs text-gray-400"><strong>Positiv::</strong> Bessere Gewinnmargen, Geschicklichkeitsfortschritt, mehr Engagement</p>
+<p class="text-xs text-gray-400"><strong>Negativ:</strong> Erfordert Zutat Investitionen, höhere Komplexität</p>
+</div>
+</div>
+</div>
+<div class="beginner-card p-6 border-l-4 border-purple-400">
+<h4 class="text-lg font-bold mb-3 text-purple-400">⚖️ Der ausbalancierte Pfad</h4>
+<div class="grid md:grid-cols-2 gap-4 mb-3">
+<div>
+<p class="text-sm text-gray-300 mb-2"><strong>Schwerpunkt:</strong> Mischen Landwirtschaft und Kochen gleichermaßen</p>
+<p class="text-sm text-gray-300 mb-2"><strong>Beste für:</strong> Spieler, die alles versuchen wollen</p>
+<div class="flex space-x-2">
+<span class="text-xs bg-purple-600/20 px-2 py-1 rounded text-purple-300">Bilanziertes Risiko</span>
+<span class="text-xs bg-yellow-600/20 px-2 py-1 rounded text-yellow-300">Viel Spaß</span>
+</div>
+</div>
+<div>
+<p class="text-xs text-gray-400"><strong>Positiv::</strong> Durchdachte Erfahrung, Flexibilität, Lernen aller Systeme</p>
+<p class="text-xs text-gray-400"><strong>Negativ:</strong> Kürzere Spezialisierung, erfordert mehr Zeitmanagement</p>
+</div>
+</div>
+</div>
+</div>
+<div class="tip-box p-4 rounded-lg mt-6">
+<h4 class="font-semibold text-green-400 mb-2">Unsere Empfehlung</h4>
+<p class="text-sm text-gray-300">
+                                    Für komplette Anfänger empfehlen wir, mit <strong>Der ausbalancierte Pfad</strong>. Dies gibt Ihnen Belichtung mit allen Spielsystemen ohne überwältigende Komplexität, und Sie können sich später, wenn Sie verstehen, was Sie am meisten genießen.
+                                </p>
+</div>
+</section>
+<!-- First Steps -->
+<section class="mb-12" id="first-steps">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Ihre ersten 30 Minuten: Schritt für Schritt</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Ihre erste Sitzung setzt die Grundlage für alles, was folgt. Hier ist genau das, was Sie in Ihren ersten 30 Minuten tun, um sich für den Erfolg zu setzen.
+                            </p>
+<div class="space-y-6">
+<!-- Step 1 -->
+<div class="step-card p-6">
+<div class="flex items-start mb-4">
+<div class="step-number mr-4 flex-shrink-0">1</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold mb-2 text-green-400">Entdecken und Orientieren Sie sich (5 Minuten)</h4>
+<div class="text-sm text-gray-400 mb-3">Steigen Sie nicht sofort ins Kochen</div>
+</div>
+</div>
+<div class="space-y-3 text-sm text-gray-300">
+<div>
+<strong class="text-gray-200">Was zu tun:</strong>
+<ul class="mt-1 space-y-1 list-disc list-inside ml-4">
+<li>Gehen Sie rund um die gesamte Karte, um alle verfügbaren Bereiche zu sehen</li>
+<li>Suchen Sie die Hauptgeschäfte, Kochstationen und Gartengrundstücke</li>
+<li>Finden Sie das Tutorial NPC (in der Regel nahe Laich) und komplette grundlegende Aufgaben</li>
+<li>Überprüfen Sie Ihre Start Inventar und Geld</li>
+</ul>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<strong class="text-green-400">Warum das ist:</strong> Das Verständnis des Kartenlayouts spart Zeit später und hilft Ihnen, effiziente Routen zwischen den Aktivitäten zu planen.
+                                        </div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="step-card p-6">
+<div class="flex items-start mb-4">
+<div class="step-number mr-4 flex-shrink-0">2</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold mb-2 text-green-400">Kaufen Sie Ihre ersten Zutaten (5 Minuten)</h4>
+<div class="text-sm text-gray-400 mb-3">Beginnen Sie mit den Grundlagen</div>
+</div>
+</div>
+<div class="space-y-3 text-sm text-gray-300">
+<div>
+<strong class="text-gray-200">Empfohlene Erstkäufe:</strong>
+<div class="grid md:grid-cols-2 gap-4 mt-2">
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-blue-400 mb-1">Wesentliche Inhaltsstoffe:</h5>
+<ul class="space-y-1 text-xs">
+<li>• 5x Tomaten (10 Münzen pro Stück)</li>
+<li>• 5x Mehl (8 Münzen pro Stück)</li>
+<li>• 3x Salz (5 Münzen pro Stück)</li>
+<li>• 3x Öl (12 Münzen)</li>
+</ul>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-yellow-400 mb-1">Gesamtkosten:</h5>
+<div class="text-green-400 font-semibold">~125 Münzen</div>
+<div class="text-xs text-gray-400">Blättern Sie mit Budget für Kochwerkzeuge</div>
+</div>
+</div>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<strong class="text-green-400">Pro tip:</strong> Kaufen Sie nicht alles auf einmal! Starten Sie klein und lernen Sie, was Sie tatsächlich verwenden.
+                                        </div>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="step-card p-6">
+<div class="flex items-start mb-4">
+<div class="step-number mr-4 flex-shrink-0">3</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold mb-2 text-green-400">Kochen Sie Ihr erstes Rezept (10 Minuten)</h4>
+<div class="text-sm text-gray-400 mb-3">Kochmechanik lernen</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="recipe-demo p-4 rounded-lg">
+<h5 class="font-semibold text-purple-400 mb-2">🍅 Anfänger Rezept: Einfache Tomatensuppe</h5>
+<div class="grid md:grid-cols-2 gap-4 text-sm">
+<div>
+<strong class="text-gray-200">Zutaten erforderlich:</strong>
+<ul class="mt-1 space-y-1 text-gray-300">
+<li>• 2x Tomato</li>
+<li>• 1x Salz</li>
+<li>• 1x Öl</li>
+</ul>
+</div>
+<div>
+<strong class="text-gray-200">Stats:</strong>
+<ul class="mt-1 space-y-1 text-gray-300">
+<li>• Kochzeit: 3 Minuten</li>
+<li>• Preis verkaufen: ~45 Münzen</li>
+<li>• Gewinn: ~10 Münzen</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="text-sm text-gray-300">
+<strong class="text-gray-200">Kochschritte:</strong>
+<ol class="mt-1 space-y-1 list-decimal list-inside ml-4">
+<li>Finden Sie eine verfügbare Kochstation (Gefäß oder Topf)</li>
+<li>Klicken Sie auf die Station, um die Rezeptoberfläche zu öffnen</li>
+<li>Zutaten in der richtigen Reihenfolge hinzufügen (Tomaten zuerst, dann Salz, dann Öl)</li>
+<li>Klicken Sie auf "Cook" und warten Sie auf den Timer, um zu beenden</li>
+<li>Sammeln Sie Ihre fertige Suppe!</li>
+</ol>
+</div>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="step-card p-6">
+<div class="flex items-start mb-4">
+<div class="step-number mr-4 flex-shrink-0">4</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold mb-2 text-green-400">Sell Your Creation (5 Minuten)</h4>
+<div class="text-sm text-gray-400 mb-3">Kochen in Gewinn verwandeln</div>
+</div>
+</div>
+<div class="space-y-3 text-sm text-gray-300">
+<div>
+<strong class="text-gray-200">Wo zu verkaufen:</strong>
+<ul class="mt-1 space-y-1 list-disc list-inside ml-4">
+<li><strong>NPC Verkäufer:</strong> Garantierter Kauf, feste Preise</li>
+<li><strong>Spielermarkt:</strong> Höhere Preise, aber nicht garantierter Umsatz</li>
+<li><strong>Food Trucks:</strong> Mobile Anbieter mit unterschiedlichen Preisen</li>
+</ul>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<strong class="text-green-400">Anfangsspitze:</strong> Stick an NPC-Anbieter zunächst. Sie bieten garantiertes Einkommen, während Sie lernen, auch wenn die Preise niedriger sind.
+                                        </div>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="step-card p-6">
+<div class="flex items-start mb-4">
+<div class="step-number mr-4 flex-shrink-0">5</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold mb-2 text-green-400">Planen Sie Ihre nächsten Schritte (5 Minuten)</h4>
+<div class="text-sm text-gray-400 mb-3">Setup für Session 2</div>
+</div>
+</div>
+<div class="space-y-3 text-sm text-gray-300">
+<div>
+<strong class="text-gray-200">Vor der Anmeldung:</strong>
+<ul class="mt-1 space-y-1 list-disc list-inside ml-4">
+<li>Zählen Sie Ihr Geld und berechnen Sie Ihren Gewinn/Verlust</li>
+<li>Zutaten für 2-3 weitere Rezepte kaufen</li>
+<li>Finden Sie einen ruhigen Ort, um alle gekauften Samen zu platzieren</li>
+<li>Begleiten Sie die Discord oder Community für Tipps</li>
+</ul>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<strong class="text-purple-400">Erfolgs Meilenstein:</strong> Wenn Sie überhaupt Gewinn in Ihrer ersten Sitzung gemacht haben, tun Sie toll! Die meisten Anfänger verlieren zunächst Geld.
+                                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Basic Cooking -->
+<section class="mb-12" id="basic-cooking">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Grundlegende Kochmechanik</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Das Verständnis des GAG-Kochsystems ist entscheidend für den Erfolg. Im Gegensatz zu einfachen Klick-Spielen, GAG erfordert Aufmerksamkeit auf Timing, Zutatenqualität und Rezeptanforderungen.
+                            </p>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Wie Kochen funktioniert eigentlich</h3>
+<div class="beginner-card p-6 mb-6">
+<h4 class="text-lg font-semibold mb-4 text-blue-400">🔄 Der Kochvorgang</h4>
+<div class="grid md:grid-cols-3 gap-6">
+<div class="text-center">
+<div class="w-16 h-16 bg-blue-500/20 rounded-full flex items-center justify-center text-2xl mb-3 mx-auto">📋</div>
+<h5 class="font-semibold text-blue-400 mb-2">ANHANG Zubereitung</h5>
+<p class="text-sm text-gray-300">Rezept auswählen, Zutaten sammeln, Station finden</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-yellow-500/20 rounded-full flex items-center justify-center text-2xl mb-3 mx-auto">Das ist der</div>
+<h5 class="font-semibold text-yellow-400 mb-2">2. Kochen</h5>
+<p class="text-sm text-gray-300">Zutaten in Ordnung, warten auf Fertigstellung</p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center text-2xl mb-3 mx-auto">🍽️</div>
+<h5 class="font-semibold text-green-400 mb-2">3. Abschluss</h5>
+<p class="text-sm text-gray-300">Sammeln Sie Gericht, überprüfen Qualität, verkaufen oder speichern</p>
+</div>
+</div>
+</div>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Qualitätssystem erklärt</h3>
+<p class="text-gray-300 mb-4 leading-relaxed">
+                                Jedes Gericht, das Sie erstellen, hat eine Qualitätsbewertung, die seinen Verkaufspreis beeinflusst. Verstehen, welche Einflüsse Qualität hilft Ihnen maximieren Gewinne.
+                            </p>
+<div class="space-y-4 mb-6">
+<div class="bg-green-900/20 border border-green-500/30 p-4 rounded-lg">
+<h5 class="font-semibold text-green-400 mb-2">Perfekte Qualität (95-100%)</h5>
+<div class="grid md:grid-cols-2 gap-4 text-sm text-gray-300">
+<div>
+<strong>Erreicht von:</strong> Frische Zutaten, perfektes Timing, saubere Station
+                                        </div>
+<div>
+<strong>Bonus:</strong> +25-30% verkaufen Preis, Geschicklichkeit XP Bonus
+                                        </div>
+</div>
+</div>
+<div class="bg-blue-900/20 border border-blue-500/30 p-4 rounded-lg">
+<h5 class="font-semibold text-blue-400 mb-2">Gute Qualität (80-94%)</h5>
+<div class="grid md:grid-cols-2 gap-4 text-sm text-gray-300">
+<div>
+<strong>Erreicht von:</strong> Duftende Zutaten, gutes Timing, ausreichende Ausrüstung
+                                        </div>
+<div>
+<strong>Bonus:</strong> +10-15% Verkaufspreis, normal XP
+                                        </div>
+</div>
+</div>
+<div class="bg-yellow-900/20 border border-yellow-500/30 p-4 rounded-lg">
+<h5 class="font-semibold text-yellow-400 mb-2">Faire Qualität (60-79%)</h5>
+<div class="grid md:grid-cols-2 gap-4 text-sm text-gray-300">
+<div>
+<strong>Gemeinsam mit:</strong> Ältere Zutaten, gebürstetes Kochen, Grundausstattung
+                                        </div>
+<div>
+<strong>Ergebnis:</strong> Basispreis, reduziert XP
+                                        </div>
+</div>
+</div>
+<div class="bg-red-900/20 border border-red-500/30 p-4 rounded-lg">
+<h5 class="font-semibold text-red-400 mb-2">Schlechte Qualität (unter 60%)</h5>
+<div class="grid md:grid-cols-2 gap-4 text-sm text-gray-300">
+<div>
+<strong>von:</strong> Spoiler Zutaten, Überkochen, schmutzige Stationen
+                                        </div>
+<div>
+<strong>Ergebnis:</strong> -20-40% Verkaufspreis, minimal XP
+                                        </div>
+</div>
+</div>
+</div>
+<div class="tip-box p-4 rounded-lg">
+<h4 class="font-semibold text-green-400 mb-2">○ Qualität Verbesserung Tipps</h4>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Überprüfen Sie die Zutat-Frucht vor dem Kochen</li>
+<li>• Nicht rush – lassen Sie Gerichte kochen für ihre volle Dauer</li>
+<li>• Halten Sie Ihre Kochstationen sauber zwischen Anwendungen</li>
+<li>• Investieren Sie in bessere Ausrüstung, wenn Sie es sich leisten können</li>
+</ul>
+</div>
+</section>
+<!-- Understanding Ingredients -->
+<section class="mb-12" id="understanding-ingredients">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Zutaten verstehen</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Zutaten sind die Grundlage für alles in GAG. Lernen über verschiedene Zutat-Typen, Quellen und Eigenschaften werden Ihnen helfen, intelligenter Kochen und Kaufentscheidungen zu treffen.
+                            </p>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Zutatkategorien</h3>
+<div class="grid md:grid-cols-2 gap-6 mb-8">
+<div class="beginner-card p-6">
+<h4 class="text-lg font-semibold mb-4 text-green-400">🥕 Grundstoffe</h4>
+<div class="space-y-3 text-sm">
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Gemüse:</h5>
+<p class="text-gray-300">Tomaten, Karotten, Salat, Zwiebel, Kartoffel</p>
+<p class="text-xs text-gray-400">Billig, vielseitig, kann angebaut werden</p>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Proteine:</h5>
+<p class="text-gray-300">Huhn, Rindfleisch Fisch, Eier, Käse</p>
+<p class="text-xs text-gray-400">teurere, hochwertigere Gerichte</p>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Pantry:</h5>
+<p class="text-gray-300">Mehl, Salz, Öl, Zucker, Gewürze</p>
+<p class="text-xs text-gray-400">Wesentlich für die meisten Rezepte</p>
+</div>
+</div>
+</div>
+<div class="beginner-card p-6">
+<h4 class="text-lg font-semibold mb-4 text-purple-400">💎 Besondere Zutaten</h4>
+<div class="space-y-3 text-sm">
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Seltene Artikel:</h5>
+<p class="text-gray-300">Trüffel, Safran, Kaviar, Goldblatt</p>
+<p class="text-xs text-gray-400">Kostengünstiges, aber hohes Gewinnpotenzial</p>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Magische Artikel:</h5>
+<p class="text-gray-300">Kristallsalz, Göttlicher Weizen, Knochenblüte</p>
+<p class="text-xs text-gray-400">Spezialeffekte, Prismenrezepte</p>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Veranstaltungsartikel:</h5>
+<p class="text-gray-300">Saisonale Zutaten aus besonderen Veranstaltungen</p>
+<p class="text-xs text-gray-400">begrenzte Zeit, einzigartige Rezepte</p>
+</div>
+</div>
+</div>
+</div>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Zutaten bekommen</h3>
+<div class="space-y-4">
+<div class="beginner-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-blue-400">🏪 Einkauf von Shops</h4>
+<div class="grid md:grid-cols-3 gap-4">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">General Store:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Grundstoffe</li>
+<li>• Immer auf Lager</li>
+<li>• Feste Preise</li>
+<li>• Perfekt für Anfänger</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Specialty Shops:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Premium Zutaten</li>
+<li>• begrenzte Mengen</li>
+<li>• Höhere Preise</li>
+<li>• Bessere Qualität</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Spielermärkte:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Sportartikel</li>
+<li>• Variable Preise</li>
+<li>• Bulk Angebote möglich</li>
+<li>• Soziale Interaktion</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="beginner-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-green-400">🌱 Erweitern Sie Ihre eigenen</h4>
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Vorteile der Landwirtschaft:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Viel niedrigere Kosten pro Zutat</li>
+<li>• Kontrolle über Qualität und Timing</li>
+<li>• Passives Einkommen während offline</li>
+<li>• Zufriedenheit der Selbstversorgung</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Erste Schritte:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Grundsamen aus den Geschäften kaufen</li>
+<li>• Verfügbare Gartengrundstücke finden</li>
+<li>• Wasser regelmäßig für beste Ergebnisse</li>
+<li>• Ernte, wenn voll gewachsen</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="warning-box p-4 rounded-lg">
+<h4 class="font-semibold text-red-400 mb-2">◆️ Ingredient Speichertipps</h4>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Zutaten verwöhnen im Laufe der Zeit – verwenden Sie frische, wenn möglich</li>
+<li>• Überschüssige Zutaten in Kühlschränken oder Vorratsbehältern aufbewahren</li>
+<li>• Hoard nicht zu viel – gesponnene Zutaten werden verschwendet Geld</li>
+<li>• Überprüfen Sie die Ablauftermine vor dem Kochen wichtige Gerichte</li>
+</ul>
+</div>
+</section>
+<!-- Recipe Rarities -->
+<section class="mb-12" id="recipe-rarities">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Rezept Rarity System</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                GAG verwendet ein farbcodiertes Raritätssystem für Rezepte, ähnlich wie andere Spiele. Diese Raritäten zu verstehen hilft Ihnen, geeignete Rezepte für Ihr Können und Budget zu wählen.
+                            </p>
+<div class="space-y-4 mb-8">
+<div class="bg-gray-700/30 border border-gray-500/50 p-6 rounded-lg">
+<div class="flex items-center mb-3">
+<div class="w-8 h-8 bg-gray-500 rounded-full mr-3"></div>
+<h4 class="text-xl font-bold text-gray-400">Gemeinsame Rezepte</h4>
+</div>
+<div class="grid md:grid-cols-3 gap-4 text-sm">
+<div>
+<strong class="text-gray-200">Beispiele:</strong>
+<ul class="mt-1 text-gray-300 space-y-1">
+<li>• Einfacher Salat</li>
+<li>• Tomatensuppe</li>
+<li>• Basic Sandwich</li>
+</ul>
+</div>
+<div>
+<strong class="text-gray-200">Eigenschaften:</strong>
+<ul class="mt-1 text-gray-300 space-y-1">
+<li>• 2-3 Zutaten</li>
+<li>• Kurze Kochzeiten</li>
+<li>• Niedrige Qualifikationsanforderungen</li>
+</ul>
+</div>
+<div>
+<strong class="text-gray-200">Perfekt für:</strong>
+<ul class="mt-1 text-gray-300 space-y-1">
+<li>• Komplette Anfänger</li>
+<li>• Grundmechanik lernen</li>
+<li>• Stabiles, risikoarmes Einkommen</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-green-700/30 border border-green-500/50 p-6 rounded-lg">
+<div class="flex items-center mb-3">
+<div class="w-8 h-8 bg-green-500 rounded-full mr-3"></div>
+<h4 class="text-xl font-bold text-green-400">Ungewöhnliche Rezepte</h4>
+</div>
+<div class="grid md:grid-cols-3 gap-4 text-sm">
+<div>
+<strong class="text-gray-200">Beispiele:</strong>
+<ul class="mt-1 text-gray-300 space-y-1">
+<li>• Hühnerstall</li>
+<li>• Herb Pasta</li>
+<li>• Fruchtglätte</li>
+</ul>
+</div>
+<div>
+<strong class="text-gray-200">Eigenschaften:</strong>
+<ul class="mt-1 text-gray-300 space-y-1">
+<li>• 3-4 Zutaten</li>
+<li>• mittlere Kochzeiten</li>
+<li>• Einige Fähigkeiten benötigt</li>
+</ul>
+</div>
+<div>
+<strong class="text-gray-200">Perfekt für:</strong>
+<ul class="mt-1 text-gray-300 space-y-1">
+<li>• Spieler mit Erfahrung</li>
+<li>• Bessere Gewinnspannen</li>
+<li>• Skill Building</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-blue-700/30 border border-blue-500/50 p-6 rounded-lg">
+<div class="flex items-center mb-3">
+<div class="w-8 h-8 bg-blue-500 rounded-full mr-3"></div>
+<h4 class="text-xl font-bold text-blue-400">Rare Rezepte</h4>
+</div>
+<div class="grid md:grid-cols-3 gap-4 text-sm">
+<div>
+<strong class="text-gray-200">Beispiele:</strong>
+<ul class="mt-1 text-gray-300 space-y-1">
+<li>• Gourmet Pizza</li>
+<li>• Meeresfrüchte Risotto</li>
+<li>• Schokoladenkuchen</li>
+</ul>
+</div>
+<div>
+<strong class="text-gray-200">Eigenschaften:</strong>
+<ul class="mt-1 text-gray-300 space-y-1">
+<li>• 4-5 Zutaten</li>
+<li>• Lange Kochzeiten</li>
+<li>• Moderate Fähigkeiten</li>
+</ul>
+</div>
+<div>
+<strong class="text-gray-200">Perfekt für:</strong>
+<ul class="mt-1 text-gray-300 space-y-1">
+<li>• Zwischenspieler</li>
+<li>• Höhere Investitionen/Return</li>
+<li>• besondere Anlässe</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="tip-box p-4 rounded-lg">
+<h4 class="font-semibold text-green-400 mb-2">○ Beginner Rezeptstrategie</h4>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Beginnen Sie mit gemeinsamen Rezepten, bis Sie die Grundlagen verstehen</li>
+<li>• Gehen Sie zu ungewöhnlichen Rezepten, wenn Sie konsequente Gewinne haben</li>
+<li>• Versuchen Sie nicht Rare+ Rezepte, bis Sie erhebliche Einsparungen haben</li>
+<li>• Epic und oben sind für erfahrene Spieler – vermeiden Sie zunächst</li>
+</ul>
+</div>
+</section>
+<!-- Skill Progression -->
+<section class="mb-12" id="skill-progression">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Skill Progression und Leveling</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Ihr Kochgeschick Level beeinflusst Rezept Erfolgsraten, Tellerqualität und entsperren neue Rezepte. Wenn Sie verstehen, wie Sie effizient stufen können, werden Sie Ihren Fortschritt deutlich beschleunigen.
+                            </p>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Wie Skill Leveling funktioniert</h3>
+<div class="beginner-card p-6 mb-6">
+<h4 class="text-lg font-semibold mb-4 text-blue-400">📈 Erfahrungen sammeln Faktoren</h4>
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Base XP Quellen:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Komplettrezepte: 10-50 XP</li>
+<li>• Rezept Komplexität Bonus: +5-25 XP</li>
+<li>• Qualitätsbonus: +5-15 XP</li>
+<li>• Erster Bonus: +20-100 XP</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Multiplikator-Effekte:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• XP Boost-Elemente: 1,5-2x XP</li>
+<li>• Veranstaltungsperioden: 1.25-1.5x XP</li>
+<li>• Gruppenkochen: 1.1-1.3x XP</li>
+<li>• Geschicklichkeitsausrüstung: 1.05-1.2x XP</li>
+</ul>
+</div>
+</div>
+</div>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Geschickliche Level Meilensteine</h3>
+<div class="space-y-4 mb-8">
+<div class="bg-green-900/20 border border-green-500/30 p-4 rounded-lg">
+<h5 class="font-semibold text-green-400 mb-2">Levels 1-10: Küchenchef</h5>
+<div class="grid md:grid-cols-2 gap-4 text-sm text-gray-300">
+<div>
+<strong>Entsperren:</strong> Gemeinsame Rezepte, Kochstationen
+                                        </div>
+<div>
+<strong>Schwerpunkt:</strong> Lerne Mechanik, baue Vertrauen, stetiges Einkommen
+                                        </div>
+</div>
+</div>
+<div class="bg-blue-900/20 border border-blue-500/30 p-4 rounded-lg">
+<h5 class="font-semibold text-blue-400 mb-2">Levels 11-25: Lehrling Chef</h5>
+<div class="grid md:grid-cols-2 gap-4 text-sm text-gray-300">
+<div>
+<strong>Entsperren:</strong> Ungewöhnliche Rezepte, verbesserte Erfolgsquoten
+                                        </div>
+<div>
+<strong>Schwerpunkt:</strong> Experiment mit Vielfalt, Qualität verbessern
+                                        </div>
+</div>
+</div>
+<div class="bg-purple-900/20 border border-purple-500/30 p-4 rounded-lg">
+<h5 class="font-semibold text-purple-400 mb-2">Levels 26-50: Skilled Chef</h5>
+<div class="grid md:grid-cols-2 gap-4 text-sm text-gray-300">
+<div>
+<strong>Entsperren:</strong> Seltene Rezepte, fortgeschrittene Stationen, Batch Kochen
+                                        </div>
+<div>
+<strong>Schwerpunkt:</strong> Effizienzoptimierung, Profitmaximierung
+                                        </div>
+</div>
+</div>
+<div class="bg-yellow-900/20 border border-yellow-500/30 p-4 rounded-lg">
+<h5 class="font-semibold text-yellow-400 mb-2">Levels 51+: Meisterkoch</h5>
+<div class="grid md:grid-cols-2 gap-4 text-sm text-gray-300">
+<div>
+<strong>Entsperren:</strong> Epic+ Rezepte, Sonderveranstaltungen, Prestigesystem
+                                        </div>
+<div>
+<strong>Schwerpunkt:</strong> Endspielinhalte, Gemeindeführung, Lehre
+                                        </div>
+</div>
+</div>
+</div>
+<div class="tip-box p-4 rounded-lg">
+<h4 class="font-semibold text-green-400 mb-2">Effiziente Leveling-Strategie</h4>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Kochen Sie die höchste Komplexität Rezept können Sie sich konsequent leisten</li>
+<li>• XP Boost-Elemente für dedizierte Leveling-Sitzungen speichern</li>
+<li>• Probieren Sie neue Rezepte für erstklassige Boni, verschwenden Sie aber keine Zutaten</li>
+<li>• Konzentrieren Sie sich auf Qualität über Quantität – besserer XP und baut gute Gewohnheiten</li>
+</ul>
+</div>
+</section>
+<!-- Earning Money -->
+<section class="mb-12" id="earning-money">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Ihre ersten 1000 Münzen</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Ihre ersten 1000 Münzen zu verdienen ist ein wichtiger Meilenstein, der viele Möglichkeiten eröffnet. Hier sind bewährte Strategien, die für Anfänger arbeiten.
+                            </p>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Low-Risk Geldherstellung Methoden</h3>
+<div class="space-y-6 mb-8">
+<div class="beginner-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-green-400">🥗 Die Salatstrategie</h4>
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Rezept: Einfacher Garten Salat</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• 2x Lettuce (6 Münzen)</li>
+<li>• 1x Tomaten (10 Münzen)</li>
+<li>• 1x Öl (12 Münzen)</li>
+<li><strong>Gesamtkosten:</strong> 34 Münzen</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Ergebnisanalyse:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Verkaufspreis: 50-55 Münzen</li>
+<li>• Gewinn: 16-21 Münzen</li>
+<li>• Kochzeit: 2 Minuten</li>
+<li>• Erfolgsquote: 95%+</li>
+</ul>
+</div>
+</div>
+<div class="mt-4 bg-gray-800/30 p-3 rounded">
+<strong class="text-green-400">Warum es funktioniert:</strong> Niedrige Zutat Kosten, schnelles Kochen, hohe Nachfrage, perfekt für Anfänger
+                                    </div>
+</div>
+<div class="beginner-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-blue-400">🌽 Der Bauernhof Ansatz</h4>
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Erste Schritte:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Kaufen 10x Corn Seeds (5 Münzen pro Stück)</li>
+<li>• Pflanzen in verfügbaren Gartengrundstücken</li>
+<li>• Wasser alle 30 Minuten</li>
+<li>• Ernte nach 2 Stunden</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Rückkehr:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Jede Pflanze liefert 2-3 Mais</li>
+<li>• Corn verkauft für je 8-10 Münzen</li>
+<li>• Gesamtrendite: 160-300 Münzen</li>
+<li>• Nettogewinn: 110-250 Münzen</li>
+</ul>
+</div>
+</div>
+<div class="mt-4 bg-gray-800/30 p-3 rounded">
+<strong class="text-blue-400">Warum es funktioniert:</strong> Passives Einkommen, große Erträge, lehrt Ressourcenplanung
+                                    </div>
+</div>
+</div>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Skalieren Sie Ihr Einkommen</h3>
+<div class="beginner-card p-6 mb-6">
+<h4 class="text-lg font-semibold mb-4 text-purple-400">Die 1000-Coin Roadmap</h4>
+<div class="space-y-4">
+<div class="bg-gray-800/30 p-4 rounded-lg">
+<h5 class="font-semibold text-green-400 mb-2">Phase 1: Überleben (0-200 Münzen)</h5>
+<p class="text-sm text-gray-300 mb-2">Konzentrieren Sie sich auf nicht verlieren Geld während des Lernens</p>
+<ul class="text-xs text-gray-400 space-y-1">
+<li>• Nur auf gemeinsame Rezepte kleben</li>
+<li>• Kaufen Sie Zutaten ein Rezept zu einer Zeit</li>
+<li>• Verkauf an NPCs für garantiertes Einkommen</li>
+<li>• Pflanzen Sie Ihre ersten Samen</li>
+</ul>
+</div>
+<div class="bg-gray-800/30 p-4 rounded-lg">
+<h5 class="font-semibold text-blue-400 mb-2">Phase 2: Wachstum (200-500 Münzen)</h5>
+<p class="text-sm text-gray-300 mb-2">Ausbau des Betriebs und Verbesserung der Effizienz</p>
+<ul class="text-xs text-gray-400 space-y-1">
+<li>• Versuchen Ungewöhnliche Rezepte sorgfältig</li>
+<li>• Zutaten in kleinen Chargen kaufen</li>
+<li>• Investieren Sie im Gartenbau</li>
+<li>• Start Tracking Gewinn/Verlust</li>
+</ul>
+</div>
+<div class="bg-gray-800/30 p-4 rounded-lg">
+<h5 class="font-semibold text-purple-400 mb-2">Phase 3: Beschleunigung (500-1000 Münzen)</h5>
+<p class="text-sm text-gray-300 mb-2">Reinvest Gewinne für exponentielles Wachstum</p>
+<ul class="text-xs text-gray-400 space-y-1">
+<li>• Kochen Sie mehrere Rezepte gleichzeitig</li>
+<li>• Investieren Sie in bessere Ausrüstung</li>
+<li>• Experimentieren mit Spielerhandel</li>
+<li>• Plan für große Einkäufe</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="warning-box p-4 rounded-lg">
+<h4 class="font-semibold text-red-400 mb-2">Gemeinsame Geld-Losing Fehler</h4>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Kauf von teuren Zutaten können Sie sich nicht leisten zu verlieren</li>
+<li>• Komplexe Rezepte zu probieren, bevor einfache zu meistern</li>
+<li>• Nicht verfolgen Sie Ihre tatsächlichen Gewinne vs. Verluste</li>
+<li>• Ihr Geld auf nicht-essentielle Gegenstände verteilen</li>
+</ul>
+</div>
+</section>
+<!-- Common Mistakes -->
+<section class="mb-12" id="common-mistakes">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Häufige Anfänger Fehler</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Das Lernen von Fehlern anderer Spieler kann Ihnen Zeit, Geld und Frustration sparen. Hier sind die häufigsten Fallstricke neue Spieler treffen.
+                            </p>
+<div class="space-y-6">
+<div class="warning-box p-6">
+<h4 class="text-lg font-semibold mb-3 text-red-400">💸 Geldmanagement Fehler</h4>
+<div class="space-y-3">
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Fehler: "Going All-In" zu früh</h5>
+<p class="text-sm text-gray-300 mb-2">Alles Geld auf teure Zutaten für ein "großes Gewinn-Rezept" verteilen</p>
+<p class="text-xs text-green-400"><strong>Lösung:</strong> Risiko niemals mehr als 25% Ihres Geldes auf einem einzigen Rezept</p>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Fehler: Unzulängliche Kosten ignorieren</h5>
+<p class="text-sm text-gray-300 mb-2">Nicht zu berechnen, wenn ein Rezept tatsächlich profitabel vor dem Kochen</p>
+<p class="text-xs text-green-400"><strong>Lösung:</strong> Immer überprüfen: Sell Price - Ingredient Kosten = Reales Ergebnis</p>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Fehler: Einmal zu viel kaufen</h5>
+<p class="text-sm text-gray-300 mb-2">Kauf großer Mengen, die vor der Verwendung verwöhnen</p>
+<p class="text-xs text-green-400"><strong>Lösung:</strong> Kaufen Sie nur, was Sie in den nächsten 2-3 Kochsitzungen verwenden</p>
+</div>
+</div>
+</div>
+<div class="warning-box p-6">
+<h4 class="text-lg font-semibold mb-3 text-yellow-400">⏱️ Zeitmanagement Fehler</h4>
+<div class="space-y-3">
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Fehler: Starten Sie lange Rezepte vor Abloggen</h5>
+<p class="text-sm text-gray-300 mb-2">Beginnen 30+ Minuten Rezepte, wenn Sie nur 10 Minuten zu spielen</p>
+<p class="text-xs text-green-400"><strong>Lösung:</strong> Passende Rezeptlänge zu Ihrer verfügbaren Spielzeit</p>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Fehler: Nicht planen</h5>
+<p class="text-sm text-gray-300 mb-2">Waschzeit rund um die Suche nach Zutaten beim Kochen</p>
+<p class="text-xs text-green-400"><strong>Lösung:</strong> Alle Zutaten sammeln, bevor Sie ein Rezept beginnen</p>
+</div>
+</div>
+</div>
+<div class="warning-box p-6">
+<h4 class="text-lg font-semibold mb-3 text-blue-400">🎯 Strategie Fehler</h4>
+<div class="space-y-3">
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Fehler: Versuchen Sie, alles auf einmal zu tun</h5>
+<p class="text-sm text-gray-300 mb-2">Landwirtschaft, Kochen und Handel gleichzeitig als Anfänger</p>
+<p class="text-xs text-green-400"><strong>Lösung:</strong> Fokus auf einen Bereich bis komfortabel, dann erweitern</p>
+</div>
+<div class="bg-gray-800/30 p-3 rounded">
+<h5 class="font-semibold text-gray-200 mb-1">Fehler: Vergleich mit Advanced Players</h5>
+<p class="text-sm text-gray-300 mb-2">Entmutigt zu werden, indem hochrangige Spieler ihre Leistungen sehen</p>
+<p class="text-xs text-green-400"><strong>Lösung:</strong> Fokussiere dich auf deinen eigenen Fortschritt – jeder begann als Anfänger</p>
+</div>
+</div>
+</div>
+</div>
+<div class="tip-box p-4 rounded-lg mt-6">
+<h4 class="font-semibold text-green-400 mb-2">Die 48-Stunden-Regel</h4>
+<p class="text-sm text-gray-300">
+                                    Wenn Sie Geld auf dem gleichen Rezepttyp zweimal in 48 Stunden verlieren, aufhören, dieses Rezept zu kochen, bis Sie verstehen warum. Es ist besser, kleine, konsequente Gewinne zu erzielen als große, inkonsistente Verluste.
+                                </p>
+</div>
+</section>
+<!-- Next Steps -->
+<section class="mb-12" id="next-steps">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Ihre nächsten Schritte</h2>
+<p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                                Glückwunsch! Sie haben jetzt die Grundlage für den Erfolg in GAG. Hier ist Ihre Roadmap für weiteres Wachstum und Fortschritt.
+                            </p>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Wöchentlicher Progressionsplan</h3>
+<div class="space-y-6 mb-8">
+<div class="step-card p-6">
+<div class="flex items-start mb-4">
+<div class="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-lg flex items-center justify-center text-white font-bold mr-4">W1</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold mb-2 text-green-400">Woche 1: Stiftungen</h4>
+<div class="text-sm text-gray-400 mb-3">Meistern Sie die Grundlagen und bauen Sie Vertrauen</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-6 text-sm">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Tägliche Ziele:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Kochen 3-5 Gemeinsame Rezepte</li>
+<li>• Verfolgen Sie alle Gewinne/Verluste</li>
+<li>• Grundkulturen pflanzen und ernten</li>
+<li>• Entdecken Sie verschiedene Bereiche</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Woche 1 Ziele:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Reach Kochstufe 5-8</li>
+<li>• Akku 300-500 Münzen</li>
+<li>• Master 5 Gemeinsame Rezepte</li>
+<li>• Mitglied einer Community Discord</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="step-card p-6">
+<div class="flex items-start mb-4">
+<div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-lg flex items-center justify-center text-white font-bold mr-4">W2</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold mb-2 text-blue-400">Woche 2: Erweiterung</h4>
+<div class="text-sm text-gray-400 mb-3">Ausschalten und Experimentieren sorgfältig</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-6 text-sm">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Neue Aktivitäten:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Versuchen Sie 2-3 Uncommon Rezepte</li>
+<li>• Ausbau des Gartenbetriebs</li>
+<li>• Experimentieren mit Spielerhandel</li>
+<li>• Besuchen Sie Spezialgeschäfte</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Woche 2 Ziele:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Reach Kochstufe 12-15</li>
+<li>• Akkumulatoren 800-1200 Münzen</li>
+<li>• Erfolgreich komplette 10+ Rezepte</li>
+<li>• Erste Ausrüstung Upgrade</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="step-card p-6">
+<div class="flex items-start mb-4">
+<div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-600 rounded-lg flex items-center justify-center text-white font-bold mr-4">W3+</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold mb-2 text-purple-400">Woche 3+: Spezialisierung</h4>
+<div class="text-sm text-gray-400 mb-3">Wählen Sie Ihren Fokus und optimieren Sie</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-6 text-sm">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Erweiterte Ziele:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Spezialisiert auf bevorzugten Pfad</li>
+<li>• Versuch erstes Seltenes Rezept</li>
+<li>• Lieferantenbeziehungen aufbauen</li>
+<li>• Hilfe neuer Spieler</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Langfristige Ziele:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Essen Kochstufe 20-25</li>
+<li>• Akku 2000+ Münzen</li>
+<li>• Lesen Sie fortgeschrittene Anleitungen</li>
+<li>• Persönliche Ziele festlegen</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Empfohlene Lesung</h3>
+<div class="space-y-4 mb-6">
+<div class="beginner-card p-4">
+<h5 class="font-semibold text-blue-400 mb-2">Wenn Sie bereit für mehr sind:</h5>
+<ul class="text-sm text-gray-300 space-y-2">
+<li>• <strong>Nach Woche 1:</strong> Lesen Sie unseren Leitfaden "10 Tipps für effizientes Kochen"</li>
+<li>• <strong>Nach Woche 2:</strong> Studie "Advanced Ingredient Management Strategien"</li>
+<li>• <strong>Nach Woche 3:</strong> Entdecken Sie "Mastering Prismatic Recipes" für Endspielinhalte</li>
+<li>• <strong>Jedenfalls:</strong> Schauen Sie sich "Ultimate Chris P Orders Guide" für besondere Veranstaltungen an</li>
+</ul>
+</div>
+</div>
+<div class="highlight-box p-6 rounded-lg mb-6">
+<h3 class="text-xl font-semibold mb-4 text-yellow-400">🎉 Erfolg Metrics</h3>
+<p class="text-gray-300 mb-4">Du wirst wissen, dass du die Anfängerphase gemeistert hast, wenn:</p>
+<div class="grid md:grid-cols-2 gap-4">
+<ul class="text-sm text-gray-300 space-y-1">
+<li>✓ Sie profitieren konsequent von gemeinsamen Rezepten</li>
+<li>✓ Sie können die Zutatkosten vorhersagen, ohne Geschäfte zu überprüfen</li>
+<li>✓ Sie verstehen Qualitätsfaktoren und wie Sie sie verbessern</li>
+<li>✓ Sie haben 1000+ Münzen</li>
+</ul>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>✓ Sie haben die Kochstufe 15+ erreicht</li>
+<li>✓ Sie können anderen neuen Spielern helfen mit grundlegenden Fragen</li>
+<li>✓ Sie haben 50+ Rezepte erfolgreich abgeschlossen</li>
+<li>✓ Sie genießen das Spiel und wollen weiter verbessern</li>
+</ul>
+</div>
+</div>
+<div class="text-center">
+<div class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-green-600 to-purple-600 rounded-full text-white font-semibold">
+<span class="mr-2">🚀</span>
+                                    Bereit, Ihre GAG-Reise zu starten? Kochen wir!
+                                </div>
+</div>
+</section>
+<!-- Related Articles -->
+<section class="border-t border-gray-600 pt-8">
+<h3 class="text-2xl font-bold mb-6 text-purple-400">Lernen Sie weiter</h3>
+<div class="grid md:grid-cols-2 gap-6">
+<a class="beginner-card p-6 hover:border-purple-400 transition-colors" href="/blog/10-tips-efficient-cooking-de.html">
+<h4 class="text-lg font-semibold mb-2 text-purple-300">10 Tipps für effizientes Kochen</h4>
+<p class="text-sm text-gray-400">Bereit zu optimieren? Erfahren Sie fortgeschrittene Techniken, um Ihre Kocheffizienz zu steigern.</p>
+</a>
+<a class="beginner-card p-6 hover:border-purple-400 transition-colors" href="/blog/ultimate-chris-p-orders-guide-de.html">
+<h4 class="text-lg font-semibold mb-2 text-purple-300">Ultimate Chris P Orders Guide</h4>
+<p class="text-sm text-gray-400">Meistern Sie das spezielle Ordnungssystem für massive Gewinnchancen.</p>
+</a>
+</div>
+</section>
+</div>
+</article>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-gray-900/50 border-t border-purple-500/20 py-12">
+<div class="container mx-auto px-4">
+<div class="grid md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-lg font-semibold mb-4 text-purple-400">GAG Rezeptführer</h3>
+<p class="text-gray-400 text-sm">Ihre ultimative Grow ein Garten Rezept Ressource.</p>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4 text-purple-400">Schnelle Links</h4>
+<ul class="space-y-2">
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/index-de.html">Home</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/about-de.html">Über uns</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/blog/">Blog</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/contact-de.html">Kontakt</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4 text-purple-400">Recht</h4>
+<ul class="space-y-2">
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/privacy-de.html">Datenschutz</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/terms-de.html">Geschäftsbedingungen</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/cookie-policy-de.html">Cookie-Richtlinie</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/disclaimer-de.html">Disclaimer</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4 text-purple-400">Verbindung</h4>
+<p class="text-gray-400 text-sm mb-4">Bleiben Sie mit den neuesten Rezepten und Features aktualisiert.</p>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-gray-800 text-center text-gray-400 text-sm">
+<p>GAG 2024 Recipe Guide. Alle Rechte vorbehalten. Nicht mit Roblox Corporation verbunden.</p>
+</div>
+</div>
+</footer>
+<!-- Service Worker -->
+<script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js').catch(() => {});
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mastering Prismatic Rezepte: Kompletter Handwerksführer - GAG Rezeptführer</title>
+<meta content="Entsperren Sie die Geheimnisse der prismatischen Rezepte in Grow a Garden mit unserer detaillierten Anleitung. Lerne Zutatkombinationen, Erfolgsquoten und Gewinnmaximierungsstrategien." name="description"/>
+<meta content="prismatische Rezepte, wachsen einen Garten Handwerk, gag prismatische Führung, roblox Kochen fortgeschritten, prismatische Zutaten" name="keywords"/>
+<meta content="#7B5CFF" name="theme-color"/>
+<!-- Open Graph Meta Tags -->
+<meta content="Mastering Prismatic Rezepte - GAG Rezeptführer" property="og:title"/>
+<meta content="Master Prismenrezept mit fortschrittlichen Techniken und Gewinnoptimierungsstrategien." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://gagrecipe.xyz/blog/mastering-prismatic-recipes-de.html" property="og:url"/>
+<!-- Twitter Card Meta Tags -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Mastering Prismatic Rezepte - GAG Rezeptführer" name="twitter:title"/>
+<meta content="Master Prismenrezept mit fortschrittlichen Techniken und Gewinnoptimierungsstrategien." name="twitter:description"/>
+<!-- Favicon -->
+<link href="../favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="../favicon.png" rel="icon" type="image/png"/>
+<!-- Analytics Scripts -->
+<script data-domain="gagrecipe.xyz" defer="" src="https://click.pageview.click/js/script.js"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-8CL2LCLZEP"></script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-8CL2LCLZEP');
+    </script>
+<!-- Google AdSense -->
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6762879731814955"></script>
+<!-- Stylesheets -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="../assets/css/components.css" rel="stylesheet"/>
+<script defer="" src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<!-- Custom Tailwind Config -->
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rarity': {
+                            'common': '#9CA3AF',
+                            'uncommon': '#10B981',
+                            'rare': '#3B82F6',
+                            'epic': '#8B5CF6',
+                            'legendary': '#F59E0B',
+                            'prismatic': '#EC4899',
+                            'divine': '#EF4444'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background: linear-gradient(135deg, #0E0E14 0%, #1A1A22 100%);
+            color: #EAEAF2;
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #7B5CFF 0%, #9F88FF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .prismatic-gradient {
+            background: linear-gradient(135deg, #EC4899, #BE185D, #7C3AED);
+            animation: prismatic-pulse 3s ease-in-out infinite;
+        }
+        
+        @keyframes prismatic-pulse {
+            0%, 100% { 
+                background: linear-gradient(135deg, #EC4899, #BE185D, #7C3AED);
+            }
+            50% { 
+                background: linear-gradient(135deg, #7C3AED, #EC4899, #F59E0B);
+            }
+        }
+        
+        .article-content {
+            background: rgba(30, 30, 39, 0.8);
+            border: 1px solid rgba(123, 92, 255, 0.3);
+            backdrop-filter: blur(12px);
+        }
+        
+        .toc-card {
+            background: rgba(26, 26, 34, 0.9);
+            border: 1px solid rgba(123, 92, 255, 0.2);
+            backdrop-filter: blur(8px);
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(123, 92, 255, 0.1), rgba(236, 72, 153, 0.05));
+            border-left: 4px solid #7B5CFF;
+        }
+        
+        .recipe-card {
+            background: rgba(26, 26, 34, 0.7);
+            border: 1px solid rgba(236, 72, 153, 0.3);
+            border-radius: 12px;
+            backdrop-filter: blur(8px);
+            transition: all 0.3s ease;
+        }
+        
+        .recipe-card:hover {
+            border-color: rgba(236, 72, 153, 0.5);
+            transform: translateY(-2px);
+        }
+        
+        .ingredient-card {
+            background: rgba(26, 26, 34, 0.5);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .ingredient-card:hover {
+            border-color: rgba(16, 185, 129, 0.5);
+        }
+        
+        .success-rate {
+            background: linear-gradient(90deg, #10B981, #059669);
+            border-radius: 20px;
+            padding: 2px 8px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        
+        .profit-badge {
+            background: linear-gradient(90deg, #F59E0B, #D97706);
+            border-radius: 20px;
+            padding: 2px 8px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        
+        .rarity-badge {
+            background: linear-gradient(90deg, #EC4899, #BE185D);
+            border-radius: 20px;
+            padding: 2px 8px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+    </style>
+<!-- Structured Data -->
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Mastering Prismatic Recipes: Complete Crafting Guide",
+        "description": "Comprehensive guide to prismatic recipe crafting in Grow a Garden, including ingredient combinations, success rates, and optimization strategies.",
+        "author": {
+            "@type": "Organization",
+            "name": "GAG Recipe Guide"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "GAG Recipe Guide"
+        },
+        "datePublished": "2024-12-18",
+        "dateModified": "2024-12-18",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://gagrecipe.xyz/blog/mastering-prismatic-recipes.html"
+        }
+    }
+    </script>
+</head>
+<body>
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-gray-900/80 backdrop-blur-md border-b border-purple-500/20">
+<div class="container mx-auto px-4 py-4">
+<div class="flex items-center justify-between">
+<a class="flex items-center space-x-3" href="/index-de.html">
+<img alt="GAG Rezept Logo" class="w-10 h-10 rounded-lg" src="../favicon.png"/>
+<span class="text-xl font-bold gradient-text">GAG Rezeptführer</span>
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-gray-300 hover:text-purple-400 transition" href="/index-de.html">Home</a>
+<a class="text-gray-300 hover:text-purple-400 transition" href="/about-de.html">Über uns</a>
+<a class="text-purple-400 font-medium" href="/blog/">Blog</a>
+<a class="text-gray-300 hover:text-purple-400 transition" href="/contact-de.html">Kontakt</a>
+</div>
+</div>
+</div>
+</nav>
+<!-- Article Header -->
+<header class="pt-32 pb-16 text-center">
+<div class="container mx-auto px-4 max-w-4xl">
+<div class="mb-6">
+<span class="inline-flex px-4 py-2 bg-pink-600/20 text-pink-300 rounded-full text-sm font-medium prismatic-gradient">
+                    Prismatische Anleitung
+                </span>
+</div>
+<h1 class="text-4xl md:text-6xl font-bold mb-6 gradient-text leading-tight">
+                Mastering Prismatische Rezepte
+            </h1>
+<p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                Entsperren Sie die Geheimnisse der wertvollsten Gerichte in Grow a Garden mit unserem kompletten prismatischen Handwerksführer
+            </p>
+<div class="flex items-center justify-center space-x-6 text-gray-400 text-sm">
+<div class="flex items-center space-x-2">
+<svg class="w-4 h-4" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" fill-rule="evenodd"></path>
+</svg>
+<time>18. Dezember 2024</time>
+</div>
+<div class="flex items-center space-x-2">
+<svg class="w-4 h-4" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" fill-rule="evenodd"></path>
+</svg>
+<span>12 min lesen</span>
+</div>
+<div class="flex items-center space-x-2">
+<svg class="w-4 h-4" fill="currentColor" viewbox="0 0 20 20">
+<path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+</svg>
+<span>Erweiterte Anleitung</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pb-20">
+<div class="container mx-auto px-4 max-w-7xl">
+<div class="grid lg:grid-cols-4 gap-8">
+<!-- Table of Contents -->
+<aside class="lg:col-span-1">
+<div class="toc-card rounded-2xl p-6 sticky top-24">
+<h3 class="text-lg font-bold mb-4 text-purple-400">Inhaltsverzeichnis</h3>
+<nav class="space-y-2 text-sm">
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#introduction">Was sind Prismatische Rezepte?</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#ingredient-guide">Prismatische Ingredient Guide</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#crafting-mechanics">Handwerksmechanik</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#recipe-database">Vollständige Rezeptdatenbank</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#optimization-strategies">Optimierungsstrategien</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#profit-analysis">Ergebnisanalyse</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#advanced-techniques">Erweiterte Techniken</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#troubleshooting">Gemeinsame Themen</a>
+<a class="block text-gray-300 hover:text-purple-400 transition py-1" href="#conclusion">Schlußfolgerung</a>
+</nav>
+</div>
+</aside>
+<!-- Article Content -->
+<article class="lg:col-span-3">
+<div class="article-content rounded-2xl p-8 md:p-12">
+<!-- Introduction -->
+<section class="mb-12" id="introduction">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Was sind Prismatische Rezepte?</h2>
+<p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                                Prismatische Rezepte stellen das Wunder der kulinarischen Leistung in Grow a Garden dar. Diese seltenen, hochwertigen Gerichte erfordern spezielle prismatische Zutaten und bieten außergewöhnliche Belohnungen, aber sie kommen mit einzigartigen Herausforderungen und Mechaniken, die Anfänger Köche von Meistern trennen.
+                            </p>
+<div class="highlight-box p-6 rounded-lg mb-6">
+<h3 class="text-xl font-semibold mb-3 text-pink-400">💎 Schlüsselmerkmale der Prismatischen Rezepte</h3>
+<ul class="text-gray-300 space-y-2">
+<li>• <strong class="text-pink-400">3-5x höhere Belohnungen</strong> als gleichwertige nicht-prismatische Gerichte</li>
+<li>• <strong class="text-yellow-400">Einzigartige Kochmechanik</strong> mit Erfolgswahrscheinlichkeitssystemen</li>
+<li>• <strong class="text-green-400">Besondere Bestandteile</strong> das nicht substituiert sein kann</li>
+<li>• <strong class="text-blue-400">Erweiterte Kochzeiten</strong> von 25-120 Minuten</li>
+</ul>
+</div>
+<p class="text-gray-300 leading-relaxed mb-6">
+                                Im Gegensatz zu Standardrezepten haben prismatische Gerichte variable Erfolgsraten basierend auf Ihrer Kochkünste, Zutatenqualität und Zubereitungsmethode. Ein gescheitertes Prismenrezept verschwendet nicht nur Zeit – es verbraucht alle Zutaten, ohne etwas zu produzieren, was ein richtiges Verständnis für eine profitable Kochkunst entscheidend macht.
+                            </p>
+<div class="bg-gradient-to-r from-pink-500/10 to-purple-500/10 border border-pink-400/30 rounded-lg p-6">
+<h4 class="text-lg font-semibold text-pink-400 mb-3">🎯 Warum Master Prismatic Rezepte?</h4>
+<p class="text-gray-300 text-sm">
+                                    Top Spieler verdienen 60-80% ihres Einkommens aus prismatischen Gerichten, obwohl sie nur 15% ihres gesamten Kochvolumens repräsentieren. Die Gewinnspannen sind einfach zu gut, um ernsthafte Spieler zu ignorieren.
+                                </p>
+</div>
+</section>
+<!-- Ingredient Guide -->
+<section class="mb-12" id="ingredient-guide">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Prismatische Ingredient Guide</h2>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Prismatische Inhaltsstoffe verstehen</h3>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Prismatische Zutaten sind seltene Materialien, die nicht in regelmäßigen Gärten angebaut werden können. Sie müssen durch spezielle Mittel erhalten werden und einzigartige Eigenschaften haben, die Rezepterfolgsraten beeinflussen.
+                            </p>
+<h4 class="text-xl font-semibold mb-4 text-pink-400">Primäre Prismatische Inhaltsstoffe</h4>
+<div class="grid md:grid-cols-2 gap-4 mb-8">
+<div class="ingredient-card p-4">
+<div class="flex items-center mb-3">
+<div class="w-12 h-12 prismatic-gradient rounded-lg flex items-center justify-center text-2xl mr-3">🥕</div>
+<div>
+<h5 class="font-semibold text-orange-400">Prismatische Karotte</h5>
+<p class="text-xs text-gray-400">Gemüse • Rare</p>
+</div>
+</div>
+<div class="space-y-1 text-sm text-gray-300">
+<div class="flex justify-between">
+<span>Quelle:</span>
+<span class="text-blue-400">Kristallhöhlen</span>
+</div>
+<div class="flex justify-between">
+<span>Drop Rate:</span>
+<span class="success-rate text-white">12%</span>
+</div>
+<div class="flex justify-between">
+<span>Marktpreis:</span>
+<span class="text-yellow-400">450-600 Münzen</span>
+</div>
+</div>
+</div>
+<div class="ingredient-card p-4">
+<div class="flex items-center mb-3">
+<div class="w-12 h-12 prismatic-gradient rounded-lg flex items-center justify-center text-2xl mr-3">🌸</div>
+<div>
+<h5 class="font-semibold text-pink-400">Knochenblüte</h5>
+<p class="text-xs text-gray-400">Blume • Epic</p>
+</div>
+</div>
+<div class="space-y-1 text-sm text-gray-300">
+<div class="flex justify-between">
+<span>Quelle:</span>
+<span class="text-blue-400">Skelettgärten</span>
+</div>
+<div class="flex justify-between">
+<span>Drop Rate:</span>
+<span class="success-rate text-white">8 %</span>
+</div>
+<div class="flex justify-between">
+<span>Marktpreis:</span>
+<span class="text-yellow-400">800-1200 Münzen</span>
+</div>
+</div>
+</div>
+<div class="ingredient-card p-4">
+<div class="flex items-center mb-3">
+<div class="w-12 h-12 prismatic-gradient rounded-lg flex items-center justify-center text-2xl mr-3">🧂</div>
+<div>
+<h5 class="font-semibold text-blue-400">Kristallsalz</h5>
+<p class="text-xs text-gray-400">Mineral • Legende</p>
+</div>
+</div>
+<div class="space-y-1 text-sm text-gray-300">
+<div class="flex justify-between">
+<span>Quelle:</span>
+<span class="text-blue-400">Tiefen</span>
+</div>
+<div class="flex justify-between">
+<span>Drop Rate:</span>
+<span class="success-rate text-white">5%</span>
+</div>
+<div class="flex justify-between">
+<span>Marktpreis:</span>
+<span class="text-yellow-400">1200-1800 Münzen</span>
+</div>
+</div>
+</div>
+<div class="ingredient-card p-4">
+<div class="flex items-center mb-3">
+<div class="w-12 h-12 prismatic-gradient rounded-lg flex items-center justify-center text-2xl mr-3">🍄</div>
+<div>
+<h5 class="font-semibold text-purple-400">Void Pilz</h5>
+<p class="text-xs text-gray-400">Fungi • Prismatisch</p>
+</div>
+</div>
+<div class="space-y-1 text-sm text-gray-300">
+<div class="flex justify-between">
+<span>Quelle:</span>
+<span class="text-blue-400">Schattenreich</span>
+</div>
+<div class="flex justify-between">
+<span>Drop Rate:</span>
+<span class="success-rate text-white">%</span>
+</div>
+<div class="flex justify-between">
+<span>Marktpreis:</span>
+<span class="text-yellow-400">2000-3500 Münzen</span>
+</div>
+</div>
+</div>
+</div>
+<h4 class="text-xl font-semibold mb-4 text-green-400">Inhaltsstoffe Qualität und Wirkungen</h4>
+<p class="text-gray-300 mb-4 leading-relaxed">
+                                Prismatische Zutaten kommen in verschiedenen Qualitätsstufen, die deutlich beeinflussen Rezept Erfolgsraten und Endgerichtswert:
+                            </p>
+<div class="overflow-x-auto mb-6">
+<table class="w-full border border-gray-600 rounded-lg overflow-hidden">
+<thead class="bg-purple-600/30">
+<tr>
+<th class="px-4 py-3 text-left text-purple-300 font-semibold">Qualität</th>
+<th class="px-4 py-3 text-left text-purple-300 font-semibold">Erfolgsquote Bonus</th>
+<th class="px-4 py-3 text-left text-purple-300 font-semibold">Wert Multiplikator</th>
+<th class="px-4 py-3 text-left text-purple-300 font-semibold">Erwerb</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-600">
+<tr class="bg-gray-800/30">
+<td class="px-4 py-3 text-gray-300">Basis</td>
+<td class="px-4 py-3 text-gray-300">+0%</td>
+<td class="px-4 py-3 text-gray-300">1,0 %</td>
+<td class="px-4 py-3 text-gray-400">Standardtropfen</td>
+</tr>
+<tr class="bg-gray-800/20">
+<td class="px-4 py-3 text-gray-300">Gut.</td>
+<td class="px-4 py-3 text-green-400">+10%</td>
+<td class="px-4 py-3 text-yellow-400">1.15x</td>
+<td class="px-4 py-3 text-gray-400">Glückliche Tropfen</td>
+</tr>
+<tr class="bg-gray-800/30">
+<td class="px-4 py-3 text-gray-300">Über uns</td>
+<td class="px-4 py-3 text-green-400">+25%</td>
+<td class="px-4 py-3 text-yellow-400">1.35x</td>
+<td class="px-4 py-3 text-gray-400">Seltene Ereignisse</td>
+</tr>
+<tr class="bg-gray-800/20">
+<td class="px-4 py-3 text-gray-300">Perfekt.</td>
+<td class="px-4 py-3 text-green-400">+50%</td>
+<td class="px-4 py-3 text-yellow-400">1.75x</td>
+<td class="px-4 py-3 text-gray-400">Standorte</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Crafting Mechanics -->
+<section class="mb-12" id="crafting-mechanics">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Verstehen von Handwerksmechanik</h2>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Erfolgsquote System</h3>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Im Gegensatz zu regulären Rezepten mit garantiertem Erfolg verwenden prismatische Gerichte ein wahrscheinliches System. Ihre Erfolgsquote wird durch mehrere Faktoren bestimmt, die Sie durch Vorbereitung und Geschicklichkeitsentwicklung beeinflussen können.
+                            </p>
+<div class="highlight-box p-6 rounded-lg mb-6">
+<h4 class="text-xl font-semibold mb-4 text-yellow-400">📊 Erfolgsquote Berechnung</h4>
+<div class="bg-gray-900/50 p-4 rounded-lg font-mono text-sm mb-4">
+<div class="text-green-400">Base Success Rate + Kochen Skill Bonus + Ingredient Qualität Bonus + Ausrüstung Bonus - Rezept Schwierigkeiten</div>
+</div>
+<div class="grid md:grid-cols-2 gap-4 text-sm">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Positive Faktoren:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Hohe Kochfähigkeit Niveau</li>
+<li>• Qualitätskomponenten</li>
+<li>• Erweiterte Kochgeräte</li>
+<li>• Perfektes Timing</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Negative Faktoren:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Rezept Komplexität</li>
+<li>• Zutatsubstitutionen</li>
+<li>• Kochen während der Arbeitsstunden</li>
+<li>• Niedriger Hunger/Energie</li>
+</ul>
+</div>
+</div>
+</div>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Der Prismatische Kochprozess</h3>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Prismatische Kochen umfasst mehrere verschiedene Phasen, die jeweils mit eigenen Mechanik und Anforderungen:
+                            </p>
+<div class="space-y-6 mb-8">
+<div class="recipe-card p-6 border-l-4 border-blue-400">
+<h4 class="text-lg font-bold mb-3 text-blue-400">Phase 1: Vorbereitung (0-10 Minuten)</h4>
+<p class="text-gray-300 mb-3">
+                                        Während dieser Phase werden Zutaten verarbeitet und vereinigt. Die Qualität Ihrer Vorbereitung wirkt sich direkt auf die endgültige Erfolgsquote aus.
+                                    </p>
+<div class="bg-gray-800/30 p-3 rounded text-sm">
+<strong class="text-blue-400">Schlüsselaktionen:</strong> Ingredient Inspektion, Temperaturregelung, Zeitsynchronisation
+                                    </div>
+</div>
+<div class="recipe-card p-6 border-l-4 border-yellow-400">
+<h4 class="text-lg font-bold mb-3 text-yellow-400">Phase 2: Kochen (10-90% der Gesamtzeit)</h4>
+<p class="text-gray-300 mb-3">
+                                        Die Hauptkochphase, in der prismatische Reaktionen auftreten. Überwachung und Anpassungen können vorgenommen werden, aber sie kosten Energie.
+                                    </p>
+<div class="bg-gray-800/30 p-3 rounded text-sm">
+<strong class="text-yellow-400">Schlüsselaktionen:</strong> Temperaturüberwachung, Rührung, Energiemanagement
+                                    </div>
+</div>
+<div class="recipe-card p-6 border-l-4 border-green-400">
+<h4 class="text-lg font-bold mb-3 text-green-400">Phase 3: Finalisierung (Ende 10 Minuten)</h4>
+<p class="text-gray-300 mb-3">
+                                        Die kritische Endphase, in der Erfolg oder Misserfolg bestimmt wird. Keine Anpassungen möglich, aber Sie können Wahrscheinlichkeitsindikatoren sehen.
+                                    </p>
+<div class="bg-gray-800/30 p-3 rounded text-sm">
+<strong class="text-green-400">Schlüsselaktionen:</strong> Warten, Monitoranzeigen, Vorbereitung auf Ergebnisse
+                                    </div>
+</div>
+</div>
+</section>
+<!-- Recipe Database -->
+<section class="mb-12" id="recipe-database">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Vollständige Prismatik Rezeptdatenbank</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Hier ist eine umfassende Datenbank aller bekannten Prismenrezepte, organisiert von Schwierigkeit und Rentabilität. Jedes Rezept enthält detaillierte Statistiken, um Ihnen zu helfen, fundierte Kochentscheidungen zu treffen.
+                            </p>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Anfänger Prismatische Rezepte</h3>
+<div class="space-y-4 mb-8">
+<div class="recipe-card p-6">
+<div class="flex items-start justify-between mb-4">
+<div class="flex items-center">
+<div class="w-16 h-16 prismatic-gradient rounded-lg flex items-center justify-center text-3xl mr-4">🥗</div>
+<div>
+<h4 class="text-xl font-bold text-pink-400">Prismatische Salat</h4>
+<p class="text-gray-400 text-sm">Anfänger • Gemüse</p>
+</div>
+</div>
+<div class="text-right">
+<div class="profit-badge text-white mb-1">2.500 Münzen</div>
+<div class="text-sm text-gray-400">8 min Kochen</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-6 mb-4">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Zutaten erforderlich:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• 2x Prismatische Karotte</li>
+<li>• 1x Kristallsalz</li>
+<li>• 3x Regulärer Salat</li>
+<li>• 1x Olivenöl</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Erfolgsstatistik:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Basiserfolgsquote: <span class="success-rate text-white">75 %</span></li>
+<li>• Qualifikation erforderlich: 25+</li>
+<li>• Investitionskosten: ~1,200 Münzen</li>
+<li>• ROI: <span class="text-green-400">108%</span></li>
+</ul>
+</div>
+</div>
+<div class="bg-gray-800/30 p-3 rounded text-sm text-gray-400">
+<strong class="text-pink-400">Pro Tipp:</strong> Perfekt zum Lernen prismatische Mechanik. Hohe Erfolgsquote und geringe Investitionen machen es ideal für Geschicklichkeitsbau.
+                                    </div>
+</div>
+<div class="recipe-card p-6">
+<div class="flex items-start justify-between mb-4">
+<div class="flex items-center">
+<div class="w-16 h-16 prismatic-gradient rounded-lg flex items-center justify-center text-3xl mr-4">🍲</div>
+<div>
+<h4 class="text-xl font-bold text-pink-400">Kristallsuppe</h4>
+<p class="text-gray-400 text-sm">Anfänger • Flüssigkeit</p>
+</div>
+</div>
+<div class="text-right">
+<div class="profit-badge text-white mb-1">3.200 Münzen</div>
+<div class="text-sm text-gray-400">15 min Koch</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-6 mb-4">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Zutaten erforderlich:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• 1x Bone Blossom</li>
+<li>• 2x Kristallsalz</li>
+<li>• 4x Wasser</li>
+<li>• 2x Reguläre Kräuter</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Erfolgsstatistik:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Basiserfolgsquote: <span class="success-rate text-white">70%</span></li>
+<li>• Qualifikation erforderlich: 30+</li>
+<li>• Investitionskosten: ~ 1.800 Münzen</li>
+<li>• ROI: <span class="text-green-400">78%</span></li>
+</ul>
+</div>
+</div>
+<div class="bg-gray-800/30 p-3 rounded text-sm text-gray-400">
+<strong class="text-pink-400">Pro Tipp:</strong> Lange Kochzeit, aber ausgezeichnete XP Gewinne. Uhr für Temperaturschwankungen in der mittleren Phase.
+                                    </div>
+</div>
+</div>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Fortgeschrittene Prismatische Rezepte</h3>
+<div class="space-y-4 mb-8">
+<div class="recipe-card p-6">
+<div class="flex items-start justify-between mb-4">
+<div class="flex items-center">
+<div class="w-16 h-16 prismatic-gradient rounded-lg flex items-center justify-center text-3xl mr-4">🍕</div>
+<div>
+<h4 class="text-xl font-bold text-pink-400">Wo ist das?</h4>
+<p class="text-gray-400 text-sm">Fortgeschrittene • Hauptmenü</p>
+</div>
+</div>
+<div class="text-right">
+<div class="profit-badge text-white mb-1">8.500 Münzen</div>
+<div class="text-sm text-gray-400">45 min Koch</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-6 mb-4">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Zutaten erforderlich:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• 1x Void Pilz</li>
+<li>• 2x Bone Blossom</li>
+<li>• 1x Göttlicher Weizen</li>
+<li>• 3x Prismatische Karotte</li>
+<li>• 2x Kristallsalz</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Erfolgsstatistik:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Basiserfolgsquote: <span class="success-rate text-white">45 %</span></li>
+<li>• Qualifikation erforderlich: 75+</li>
+<li>• Investitionskosten: ~5,200 Münzen</li>
+<li>• ROI: <span class="text-green-400">63%</span></li>
+</ul>
+</div>
+</div>
+<div class="bg-gray-800/30 p-3 rounded text-sm text-gray-400">
+<strong class="text-pink-400">Warnung:</strong> High-Risiko, hoch-reward Rezept. Nur versuchen mit überlegenen Qualität Zutaten und perfekte Vorbereitung.
+                                    </div>
+</div>
+</div>
+</section>
+<!-- Optimization Strategies -->
+<section class="mb-12" id="optimization-strategies">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Optimierungsstrategien</h2>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Maximierung der Erfolgsquoten</h3>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Konsistenter Erfolg mit prismatischen Rezepten erfordert strategische Optimierung über mehrere Faktoren. Hier sind die bewährten Methoden, die von Top-Spielern verwendet werden:
+                            </p>
+<div class="space-y-6 mb-8">
+<div class="recipe-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-yellow-400">🎯 Skill Level Optimierung</h4>
+<p class="text-gray-300 mb-4">
+                                        Ihr Kochgeschick Level ist der wichtigste Faktor im prismatischen Erfolg. Konzentrieren Sie sich auf das Niveau effizient, bevor Sie hochwertige Rezepte versuchen.
+                                    </p>
+<div class="grid md:grid-cols-2 gap-4">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Fast Leveling Strategie:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Koch Prismatisch Salate wiederholt</li>
+<li>• Verwenden Sie XP-Boost-Elemente während der Sitzungen</li>
+<li>• Tägliche Kochprobleme</li>
+<li>• Teilnahme an Kochveranstaltungen</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Skill Milestones:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Ebene 25: Beginner Prismenrezepte</li>
+<li>• Level 50: Zwischenrezepte</li>
+<li>• Level 75: Erweiterte Rezepte</li>
+<li>• Level 100: Master Tier Rezepte</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="recipe-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-green-400">💎 Ingredient Qualitätsmanagement</h4>
+<p class="text-gray-300 mb-4">
+                                        Überlegene und perfekte Qualität Zutaten können Ihre Erfolgsquote um bis zu 50% erhöhen, so dass sie die zusätzliche Investition für teure Rezepte wert.
+                                    </p>
+<div class="bg-gray-800/30 p-4 rounded-lg">
+<h5 class="font-semibold text-gray-200 mb-2">Qualität Investitionen Strategie:</h5>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2 text-sm">
+<div class="text-center">
+<div class="text-red-400 font-semibold">Niedriger Wert</div>
+<div class="text-gray-400">Basis</div>
+</div>
+<div class="text-center">
+<div class="text-yellow-400 font-semibold">Mittelwert</div>
+<div class="text-gray-400">Verwenden Sie Fein</div>
+</div>
+<div class="text-center">
+<div class="text-green-400 font-semibold">Hoher Wert</div>
+<div class="text-gray-400">Verwenden Sie Superior</div>
+</div>
+<div class="text-center">
+<div class="text-purple-400 font-semibold">Premium</div>
+<div class="text-gray-400">Verwenden Sie perfekt</div>
+</div>
+</div>
+</div>
+</div>
+<div class="recipe-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-blue-400">・ Ausrüstung und Umwelt</h4>
+<p class="text-gray-300 mb-4">
+                                        Fortgeschrittene Kochgeräte und optimale Kücheneinrichtung bieten signifikante Boni zu prismatischen Rezept-Erfolgsraten.
+                                    </p>
+<div class="grid md:grid-cols-2 gap-4 text-sm">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Wesentliche Ausrüstung:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Prismatic Stove (+15% Erfolg)</li>
+<li>• Kristallmischung Schalen (+10% Qualität)</li>
+<li>• Temperaturregelung (+8% Erfolg)</li>
+<li>• Ingredient Reservierungseinheit</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Küchenoptimierung:</h5>
+<ul class="text-gray-300 space-y-1">
+<li>• Saubere Küche (+5% Erfolg)</li>
+<li>• angemessene Beleuchtung</li>
+<li>• Richtige Belüftung</li>
+<li>• Organisierte Zutatlagerung</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Profit Analysis -->
+<section class="mb-12" id="profit-analysis">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Umfassende Ergebnisanalyse</h2>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Das Verständnis der Wirtschaftlichkeit der prismatischen Kochkunst ist für den langfristigen Erfolg entscheidend. Hier eine detaillierte Analyse von Rentabilitätsfaktoren und Optimierungsstrategien.
+                            </p>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Risikobewertung</h3>
+<div class="overflow-x-auto mb-8">
+<table class="w-full border border-gray-600 rounded-lg overflow-hidden">
+<thead class="bg-purple-600/30">
+<tr>
+<th class="px-4 py-3 text-left text-purple-300 font-semibold">Rezept</th>
+<th class="px-4 py-3 text-left text-purple-300 font-semibold">Investitionen</th>
+<th class="px-4 py-3 text-left text-purple-300 font-semibold">Erfolgsquote</th>
+<th class="px-4 py-3 text-left text-purple-300 font-semibold">Voraussichtliche Rückkehr</th>
+<th class="px-4 py-3 text-left text-purple-300 font-semibold">Risiko</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-600">
+<tr class="bg-gray-800/30">
+<td class="px-4 py-3 text-gray-300">Prismatische Salat</td>
+<td class="px-4 py-3 text-yellow-400">1,200</td>
+<td class="px-4 py-3"><span class="success-rate text-white">75 %</span></td>
+<td class="px-4 py-3 text-green-400">+1,675</td>
+<td class="px-4 py-3 text-green-400">Niedrig</td>
+</tr>
+<tr class="bg-gray-800/20">
+<td class="px-4 py-3 text-gray-300">Kristallsuppe</td>
+<td class="px-4 py-3 text-yellow-400">1,800</td>
+<td class="px-4 py-3"><span class="success-rate text-white">70%</span></td>
+<td class="px-4 py-3 text-green-400">+1,440</td>
+<td class="px-4 py-3 text-green-400">Niedrig</td>
+</tr>
+<tr class="bg-gray-800/30">
+<td class="px-4 py-3 text-gray-300">Prismatische Pasta</td>
+<td class="px-4 py-3 text-yellow-400">3,200</td>
+<td class="px-4 py-3"><span class="success-rate text-white">60%</span></td>
+<td class="px-4 py-3 text-green-400">+2,280</td>
+<td class="px-4 py-3 text-yellow-400">Mittel</td>
+</tr>
+<tr class="bg-gray-800/20">
+<td class="px-4 py-3 text-gray-300">Wo ist das?</td>
+<td class="px-4 py-3 text-yellow-400">5,200</td>
+<td class="px-4 py-3"><span class="success-rate text-white">45 %</span></td>
+<td class="px-4 py-3 text-green-400">+1,625</td>
+<td class="px-4 py-3 text-red-400">hoch</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="highlight-box p-6 rounded-lg mb-8">
+<h4 class="text-xl font-semibold mb-4 text-yellow-400">💰 Erwartete Wertberechnung</h4>
+<div class="bg-gray-900/50 p-4 rounded-lg font-mono text-sm mb-4">
+<div class="text-green-400">Erwartetes Ergebnis = (Erfolgsquote × Umsatz) - Investitionskosten</div>
+</div>
+<p class="text-gray-300 text-sm">
+                                    Diese Formel enthält die Wahrscheinlichkeit von Ausfall und Zutatverlust. Berechnen Sie immer den erwarteten Wert, bevor Sie zu teuren Rezepten verpflichten.
+                                </p>
+</div>
+</section>
+<!-- Advanced Techniques -->
+<section class="mb-12" id="advanced-techniques">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Erweiterte Techniken</h2>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Batch Kochstrategie</h3>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Erweiterte Spieler verwenden Batch-Koch, um das Risiko zu minimieren und die Effizienz zu maximieren. Diese Technik beinhaltet das Kochen mehrerer prismatischer Gerichte gleichzeitig, um das Risiko über ein Portfolio zu verbreiten.
+                            </p>
+<div class="recipe-card p-6 mb-8">
+<h4 class="text-lg font-semibold mb-3 text-purple-400">🎲 Portfolioansatz</h4>
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Konservatives Portfolio:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• 60% Low-Risiko Rezepte (Prismatic Salad)</li>
+<li>• 30% Mittel-Risiko Rezepte (Crystal Soup)</li>
+<li>• 10% Hochrisikorezepte (Void Pizza)</li>
+<li>• Voraussichtliche Rückgabe: 45-55%</li>
+</ul>
+</div>
+<div>
+<h5 class="font-semibold text-gray-200 mb-2">Aggressive Portfolio:</h5>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• 20% Low-Risk Rezepte</li>
+<li>• 40% Mittelrisikorezepte</li>
+<li>• 40% Hochrisikorezepte</li>
+<li>• Voraussichtliche Rückkehr: 35-75%</li>
+</ul>
+</div>
+</div>
+</div>
+<h3 class="text-2xl font-semibold mb-4 text-gray-200">Marktwertung</h3>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Prismatische Zutatpreise schwanken basierend auf Angebot und Nachfrage. Erfolgreiche Spieler verfolgen Markttrends und Zeit ihre Kochsitzungen für maximale Profitabilität.
+                            </p>
+<div class="space-y-4">
+<div class="recipe-card p-6">
+<h4 class="text-lg font-semibold mb-3 text-green-400">📈 Preis Tracking Strategie</h4>
+<ul class="text-sm text-gray-300 space-y-2">
+<li>• Überwachen Sie die Zutatpreise täglich</li>
+<li>• Kaufen Sie während der Wochenendversorgung</li>
+<li>• Fertiggerichte in Spitzenzeiten verkaufen</li>
+<li>• Verfolgen Sie saisonale Ereignisse, die die Preise beeinflussen</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Troubleshooting -->
+<section class="mb-12" id="troubleshooting">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Gemeinsame Themen und Lösungen</h2>
+<div class="space-y-6">
+<div class="recipe-card p-6 border-l-4 border-red-400">
+<h4 class="text-lg font-semibold mb-3 text-red-400">🔧 Niedrige Erfolgsraten</h4>
+<p class="text-gray-300 mb-3">
+                                        Wenn Sie ständig niedrige Erfolgsquoten erleben:
+                                    </p>
+<ul class="text-sm text-gray-300 space-y-1 ml-4">
+<li>• Prüfen Sie Ihre Anforderungen an die Kochfähigkeit</li>
+<li>• Qualität und Frische der Zutaten überprüfen</li>
+<li>• Kochen aufrüsten</li>
+<li>• Praxis Timing und Temperaturregelung</li>
+</ul>
+</div>
+<div class="recipe-card p-6 border-l-4 border-yellow-400">
+<h4 class="text-lg font-semibold mb-3 text-yellow-400">🔧 Ingredient Sourcing Probleme</h4>
+<p class="text-gray-300 mb-3">
+                                        Wenn prismatische Zutaten schwer zu finden sind:
+                                    </p>
+<ul class="text-sm text-gray-300 space-y-1 ml-4">
+<li>• Zutat Handelsgemeinschaften beitreten</li>
+<li>• Automatische Marktwarnungen einrichten</li>
+<li>• Entdecken Sie alternative landwirtschaftliche Standorte</li>
+<li>• Betrachten Sie saisonale Verfügbarkeitsmuster</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Conclusion -->
+<section class="mb-12" id="conclusion">
+<h2 class="text-3xl font-bold mb-6 text-purple-400">Schlußfolgerung</h2>
+<p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                                Prismenrezepte zu meistern ist eine Reise, die Geduld, Geschicklichkeit und strategisches Denken erfordert. Die Belohnungen sind für diejenigen, die die Zeit investieren, um die komplexen Mechanismen und Optimierungsstrategien zu verstehen.
+                            </p>
+<div class="highlight-box p-6 rounded-lg mb-6">
+<h3 class="text-xl font-semibold mb-4 text-pink-400">🎓 Schlüsselanhänger</h3>
+<ul class="text-gray-300 space-y-2">
+<li>• Starten Sie mit Low-Risiko-Rezepten, um Fähigkeiten und Vertrauen aufzubauen</li>
+<li>• Investieren Sie in Qualität Zutaten für bessere Erfolgsraten</li>
+<li>• Nutzen Sie Portfolio Diversifizierung, um das Risiko zu verwalten</li>
+<li>• Markttrends für optimales Gewinnspiel verfolgen</li>
+<li>• Kontinuierliche Verbesserung von Ausrüstung und Fähigkeiten</li>
+</ul>
+</div>
+<p class="text-gray-300 mb-6 leading-relaxed">
+                                Denken Sie daran, dass selbst erfahrene Spieler Fehler mit prismatischen Rezepten erleben. Der Schlüssel hält eine langfristige Perspektive und Lernen von jedem Versuch, Ihre Gesamterfolgsquote zu verbessern.
+                            </p>
+<div class="text-center">
+<div class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-pink-600 to-purple-600 rounded-full text-white font-semibold prismatic-gradient">
+<span class="mr-2">💎</span>
+                                    Starten Sie heute Ihre prismatische Kochreise!
+                                </div>
+</div>
+</section>
+<!-- Related Articles -->
+<section class="border-t border-gray-600 pt-8">
+<h3 class="text-2xl font-bold mb-6 text-purple-400">Weitere Artikel</h3>
+<div class="grid md:grid-cols-2 gap-6">
+<a class="recipe-card p-6 hover:border-purple-400 transition-colors" href="/blog/ultimate-chris-p-orders-guide-de.html">
+<h4 class="text-lg font-semibold mb-2 text-purple-300">Ultimate Chris P Orders Guide</h4>
+<p class="text-sm text-gray-400">Meister der Chris P Ordnungssystem mit Experten Timing und Belohnungsstrategien.</p>
+</a>
+<a class="recipe-card p-6 hover:border-purple-400 transition-colors" href="/blog/ingredient-management-strategies-de.html">
+<h4 class="text-lg font-semibold mb-2 text-purple-300">Ingredient Management Strategien</h4>
+<p class="text-sm text-gray-400">Optimieren Sie Ihre Zutat Lagerung und Einkauf für maximale Effizienz.</p>
+</a>
+</div>
+</section>
+</div>
+</article>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-gray-900/50 border-t border-purple-500/20 py-12">
+<div class="container mx-auto px-4">
+<div class="grid md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-lg font-semibold mb-4 text-purple-400">GAG Rezeptführer</h3>
+<p class="text-gray-400 text-sm">Ihre ultimative Grow ein Garten Rezept Ressource.</p>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4 text-purple-400">Schnelle Links</h4>
+<ul class="space-y-2">
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/index-de.html">Home</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/about-de.html">Über uns</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/blog/">Blog</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/contact-de.html">Kontakt</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4 text-purple-400">Recht</h4>
+<ul class="space-y-2">
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/privacy-de.html">Datenschutz</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/terms-de.html">Geschäftsbedingungen</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/cookie-policy-de.html">Cookie-Richtlinie</a></li>
+<li><a class="text-gray-400 hover:text-purple-400 text-sm transition" href="/disclaimer-de.html">Disclaimer</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4 text-purple-400">Verbindung</h4>
+<p class="text-gray-400 text-sm mb-4">Bleiben Sie mit den neuesten Rezepten und Features aktualisiert.</p>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-gray-800 text-center text-gray-400 text-sm">
+<p>GAG 2024 Recipe Guide. Alle Rechte vorbehalten. Nicht mit Roblox Corporation verbunden.</p>
+</div>
+</div>
+</footer>
+<!-- Service Worker -->
+<script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js').catch(() => {});
+        }
+    </script>
+</body>
+</html>
