@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guida alle Ricette GAG - Ricette Complete di Cucina Grow a Garden & Ordini Chris P</title>
+    <meta name="description" content="Guida definitiva alle ricette di cucina Grow a Garden (GAG). Trova ricette ottimali, Ordini Chris P Timer, Calcolatore Ingredienti und massimizza i premi di gioco Roblox.">
+    <meta name="keywords" content="ricette gag, ricette grow a garden, cucina roblox, ordini chris p, ricette prismatiche, guida cucina gag">
+    <meta name="theme-color" content="#7B5CFF">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Guida alle Ricette GAG - Ricette Complete di Cucina Grow a Garden">
+    <meta property="og:description" content="Trova le migliori ricette Grow a Garden, verfolgen Sie Ordini Chris P und massimizza i tuoi premi di cucina in Roblox.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gagrecipe.xyz/index-it.html">
+    <meta property="og:image" content="https://gagrecipe.xyz/image/og-banner.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Guida alle Ricette GAG - Ricette Complete di Cucina Grow a Garden">
+    <meta name="twitter:description" content="Trova le migliori ricette Grow a Garden, verfolgen Sie Ordini Chris P und massimizza i tuoi premi di cucina in Roblox.">
+    <meta name="twitter:image" content="https://gagrecipe.xyz/image/twitter-banner.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./favicon.png">
+    <link rel="apple-touch-icon" href="./favicon.png">
+    <link rel="shortcut icon" href="./favicon.ico">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="./manifest.json">
+
+    <!-- Alternate Language Links -->
+    <link rel="alternate" hreflang="en" href="https://gagrecipe.xyz/" />
+    <link rel="alternate" hreflang="it" href="https://gagrecipe.xyz/index-it.html" />
+    <link rel="alternate" hreflang="it" href="https://gagrecipe.xyz/index-it.html" />
+    <link rel="alternate" hreflang="fr" href="https://gagrecipe.xyz/index-fr.html" />
+    <link rel="alternate" hreflang="es" href="https://gagrecipe.xyz/index-es.html" />
+    <link rel="alternate" hreflang="x-default" href="https://gagrecipe.xyz/" />
+
+    <!-- Analytics Scripts -->
+    <!-- Plausible Analytics -->
+    <script defer data-domain="gagrecipe.xyz" src="https://click.pageview.click/js/script.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CL2LCLZEP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-8CL2LCLZEP');
+    </script>
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6762879731814955"
+         crossorigin="anonymous"></script>
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" as="style">
+    <link rel="preload" href="./assets/js/main.js" as="script">
+
+    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2" defer></script>
+
+    <!-- Loading State CSS -->
+    <style>
+        /* Page loading state */
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #0E0E14 0%, #1A1A22 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease-out;
+        }
+
+        .page-loader.fade-out {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .loader-content {
+            text-align: center;
+            color: #EAEAF2;
+        }
+
+        .loader-spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(123, 92, 255, 0.3);
+            border-top: 3px solid #7B5CFF;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .loader-text {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .loader-subtext {
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        /* Language Switcher Styles */
+        .language-switcher {
+            position: relative;
+        }
+
+        .language-dropdown {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            margin-top: 0.5rem;
+            background: var(--color-surface);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            min-width: 150px;
+            z-index: 100;
+        }
+
+        .language-dropdown a {
+            display: block;
+            padding: 0.75rem 1rem;
+            color: var(--color-text-primary);
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+
+        .language-dropdown a:hover {
+            background: rgba(123, 92, 255, 0.1);
+        }
+
+        .language-dropdown a.active {
+            background: rgba(123, 92, 255, 0.2);
+            color: var(--color-primary);
+        }
+    </style>
+
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rarity': {
+                            'common': '#9CA3AF',
+                            'uncommon': '#10B981',
+                            'rare': '#3B82F6',
+                            'epic': '#8B5CF6',
+                            'legendary': '#F59E0B',
+                            'prismatic': '#EC4899',
+                            'divine': '#EF4444'
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-gentle': 'bounce 2s infinite',
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.3s ease-out'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(10px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(100%)' },
+                            '100%': { transform: 'translateY(0)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Guida alle Ricette GAG",
+        "description": "Vollständiger Leitfaden für Grow a Garden Koch-Ricette in Roblox. Trova ricette ottimali, verfolgen Sie Ordini Chris P und maximieren Sie Ihre Spielbelohnungen.",
+        "url": "https://gagrecipe.xyz",
+        "inLanguage": "de",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web Browser",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+        },
+        "creator": {
+            "@type": "Organization",
+            "name": "GAG Recipe Community"
+        },
+        "keywords": "gag rezept, grow a garden, roblox kochen, chris p bestellungen, prismatische rezepte"
+    }
+    </script>
+</head>
+
+<body class="font-inter transition-colors duration-300" x-data="gagRecipeApp()">
+    <!-- Page Loader -->
+    <div id="pageLoader" class="page-loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">Guida alle Ricette GAG wird geladen</div>
+            <div class="loader-subtext">Preparazione della migliore esperienza culinaria...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass-surface shadow-lg sticky top-0 z-50 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img src="./image/ChatGPT Image Aug 4, 2025, 05_03_11 PM.png" alt="GAG Recipe Logo" class="w-8 h-8 mr-2" />
+                        <h1 class="text-xl font-bold text-rarity-prismatic">Ricetta GAG</h1>
+                    </div>
+                    <div class="hidden md:block ml-10">
+                        <div class="flex items-baseline space-x-4">
+                            <a href="#hero" class="nav-link">Home</a>
+                            <a href="#recipes" class="nav-link">Ricette</a>
+                            <a href="#chrisp-timer" class="nav-link">Ordini Chris P</a>
+                            <a href="/about.html" class="nav-link">Chi Siamo</a>
+                            <a href="/blog/" class="nav-link">Blog</a>
+                            <a href="/contact.html" class="nav-link">Contatto</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Language Switcher & Mobile Menu Button -->
+                <div class="flex items-center space-x-4">
+                    <!-- Language Switcher -->
+                    <div class="language-switcher" x-data="{ open: false }">
+                        <button @click="open = !open" class="flex items-center space-x-2 px-3 py-2 rounded-lg hover:bg-white/10 transition-colors">
+                            <span class="text-xl">🇮🇹</span>
+                            <span class="text-sm font-medium hidden sm:inline">DE</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div x-show="open" @click.away="open = false" x-transition class="language-dropdown">
+                            <a href="/index.html">🇺🇸 English</a>
+                            <a href="/index-it.html" class="active">🇮🇹 Italiano</a>
+                            <a href="/index-it.html">🇮🇹 Italiano</a>
+                            <a href="/index-fr.html">🇫🇷 Français</a>
+                            <a href="/index-es.html">🇪🇸 Español</a>
+                        </div>
+                    </div>
+
+                    <button @click="mobileMenuOpen = !mobileMenuOpen" class="md:hidden p-2 rounded-lg" style="background: var(--color-surface);">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div x-show="mobileMenuOpen" x-transition class="md:hidden border-t" style="background: var(--color-surface); border-color: var(--color-border);">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#hero" class="mobile-nav-link">Home</a>
+                <a href="#recipes" class="mobile-nav-link">Ricette</a>
+                <a href="#chrisp-timer" class="mobile-nav-link">Ordini Chris P</a>
+                <a href="/about.html" class="mobile-nav-link">Chi Siamo</a>
+                <a href="/blog/" class="mobile-nav-link">Blog</a>
+                <a href="/contact.html" class="mobile-nav-link">Contatto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="gradient-primary py-16 md:py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-20"></div>
+
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <!-- Main Gaming Background -->
+            <div class="absolute top-10 right-10 w-72 h-48 opacity-15 rounded-2xl overflow-hidden transform rotate-12">
+                <img src="./image/下载.jpg" alt="Gaming Background" class="w-full h-full object-cover lazy-image" loading="lazy" onerror="this.style.opacity='0'" />
+            </div>
+
+            <!-- Food Background Left -->
+            <div class="absolute bottom-20 left-10 w-56 h-40 opacity-12 rounded-xl overflow-hidden transform -rotate-6">
+                <img src="./image/下载 (1).jpg" alt="Food Background" class="w-full h-full object-cover lazy-image" loading="lazy" onerror="this.style.opacity='0'" />
+            </div>
+
+            <!-- Ingredients Background -->
+            <div class="absolute top-1/2 left-1/4 w-40 h-40 opacity-8 rounded-full overflow-hidden">
+                <img src="./image/下载 (2).jpg" alt="Ingredients Background" class="w-full h-full object-cover lazy-image" loading="lazy" onerror="this.style.opacity='0'" />
+            </div>
+
+            <!-- Animated Elements -->
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-white/10 rounded-full animate-pulse-slow"></div>
+            <div class="absolute top-1/2 -left-20 w-60 h-60 bg-white/5 rounded-full animate-pulse-slow" style="animation-delay: 1s;"></div>
+            <div class="absolute bottom-10 right-1/4 w-32 h-32 bg-white/10 rounded-full animate-pulse-slow" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center px-4 py-2 bg-white/20 rounded-full text-white/90 text-sm font-medium mb-6">
+                    <span class="w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></span>
+                    Live-Updates • Echtzeit-Daten
+                </div>
+
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+                    Vollständiger GAG<br>
+                    <span class="bg-gradient-to-r from-yellow-300 to-orange-300 bg-clip-text text-transparent">Rezept-Leitfaden</span>
+                </h1>
+
+                <p class="text-lg md:text-xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Meistern Sie das Kochen in Grow a Garden mit Echtzeit-Rezept-Updates, Chris P Bestellverfolgung und Gewinnoptimierungstools. Erhalten Sie maximale Belohnungen in minimaler Zeit.
+                </p>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="grid grid-cols-3 gap-4 max-w-2xl mx-auto mb-10">
+                <div class="text-center">
+                    <div class="text-2xl md:text-3xl font-bold text-white">247+</div>
+                    <div class="text-sm text-white/80">Ricette</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl md:text-3xl font-bold text-white">89+</div>
+                    <div class="text-sm text-white/80">Zutaten</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl md:text-3xl font-bold text-white">24/7</div>
+                    <div class="text-sm text-white/80">Updates</div>
+                </div>
+            </div>
+
+            <!-- Quick Search -->
+            <div class="max-w-2xl mx-auto mb-10">
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                        <svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                    <input
+                        type="text"
+                        x-model="searchQuery"
+                        @input="performSearch()"
+                        placeholder="Ricette, Zutaten oder Gerichte suchen..."
+                        class="w-full pl-12 pr-32 py-4 text-lg rounded-full border-0 shadow-2xl focus:ring-4 focus:ring-white/30 bg-white/95 backdrop-blur-sm text-gray-900 placeholder-gray-500"
+                    >
+                    <button @click="performSearch()" class="absolute right-2 top-2 neon-button px-6 py-2 rounded-full font-medium hover:scale-105 transition-transform cursor-pointer z-10">
+                        Suchen
+                    </button>
+                </div>
+
+                <!-- Quick Search Suggestions -->
+                <div class="flex flex-wrap justify-center gap-2 mt-4">
+                    <span @click="quickSearch('Divine Pizza')" class="px-3 py-1 bg-white/20 text-white/90 rounded-full text-sm hover:bg-white/30 cursor-pointer transition-colors">Göttliche Pizza</span>
+                    <span @click="quickSearch('Prismatic Salad')" class="px-3 py-1 bg-white/20 text-white/90 rounded-full text-sm hover:bg-white/30 cursor-pointer transition-colors">Prismatischer Salat</span>
+                    <span @click="quickSearch('Bone Blossom')" class="px-3 py-1 bg-white/20 text-white/90 rounded-full text-sm hover:bg-white/30 cursor-pointer transition-colors">Knochenblüte</span>
+                    <span @click="quickSearch('Fast')" class="px-3 py-1 bg-white/20 text-white/90 rounded-full text-sm hover:bg-white/30 cursor-pointer transition-colors">Schnelle Ricette</span>
+                </div>
+            </div>
+
+            <!-- Quick Action Buttons -->
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#chrisp-timer" class="cta-button accent-button px-6 py-3 rounded-full font-semibold inline-flex items-center hover:scale-105 transition-transform">
+                    <span class="text-xl mr-2">🕐</span>
+                    <span>Chris P Timer</span>
+                </a>
+                <a href="#recipe-finder" class="cta-button neon-button px-6 py-3 rounded-full font-semibold inline-flex items-center hover:scale-105 transition-transform">
+                    <span class="text-xl mr-2">🔍</span>
+                    <span>Rezeptfinder</span>
+                </a>
+                <a href="#top-recipes" class="cta-button neon-button px-6 py-3 rounded-full font-semibold inline-flex items-center hover:scale-105 transition-transform">
+                    <span class="text-xl mr-2">🏆</span>
+                    <span>Top-Ricette</span>
+                </a>
+                <a href="/blog/" class="cta-button bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-full font-semibold inline-flex items-center hover:scale-105 transition-all">
+                    <span class="text-xl mr-2">📚</span>
+                    <span>Anleitungen lesen</span>
+                </a>
+                <a href="#community" class="cta-button bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full font-semibold inline-flex items-center hover:scale-105 transition-all">
+                    <span class="text-xl mr-2">🌟</span>
+                    <span>Community beitreten</span>
+                </a>
+                <a href="/about.html" class="cta-button bg-gray-700 hover:bg-gray-600 text-white px-6 py-3 rounded-full font-semibold inline-flex items-center hover:scale-105 transition-all">
+                    <span class="text-xl mr-2">ℹ️</span>
+                    <span>Mehr erfahren</span>
+                </a>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="flex justify-center mt-12">
+                <div class="animate-bounce">
+                    <svg class="w-6 h-6 text-white/70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chris P Timer Section -->
+    <section id="chrisp-timer" class="py-16" style="background-color: #0E0E14;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4" style="color: var(--color-text-primary);">Was Chris P jetzt will</h2>
+                <p class="text-lg" style="color: var(--color-text-secondary);">Verfolgen Sie Chris P's aktuelle Bestellung und erhalten Sie optimale Fütterungsempfehlungen</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Timer Display -->
+                <div class="glass-surface gradient-primary p-6 md:p-8 rounded-2xl text-white relative overflow-hidden">
+                    <!-- Background Decorations -->
+                    <div class="absolute top-0 right-0 w-32 h-32 opacity-10">
+                        <img src="./image/下载 (1).jpg" alt="Timer Background" class="w-full h-full object-cover rounded-full" />
+                    </div>
+                    <div class="absolute bottom-0 left-0 w-24 h-24 opacity-8">
+                        <img src="./image/下载 (2).jpg" alt="Ingredients Decoration" class="w-full h-full object-cover rounded-lg" />
+                    </div>
+
+                    <div class="text-center mb-6 relative z-10">
+                        <h3 class="text-xl md:text-2xl font-bold mb-4">Nächste Bestelländerung</h3>
+                        <div class="text-3xl md:text-5xl font-mono mb-4 timer-display" x-text="formatTime(chrispTimer.timeRemaining)">01:23:45</div>
+                        <div class="text-base md:text-lg opacity-90 mb-4">
+                            Aktuelle Bestellung: <span class="font-semibold" x-text="chrispTimer.currentOrder">Prismatisches Gericht</span>
+                        </div>
+                        <button @click="enableNotifications()" class="bg-white/20 hover:bg-white/30 px-4 md:px-6 py-2 rounded-full transition-colors text-sm md:text-base">
+                            🔔 Benachrichtigungen aktivieren
+                        </button>
+                    </div>
+
+                    <!-- Quick Stats -->
+                    <div class="grid grid-cols-2 gap-4 mt-6 pt-6 border-t border-white/20">
+                        <div class="text-center">
+                            <div class="text-lg md:text-xl font-bold">4</div>
+                            <div class="text-xs md:text-sm opacity-80">Bestellungen heute</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-lg md:text-xl font-bold">2.5x</div>
+                            <div class="text-xs md:text-sm opacity-80">Bonus-Multiplikator</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Optimal Recipe Recommendation -->
+                <div class="glass-surface p-6 md:p-8 rounded-2xl relative overflow-hidden">
+                    <!-- Background Image -->
+                    <div class="absolute top-0 right-0 w-full h-full opacity-5">
+                        <img src="./image/下载.jpg" alt="Recipe Background" class="w-full h-full object-cover" />
+                    </div>
+
+                    <h3 class="text-xl md:text-2xl font-bold mb-6 relative z-10">Optimales Rezept</h3>
+
+                    <!-- Recipe Card -->
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 md:w-16 md:h-16 bg-gradient-to-br from-rarity-prismatic to-rarity-legendary rounded-lg flex items-center justify-center text-xl md:text-2xl">
+                                🍕
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="text-lg md:text-xl font-semibold" x-text="chrispTimer.optimalRecipe?.name || 'Göttliche Pizza'">Göttliche Pizza</h4>
+                                <p class="text-sm md:text-base" style="color: var(--color-text-secondary);" x-text="(chrispTimer.optimalRecipe?.rarity || 'Göttlich') + ' Rezept'">Göttliches Rezept</p>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-sm font-medium text-rarity-prismatic">Beste Übereinstimmung</div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4 p-4 rounded-lg" style="background: var(--color-surface);">
+                            <div class="text-center">
+                                <div class="text-lg md:text-xl font-bold text-rarity-legendary" x-text="chrispTimer.optimalRecipe?.cookingTime || '15 min'">15 min</div>
+                                <div class="text-xs md:text-sm" style="color: var(--color-text-secondary);">Kochzeit</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg md:text-xl font-bold text-rarity-prismatic" x-text="chrispTimer.optimalRecipe?.reward || '850 Münzen'">850 Münzen</div>
+                                <div class="text-xs md:text-sm" style="color: var(--color-text-secondary);">Belohnung</div>
+                            </div>
+                        </div>
+
+                        <!-- Ingredients Preview -->
+                        <div>
+                            <div class="text-sm font-medium mb-2" style="color: var(--color-text-secondary);">Benötigte Zutaten:</div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 rounded text-xs" style="background: var(--color-surface); color: var(--color-text-primary);">🍅 Tomate</span>
+                                <span class="px-2 py-1 rounded text-xs" style="background: var(--color-surface); color: var(--color-text-primary);">🧀 Käse</span>
+                                <span class="px-2 py-1 rounded text-xs" style="background: var(--color-surface); color: var(--color-text-primary);">🌾 Göttlicher Weizen</span>
+                                <span class="px-2 py-1 rounded text-xs" style="background: var(--color-surface); color: var(--color-text-primary);">🌸 Knochenblüte</span>
+                            </div>
+                        </div>
+
+                        <button @click="openRecipeModal(chrispTimer.optimalRecipe)" class="w-full neon-button py-3 rounded-lg font-medium">
+                            Vollständiges Rezept anzeigen
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Profitable Recipes -->
+    <section id="top-recipes" class="py-16" style="background-color: #0E0E14;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4" style="color: var(--color-text-primary);">Top 10 Schnellste Gewinn-Ricette</h2>
+                <p class="text-lg" style="color: var(--color-text-secondary);">Sortiert nach Belohnungs-zu-Zeit-Verhältnis für maximale Effizienz</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex justify-center mb-8">
+                <div class="flex glass-surface rounded-lg p-1 shadow-sm">
+                    <button @click="setTopRecipeFilter('all')" class="px-4 py-2 rounded-md text-sm font-medium neon-button hover:scale-105 transition-transform cursor-pointer">Alle Ricette</button>
+                    <button @click="setTopRecipeFilter('prismatic')" class="px-4 py-2 rounded-md text-sm font-medium hover:scale-105 transition-transform cursor-pointer" style="color: var(--color-text-secondary);">Prismatisch</button>
+                    <button @click="setTopRecipeFilter('divine')" class="px-4 py-2 rounded-md text-sm font-medium hover:scale-105 transition-transform cursor-pointer" style="color: var(--color-text-secondary);">Göttlich</button>
+                    <button @click="setTopRecipeFilter('fast')" class="px-4 py-2 rounded-md text-sm font-medium hover:scale-105 transition-transform cursor-pointer" style="color: var(--color-text-secondary);">Schnell kochen</button>
+                </div>
+            </div>
+
+            <!-- Recipe Grid -->
+            <div class="grid gap-3 md:gap-4">
+                <!-- Recipe Item Template -->
+                <template x-for="(recipe, index) in topRecipes.slice(0, 10)" :key="recipe.id">
+                    <div class="recipe-card group cursor-pointer glass-surface hover:shadow-lg transition-all duration-300" @click="selectRecipe(recipe)">
+                        <div class="flex items-center p-4 md:p-6">
+                            <!-- Rank Badge -->
+                            <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full bg-gradient-to-br flex items-center justify-center text-white font-bold text-sm md:text-lg mr-4"
+                                 :class="getRarityGradient(recipe.rarity)">
+                                <span x-text="index + 1"></span>
+                            </div>
+
+                            <!-- Recipe Icon -->
+                            <div class="flex-shrink-0 w-12 h-12 md:w-16 md:h-16 rounded-lg bg-gradient-to-br flex items-center justify-center text-2xl md:text-3xl mr-4 relative overflow-hidden"
+                                 :class="getRarityGradient(recipe.rarity)">
+                                <!-- Dynamic Background Image -->
+                                <div class="absolute inset-0 opacity-30">
+                                    <img :src="recipe.backgroundImage || './image/下载 (1).jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
+                                </div>
+                                <span class="relative z-10" x-text="recipe.emoji || '🍽️'">🍽️</span>
+                            </div>
+
+                            <!-- Recipe Info -->
+                            <div class="flex-1 min-w-0">
+                                <h3 class="text-lg md:text-xl font-semibold truncate mb-1" style="color: var(--color-text-primary);" x-text="recipe.name">Göttliche Pizza</h3>
+                                <div class="flex flex-wrap items-center gap-2 mb-2">
+                                    <span class="px-2 py-1 rounded-full text-xs font-medium"
+                                          :class="getRarityBadgeClass(recipe.rarity)"
+                                          x-text="recipe.rarity">Göttlich</span>
+                                    <span class="text-sm" style="color: var(--color-text-secondary);" x-text="recipe.cookingTime">15 Minuten</span>
+                                </div>
+
+                                <!-- Ingredients Preview -->
+                                <div class="flex flex-wrap gap-1">
+                                    <template x-for="ingredient in (recipe.ingredients || []).slice(0, 3)" :key="ingredient">
+                                        <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);" x-text="ingredient">Zutat</span>
+                                    </template>
+                                    <span x-show="(recipe.ingredients || []).length > 3" class="text-xs" style="color: var(--color-text-secondary);">
+                                        +<span x-text="(recipe.ingredients || []).length - 3"></span> mehr
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Stats -->
+                            <div class="text-right ml-4">
+                                <div class="text-xl md:text-2xl font-bold mb-1" style="color: var(--color-accent);" x-text="recipe.profitPerMinute + '/min'">56.7/min</div>
+                                <div class="text-sm mb-1" style="color: var(--color-text-secondary);" x-text="'Gesamt: ' + recipe.totalReward">Gesamt: 850</div>
+                                <div class="flex items-center justify-end">
+                                    <span class="text-xs mr-2" style="color: var(--color-text-secondary);">Rezept ansehen</span>
+                                    <div style="color: var(--color-primary);" class="group-hover:translate-x-1 transition-transform">
+                                        →
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Progress Bar -->
+                        <div class="px-4 md:px-6 pb-4">
+                            <div class="w-full rounded-full h-1.5" style="background: var(--color-border);">
+                                <div class="h-1.5 rounded-full bg-gradient-to-r"
+                                     :class="getRarityGradient(recipe.rarity)"
+                                     :style="`width: ${Math.min((parseFloat(recipe.profitPerMinute) / 70) * 100, 100)}%`">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </template>
+
+                <!-- Static recipes for display -->
+                <div class="recipe-card group cursor-pointer glass-surface hover:shadow-lg transition-all duration-300">
+                    <div class="flex items-center p-4 md:p-6">
+                        <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full bg-gradient-to-br from-red-400 to-pink-600 flex items-center justify-center text-white font-bold text-sm md:text-lg mr-4">1</div>
+                        <div class="flex-shrink-0 w-12 h-12 md:w-16 md:h-16 rounded-lg bg-gradient-to-br from-red-400 to-pink-600 flex items-center justify-center text-2xl md:text-3xl mr-4 relative overflow-hidden">
+                            <div class="absolute inset-0 opacity-40">
+                                <img src="./image/下载.jpg" alt="Pizza Background" class="w-full h-full object-cover" />
+                            </div>
+                            <span class="relative z-10">🍕</span>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h3 class="text-lg md:text-xl font-semibold truncate mb-1">Göttliche Pizza</h3>
+                            <div class="flex flex-wrap items-center gap-2 mb-2">
+                                <span class="px-2 py-1 rounded-full text-xs font-medium" style="background: var(--rarity-divine); color: white;">Göttlich</span>
+                                <span class="text-sm" style="color: var(--color-text-secondary);">15 Minuten</span>
+                            </div>
+                            <div class="flex flex-wrap gap-1">
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">🍅 Tomate</span>
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">🧀 Käse</span>
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">🌾 Göttlicher Weizen</span>
+                                <span class="text-xs" style="color: var(--color-text-secondary);">+1 mehr</span>
+                            </div>
+                        </div>
+                        <div class="text-right ml-4">
+                            <div class="text-xl md:text-2xl font-bold text-rarity-legendary mb-1">66.7/min</div>
+                            <div class="text-sm mb-1" style="color: var(--color-text-secondary);">Gesamt: 1000</div>
+                            <div class="flex items-center justify-end">
+                                <span class="text-xs mr-2" style="color: var(--color-text-secondary);">Rezept ansehen</span>
+                                <div class="text-rarity-prismatic group-hover:translate-x-1 transition-transform">→</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-4 md:px-6 pb-4">
+                        <div class="w-full rounded-full h-1.5" style="background: var(--color-border);">
+                            <div class="h-1.5 rounded-full bg-gradient-to-r from-red-400 to-pink-600" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card group cursor-pointer glass-surface hover:shadow-lg transition-all duration-300">
+                    <div class="flex items-center p-4 md:p-6">
+                        <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full bg-gradient-to-br from-pink-400 to-purple-600 flex items-center justify-center text-white font-bold text-sm md:text-lg mr-4">2</div>
+                        <div class="flex-shrink-0 w-12 h-12 md:w-16 md:h-16 rounded-lg bg-gradient-to-br from-pink-400 to-purple-600 flex items-center justify-center text-2xl md:text-3xl mr-4 relative overflow-hidden">
+                            <div class="absolute inset-0 opacity-40">
+                                <img src="./image/下载 (2).jpg" alt="Salad Background" class="w-full h-full object-cover" />
+                            </div>
+                            <span class="relative z-10">🥗</span>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h3 class="text-lg md:text-xl font-semibold truncate mb-1">Prismatischer Salat</h3>
+                            <div class="flex flex-wrap items-center gap-2 mb-2">
+                                <span class="px-2 py-1 rounded-full text-xs font-medium" style="background: var(--rarity-prismatic); color: white;">Prismatisch</span>
+                                <span class="text-sm" style="color: var(--color-text-secondary);">8 Minuten</span>
+                            </div>
+                            <div class="flex flex-wrap gap-1">
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">🥬 Salat</span>
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">🥕 Prismatische Karotte</span>
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">🧂 Kristallsalz</span>
+                            </div>
+                        </div>
+                        <div class="text-right ml-4">
+                            <div class="text-xl md:text-2xl font-bold text-rarity-legendary mb-1">62.5/min</div>
+                            <div class="text-sm mb-1" style="color: var(--color-text-secondary);">Gesamt: 500</div>
+                            <div class="flex items-center justify-end">
+                                <span class="text-xs mr-2" style="color: var(--color-text-secondary);">Rezept ansehen</span>
+                                <div class="text-rarity-prismatic group-hover:translate-x-1 transition-transform">→</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-4 md:px-6 pb-4">
+                        <div class="w-full rounded-full h-1.5" style="background: var(--color-border);">
+                            <div class="h-1.5 rounded-full bg-gradient-to-r from-pink-400 to-purple-600" style="width: 89%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card group cursor-pointer glass-surface hover:shadow-lg transition-all duration-300">
+                    <div class="flex items-center p-4 md:p-6">
+                        <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full bg-gradient-to-br from-yellow-400 to-orange-600 flex items-center justify-center text-white font-bold text-sm md:text-lg mr-4">3</div>
+                        <div class="flex-shrink-0 w-12 h-12 md:w-16 md:h-16 rounded-lg bg-gradient-to-br from-yellow-400 to-orange-600 flex items-center justify-center text-2xl md:text-3xl mr-4 relative overflow-hidden">
+                            <div class="absolute inset-0 opacity-40">
+                                <img src="./image/下载 (1).jpg" alt="Burger Background" class="w-full h-full object-cover" />
+                            </div>
+                            <span class="relative z-10">🍔</span>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h3 class="text-lg md:text-xl font-semibold truncate mb-1">Legendärer Burger</h3>
+                            <div class="flex flex-wrap items-center gap-2 mb-2">
+                                <span class="px-2 py-1 rounded-full text-xs font-medium" style="background: var(--rarity-legendary); color: white;">Legendär</span>
+                                <span class="text-sm" style="color: var(--color-text-secondary);">12 Minuten</span>
+                            </div>
+                            <div class="flex flex-wrap gap-1">
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">🥩 Rindfleisch</span>
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">🍞 Legendäres Brötchen</span>
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">🧀 Käse</span>
+                                <span class="text-xs" style="color: var(--color-text-secondary);">+1 mehr</span>
+                            </div>
+                        </div>
+                        <div class="text-right ml-4">
+                            <div class="text-xl md:text-2xl font-bold text-rarity-legendary mb-1">58.3/min</div>
+                            <div class="text-sm mb-1" style="color: var(--color-text-secondary);">Gesamt: 700</div>
+                            <div class="flex items-center justify-end">
+                                <span class="text-xs mr-2" style="color: var(--color-text-secondary);">Rezept ansehen</span>
+                                <div class="text-rarity-prismatic group-hover:translate-x-1 transition-transform">→</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-4 md:px-6 pb-4">
+                        <div class="w-full rounded-full h-1.5" style="background: var(--color-border);">
+                            <div class="h-1.5 rounded-full bg-gradient-to-r from-yellow-400 to-orange-600" style="width: 83%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View All Button -->
+            <div class="text-center mt-8">
+                <button @click="scrollToSection('recipes')" class="accent-button px-8 py-3 rounded-lg font-medium hover:scale-105 transition-transform cursor-pointer">
+                    Alle Ricette anzeigen
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Finder Tool -->
+    <section id="recipe-finder" class="py-16 relative" style="background-color: #0E0E14;">
+        <!-- Background Decorations -->
+        <div class="absolute top-10 left-10 w-48 h-32 opacity-6 rounded-2xl overflow-hidden">
+            <img src="./image/下载 (2).jpg" alt="Ingredients Background" class="w-full h-full object-cover" />
+        </div>
+        <div class="absolute bottom-10 right-10 w-40 h-40 opacity-4 rounded-full overflow-hidden">
+            <img src="./image/下载 (1).jpg" alt="Food Background" class="w-full h-full object-cover" />
+        </div>
+        <div class="absolute top-1/2 right-1/4 w-32 h-32 opacity-3 rounded-xl overflow-hidden transform rotate-45">
+            <img src="./image/下载.jpg" alt="Gaming Background" class="w-full h-full object-cover" />
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4" style="color: var(--color-text-primary);">Rezeptfinder</h2>
+                <p class="text-lg" style="color: var(--color-text-secondary);">Geben Sie Ihre Zutaten ein, um die besten Ricette zu finden, die Sie machen können</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Ingredient Selection -->
+                <div class="space-y-6">
+                    <h3 class="text-xl font-semibold" style="color: var(--color-text-primary);">Wählen Sie Ihre Zutaten</h3>
+
+                    <!-- Ingredient Search -->
+                    <div class="relative">
+                        <input
+                            type="text"
+                            x-model="ingredientSearch"
+                            @input="filterIngredients()"
+                            placeholder="Zutaten suchen..."
+                            class="input-field"
+                        >
+                    </div>
+
+                    <!-- Ingredient Grid -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 max-h-96 overflow-y-auto">
+                        <template x-for="ingredient in filteredIngredients" :key="ingredient.id">
+                            <button
+                                @click="toggleIngredient(ingredient)"
+                                class="ingredient-button"
+                                :class="selectedIngredients.includes(ingredient.id) ? 'selected' : ''"
+                            >
+                                <div class="text-2xl mb-1" x-text="ingredient.emoji"></div>
+                                <div class="text-sm font-medium" x-text="ingredient.name"></div>
+                            </button>
+                        </template>
+                    </div>
+
+                    <!-- Selected Ingredients -->
+                    <div x-show="selectedIngredients.length > 0" class="space-y-2">
+                        <h4 class="font-semibold" style="color: var(--color-text-primary);">Ausgewählte Zutaten:</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <template x-for="ingredientId in selectedIngredients" :key="ingredientId">
+                                <span class="selected-ingredient-tag">
+                                    <span x-text="getIngredientName(ingredientId)"></span>
+                                    <button @click="removeIngredient(ingredientId)" class="ml-2 text-red-400 hover:text-red-600">×</button>
+                                </span>
+                            </template>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Results -->
+                <div class="space-y-6">
+                    <h3 class="text-xl font-semibold" style="color: var(--color-text-primary);">Mögliche Ricette</h3>
+
+                    <div x-show="possibleRecipes.length === 0 && selectedIngredients.length > 0" class="text-center py-8" style="color: var(--color-text-secondary);">
+                        Keine Ricette mit ausgewählten Zutaten gefunden. Versuchen Sie, mehr Zutaten hinzuzufügen!
+                    </div>
+
+                    <div x-show="selectedIngredients.length === 0" class="text-center py-8" style="color: var(--color-text-secondary);">
+                        Wählen Sie Zutaten aus, um mögliche Ricette zu sehen
+                    </div>
+
+                    <div class="space-y-3">
+                        <template x-for="recipe in possibleRecipes" :key="recipe.id">
+                            <div class="recipe-card">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 rounded-lg bg-gradient-to-br flex items-center justify-center text-white text-xl relative overflow-hidden"
+                                         :class="getRarityGradient(recipe.rarity)">
+                                        <!-- Dynamic Background Image -->
+                                        <div class="absolute inset-0 opacity-40">
+                                            <img :src="recipe.backgroundImage || './image/下载 (1).jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
+                                        </div>
+                                        <span class="relative z-10 font-bold" x-text="recipe.emoji || '🍽️'">🍽️</span>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold text-lg" style="color: var(--color-text-primary);" x-text="recipe.name"></h4>
+                                        <p class="text-sm mb-2" style="color: var(--color-text-secondary);" x-text="recipe.rarity + ' Rezept'"></p>
+                                        <div class="flex flex-wrap gap-1 mb-2">
+                                            <template x-for="ingredient in recipe.ingredients" :key="ingredient">
+                                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);" x-text="ingredient"></span>
+                                            </template>
+                                        </div>
+                                        <div class="flex justify-between text-sm" style="color: var(--color-text-secondary);">
+                                            <span>Kochzeit: <span class="font-semibold" style="color: var(--color-text-primary);" x-text="recipe.cookingTime"></span></span>
+                                            <span class="font-semibold" style="color: var(--color-accent);" x-text="recipe.reward"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Recipes Section -->
+    <section id="recipes" class="py-16 relative" style="background-color: #0E0E14;">
+        <!-- Background Decorations -->
+        <div class="absolute top-20 left-5 w-36 h-36 opacity-4 rounded-full overflow-hidden">
+            <img src="./image/下载 (1).jpg" alt="Food Background" class="w-full h-full object-cover" />
+        </div>
+        <div class="absolute bottom-20 right-5 w-44 h-28 opacity-5 rounded-2xl overflow-hidden transform -rotate-12">
+            <img src="./image/下载 (2).jpg" alt="Ingredients Background" class="w-full h-full object-cover" />
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4" style="color: var(--color-text-primary);">Alle GAG-Ricette</h2>
+                <p class="text-lg" style="color: var(--color-text-secondary);">Vollständige Datenbank der Grow a Garden Koch-Ricette</p>
+            </div>
+
+            <!-- Filters -->
+            <div class="mb-8 flex flex-wrap gap-4 justify-center">
+                <select x-model="filters.rarity" @change="applyFilters()" class="filter-select">
+                    <option value="">Alle Seltenheiten</option>
+                    <option value="Common">Gewöhnlich</option>
+                    <option value="Uncommon">Ungewöhnlich</option>
+                    <option value="Rare">Selten</option>
+                    <option value="Epic">Episch</option>
+                    <option value="Legendary">Legendär</option>
+                    <option value="Prismatic">Prismatisch</option>
+                    <option value="Divine">Göttlich</option>
+                </select>
+
+                <select x-model="filters.sortBy" @change="applyFilters()" class="filter-select">
+                    <option value="profit">Höchster Gewinn</option>
+                    <option value="time">Schnellstes Kochen</option>
+                    <option value="name">Alphabetisch</option>
+                    <option value="rarity">Nach Seltenheit</option>
+                </select>
+
+                <input
+                    type="text"
+                    x-model="filters.search"
+                    @input="applyFilters()"
+                    placeholder="Ricette suchen..."
+                    class="filter-input"
+                >
+            </div>
+
+            <!-- Recipe Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <template x-for="recipe in filteredRecipes" :key="recipe.id">
+                    <div class="recipe-card group cursor-pointer" @click="openRecipeModal(recipe)">
+                        <div class="relative">
+                            <div class="w-full h-48 bg-gradient-to-br rounded-lg mb-4 flex items-center justify-center text-6xl relative overflow-hidden"
+                                 :class="getRarityGradient(recipe.rarity)">
+                                <!-- Dynamic Background Image -->
+                                <div class="absolute inset-0 opacity-50">
+                                    <img :src="recipe.backgroundImage || './image/下载 (1).jpg'" alt="Recipe Background" class="w-full h-full object-cover rounded-lg" />
+                                </div>
+                                <span class="relative z-10 text-white font-bold drop-shadow-lg" x-text="recipe.emoji || '🍽️'">🍽️</span>
+                            </div>
+                            <div class="absolute top-2 right-2 px-2 py-1 bg-black/70 text-white text-xs rounded-full font-medium"
+                                 x-text="recipe.rarity">
+                            </div>
+                        </div>
+
+                        <h3 class="text-xl font-semibold mb-2 transition-colors" style="color: var(--color-text-primary);" x-text="recipe.name"></h3>
+
+                        <div class="space-y-2 text-sm" style="color: var(--color-text-secondary);">
+                            <div class="flex justify-between">
+                                <span>Kochzeit:</span>
+                                <span class="font-semibold" style="color: var(--color-text-primary);" x-text="recipe.cookingTime"></span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Belohnung:</span>
+                                <span class="font-semibold" style="color: var(--color-accent);" x-text="recipe.reward"></span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Gewinn/Min:</span>
+                                <span class="font-semibold" style="color: var(--color-primary);" x-text="recipe.profitPerMinute"></span>
+                            </div>
+                        </div>
+
+                        <div class="mt-3 flex flex-wrap gap-1">
+                            <template x-for="ingredient in recipe.ingredients.slice(0, 3)" :key="ingredient">
+                                <span class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);" x-text="ingredient"></span>
+                            </template>
+                            <span x-show="recipe.ingredients.length > 3" class="text-xs px-2 py-1 rounded" style="background: var(--color-surface); color: var(--color-text-primary);">
+                                +<span x-text="recipe.ingredients.length - 3"></span> mehr
+                            </span>
+                        </div>
+                    </div>
+                </template>
+            </div>
+
+            <!-- Load More Button -->
+            <div x-show="hasMoreRecipes" class="text-center mt-8">
+                <button @click="loadMoreRecipes()" class="bg-rarity-prismatic hover:bg-rarity-prismatic/80 text-white px-8 py-3 rounded-lg transition-colors">
+                    Mehr Ricette laden
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="py-16" style="background-color: #0E0E14;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4" style="color: var(--color-text-primary);">Reichen Sie Ihr Rezept ein</h2>
+                <p class="text-lg" style="color: var(--color-text-secondary);">Helfen Sie der Community, indem Sie neue Ricette teilen, die Sie entdeckt haben</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Submission Form -->
+                <div class="space-y-6">
+                    <form @submit.prevent="submitRecipe()" class="space-y-4">
+                        <div>
+                            <label class="form-label">Rezeptname</label>
+                            <input type="text" x-model="newRecipe.name" class="input-field" required>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="form-label">Seltenheit</label>
+                                <select x-model="newRecipe.rarity" class="input-field" required>
+                                    <option value="">Seltenheit wählen</option>
+                                    <option value="Common">Gewöhnlich</option>
+                                    <option value="Uncommon">Ungewöhnlich</option>
+                                    <option value="Rare">Selten</option>
+                                    <option value="Epic">Episch</option>
+                                    <option value="Legendary">Legendär</option>
+                                    <option value="Prismatic">Prismatisch</option>
+                                    <option value="Divine">Göttlich</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="form-label">Kochzeit</label>
+                                <input type="text" x-model="newRecipe.cookingTime" placeholder="z.B. 5 Minuten" class="input-field" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="form-label">Zutaten (durch Kommas getrennt)</label>
+                            <textarea x-model="newRecipe.ingredients" placeholder="z.B. Tomate, Mais, Salz" class="input-field h-24" required></textarea>
+                        </div>
+
+                        <div>
+                            <label class="form-label">Belohnung/Notizen</label>
+                            <textarea x-model="newRecipe.notes" placeholder="Beschreiben Sie die Belohnung oder besondere Hinweise" class="input-field h-20"></textarea>
+                        </div>
+
+                        <div>
+                            <label class="form-label">Ihr Name (optional)</label>
+                            <input type="text" x-model="newRecipe.submitter" placeholder="Wie sollen wir Sie nennen?" class="input-field">
+                        </div>
+
+                        <button type="submit" class="w-full neon-button py-3 rounded-lg font-medium hover:scale-105 transition-transform">
+                            🚀 Rezept einreichen
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Top Contributors -->
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold" style="color: var(--color-text-primary);">Top-Beitragende</h3>
+
+                    <div class="space-y-3">
+                        <template x-for="(contributor, index) in topContributors" :key="contributor.id">
+                            <div class="flex items-center space-x-4 p-4 glass-surface rounded-lg" style="background: var(--color-surface);">
+                                <div class="w-10 h-10 rounded-full bg-gradient-to-br flex items-center justify-center text-white font-bold"
+                                     :class="index === 0 ? 'from-yellow-400 to-yellow-600' : index === 1 ? 'from-gray-400 to-gray-600' : index === 2 ? 'from-amber-600 to-amber-800' : 'from-gray-300 to-gray-500'"
+                                     x-text="index + 1">
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-semibold" style="color: var(--color-text-primary);" x-text="contributor.name"></h4>
+                                    <p class="text-sm" style="color: var(--color-text-secondary);" x-text="contributor.contributions + ' Ricette beigetragen'"></p>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold" style="color: var(--color-accent);" x-text="contributor.points"></div>
+                                    <div class="text-xs" style="color: var(--color-text-secondary);">Punkte</div>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+
+                    <!-- Community Stats -->
+                    <div class="bg-gradient-to-br from-rarity-epic to-rarity-prismatic p-6 rounded-lg text-white">
+                        <h4 class="text-xl font-bold mb-4">Community-Statistiken</h4>
+                        <div class="grid grid-cols-2 gap-4 text-center">
+                            <div>
+                                <div class="text-2xl font-bold" x-text="communityStats.totalRecipes"></div>
+                                <div class="text-sm opacity-90">Gesamte Ricette</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold" x-text="communityStats.contributors"></div>
+                                <div class="text-sm opacity-90">Beitragende</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-rarity-prismatic">Ricetta GAG</h3>
+                    <p class="text-gray-400">Der ultimative Leitfaden für Grow a Garden Koch-Ricette und Strategien.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Schnelllinks</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="/index-it.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="/about.html" class="hover:text-white transition-colors">Chi Siamo</a></li>
+                        <li><a href="/blog/" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="/contact.html" class="hover:text-white transition-colors">Contatto</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Ressourcen</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#recipes" class="hover:text-white transition-colors">Alle Ricette</a></li>
+                        <li><a href="#chrisp-timer" class="hover:text-white transition-colors">Chris P Timer</a></li>
+                        <li><a href="#recipe-finder" class="hover:text-white transition-colors">Rezeptfinder</a></li>
+                        <li><a href="/api/recipes.json" class="hover:text-white transition-colors">Rezept-API</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Rechtliches</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="./privacy.html" class="hover:text-white transition-colors">Datenschutz</a></li>
+                        <li><a href="./terms.html" class="hover:text-white transition-colors">Nutzungsbedingungen</a></li>
+                        <li><a href="./cookie-policy.html" class="hover:text-white transition-colors">Cookie-Richtlinie</a></li>
+                        <li><a href="./disclaimer.html" class="hover:text-white transition-colors">Haftungsausschluss</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Über</h4>
+                    <p class="text-gray-400 text-sm mb-4">
+                        GAGRecipe.xyz ist eine von Fans erstellte Website für das Roblox-Spiel "Grow a Garden".
+                        Nicht mit Roblox Corporation verbunden.
+                    </p>
+                    <div class="text-xs text-gray-500">
+                        Zuletzt aktualisiert: <span x-text="lastUpdated"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Guida alle Ricette GAG - Community-gesteuerter Rezeptleitfaden</p>
+                <div class="mt-2 space-x-4 text-sm">
+                    <a href="./privacy.html" class="hover:text-white transition-colors">Datenschutz</a>
+                    <span>•</span>
+                    <a href="./terms.html" class="hover:text-white transition-colors">Bedingungen</a>
+                    <span>•</span>
+                    <a href="./cookie-policy.html" class="hover:text-white transition-colors">Cookies</a>
+                    <span>•</span>
+                    <a href="./disclaimer.html" class="hover:text-white transition-colors">Haftungsausschluss</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Recipe Modal -->
+    <div x-show="showRecipeModal" x-transition class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+        <div class="glass-surface rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto" style="background: var(--color-surface); backdrop-filter: blur(12px);">
+            <div class="p-6">
+                <div class="flex justify-between items-start mb-6">
+                    <h2 class="text-2xl font-bold" style="color: var(--color-text-primary);" x-text="selectedRecipe?.name"></h2>
+                    <button @click="closeRecipeModal()" class="hover:scale-110 transition-transform text-2xl" style="color: var(--color-text-secondary);">&times;</button>
+                </div>
+
+                <template x-if="selectedRecipe">
+                    <div class="space-y-6">
+                        <!-- Recipe Header -->
+                        <div class="flex items-center space-x-4">
+                            <div class="w-20 h-20 rounded-xl bg-gradient-to-br flex items-center justify-center text-4xl relative overflow-hidden"
+                                 :class="getRarityGradient(selectedRecipe.rarity)">
+                                <!-- Dynamic Background Image -->
+                                <div class="absolute inset-0 opacity-50">
+                                    <img :src="selectedRecipe.backgroundImage || './image/下载 (1).jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
+                                </div>
+                                <span class="relative z-10 text-white font-bold" x-text="selectedRecipe.emoji || '🍽️'">🍽️</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold" style="color: var(--color-text-primary);" x-text="selectedRecipe.name"></h3>
+                                <p style="color: var(--color-text-secondary);" x-text="selectedRecipe.rarity + ' Rezept'"></p>
+                            </div>
+                        </div>
+
+                        <!-- Recipe Stats -->
+                        <div class="grid grid-cols-3 gap-4 text-center">
+                            <div class="glass-surface p-4 rounded-lg" style="background: rgba(255, 188, 0, 0.1);">
+                                <div class="text-2xl font-bold" style="color: var(--color-accent);" x-text="selectedRecipe.cookingTime"></div>
+                                <div class="text-sm" style="color: var(--color-text-secondary);">Kochzeit</div>
+                            </div>
+                            <div class="glass-surface p-4 rounded-lg" style="background: rgba(255, 77, 145, 0.1);">
+                                <div class="text-2xl font-bold" style="color: var(--rarity-prismatic);" x-text="selectedRecipe.reward"></div>
+                                <div class="text-sm" style="color: var(--color-text-secondary);">Belohnung</div>
+                            </div>
+                            <div class="glass-surface p-4 rounded-lg" style="background: rgba(123, 92, 255, 0.1);">
+                                <div class="text-2xl font-bold" style="color: var(--color-primary);" x-text="selectedRecipe.profitPerMinute"></div>
+                                <div class="text-sm" style="color: var(--color-text-secondary);">Gewinn/Min</div>
+                            </div>
+                        </div>
+
+                        <!-- Ingredients -->
+                        <div>
+                            <h4 class="text-lg font-semibold mb-3" style="color: var(--color-text-primary);">Zutaten</h4>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+                                <template x-for="ingredient in selectedRecipe.ingredients" :key="ingredient">
+                                    <div class="glass-surface p-3 rounded-lg text-center hover:scale-105 transition-transform" style="background: var(--color-surface);">
+                                        <div class="text-2xl mb-1" x-text="getIngredientEmoji(ingredient)">🥕</div>
+                                        <div class="text-sm font-medium" style="color: var(--color-text-primary);" x-text="ingredient"></div>
+                                    </div>
+                                </template>
+                            </div>
+                        </div>
+
+                        <!-- Recipe Notes -->
+                        <div x-show="selectedRecipe.notes">
+                            <h4 class="text-lg font-semibold mb-3" style="color: var(--color-text-primary);">Notizen</h4>
+                            <p style="color: var(--color-text-secondary); line-height: 1.6;" x-text="selectedRecipe.notes"></p>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="flex space-x-4">
+                            <button @click="addToFavorites(selectedRecipe)" class="flex-1 neon-button py-3 rounded-lg font-medium hover:scale-105 transition-transform">
+                                ❤️ Zu Favoriten hinzufügen
+                            </button>
+                            <button @click="shareRecipe(selectedRecipe)" class="flex-1 accent-button py-3 rounded-lg font-medium hover:scale-105 transition-transform">
+                                📤 Rezept teilen
+                            </button>
+                        </div>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div x-show="showNotification" x-transition class="fixed bottom-4 right-4 bg-rarity-prismatic text-white p-4 rounded-lg shadow-lg z-50 max-w-sm">
+        <div class="flex items-center space-x-3">
+            <div class="text-2xl">🔔</div>
+            <div>
+                <div class="font-semibold">Chris P Bestellung geändert!</div>
+                <div class="text-sm opacity-90" x-text="notificationMessage"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Styles -->
+    <style>
+        /* Dark neon color scheme system */
+        :root {
+            --color-primary: #7B5CFF;
+            --color-primary-hover: #6A4CFF;
+            --color-accent: #FFBC00;
+            --color-accent-hover: #FFA500;
+            --color-gradient-start: #7B5CFF;
+            --color-gradient-end: #FF4D91;
+
+            --color-surface: rgba(26, 26, 34, 0.9);
+            --color-text-primary: #EAEAF2;
+            --color-text-secondary: #9FA1B7;
+            --color-success: #23D99A;
+            --color-warning: #FF6E42;
+
+            /* Rarity colors redesigned */
+            --rarity-common: #9FA1B7;
+            --rarity-uncommon: #23D99A;
+            --rarity-rare: #7B5CFF;
+            --rarity-epic: #FF4D91;
+            --rarity-legendary: #FFBC00;
+            --rarity-prismatic: #FF4D91;
+            --rarity-divine: #FF6E42;
+            --color-border: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Global dark theme */
+        body {
+            background-color: #0E0E14 !important;
+            color: var(--color-text-primary) !important;
+        }
+
+        /* Redefine rarity colors */
+        .text-rarity-common { color: var(--rarity-common) !important; }
+        .text-rarity-uncommon { color: var(--rarity-uncommon) !important; }
+        .text-rarity-rare { color: var(--rarity-rare) !important; }
+        .text-rarity-epic { color: var(--rarity-epic) !important; }
+        .text-rarity-legendary { color: var(--rarity-legendary) !important; }
+        .text-rarity-prismatic { color: var(--rarity-prismatic) !important; }
+        .text-rarity-divine { color: var(--rarity-divine) !important; }
+
+        .bg-rarity-common { background-color: var(--rarity-common) !important; }
+        .bg-rarity-uncommon { background-color: var(--rarity-uncommon) !important; }
+        .bg-rarity-rare { background-color: var(--rarity-rare) !important; }
+        .bg-rarity-epic { background-color: var(--rarity-epic) !important; }
+        .bg-rarity-legendary { background-color: var(--rarity-legendary) !important; }
+        .bg-rarity-prismatic { background-color: var(--rarity-prismatic) !important; }
+        .bg-rarity-divine { background-color: var(--rarity-divine) !important; }
+
+        /* Gradient backgrounds */
+        .gradient-primary {
+            background: linear-gradient(135deg, var(--color-gradient-start), var(--color-gradient-end));
+        }
+
+        /* Dark glass effect */
+        .glass-surface {
+            background: var(--color-surface);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Neon button effects */
+        .neon-button {
+            background: var(--color-primary);
+            color: white;
+            border: none;
+            box-shadow: 0 0 20px rgba(123, 92, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .neon-button:hover {
+            background: var(--color-primary-hover);
+            box-shadow: 0 0 30px rgba(123, 92, 255, 0.5);
+            transform: translateY(-2px);
+        }
+
+        .accent-button {
+            background: var(--color-accent);
+            color: #0E0E14;
+            border: none;
+            box-shadow: 0 0 20px rgba(255, 188, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .accent-button:hover {
+            background: var(--color-accent-hover);
+            box-shadow: 0 0 30px rgba(255, 188, 0, 0.5);
+            transform: translateY(-2px);
+        }
+
+        .nav-link {
+            color: var(--color-text-secondary);
+            padding: 0.5rem 0.75rem;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--color-primary);
+        }
+
+        .mobile-nav-link {
+            color: var(--color-text-secondary);
+            display: block;
+            padding: 0.5rem 0.75rem;
+            border-radius: 0.375rem;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-nav-link:hover {
+            color: var(--color-primary);
+        }
+
+        .cta-button {
+            @apply inline-flex items-center px-6 py-3 rounded-full text-white font-semibold transition-all duration-300 hover:scale-105 hover:shadow-lg;
+        }
+
+        .recipe-card {
+            background: var(--color-surface);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .recipe-card:hover {
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .ingredient-button {
+            background: var(--color-surface);
+            backdrop-filter: blur(12px);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            color: var(--color-text-primary);
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .ingredient-button:hover {
+            border-color: var(--color-primary);
+        }
+
+        .ingredient-button.selected {
+            border-color: var(--color-primary);
+            background: rgba(123, 92, 255, 0.1);
+        }
+
+        .selected-ingredient-tag {
+            background: rgba(123, 92, 255, 0.2);
+            color: var(--color-primary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            background: var(--color-surface);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.5rem;
+            color: var(--color-text-primary);
+            transition: all 0.3s ease;
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 2px rgba(123, 92, 255, 0.2);
+        }
+
+        .input-field::placeholder {
+            color: var(--color-text-secondary);
+        }
+
+        .filter-select, .filter-input {
+            padding: 0.5rem 1rem;
+            background: var(--color-surface);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.5rem;
+            color: var(--color-text-primary);
+            transition: all 0.3s ease;
+        }
+
+        .filter-select:focus, .filter-input:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 2px rgba(123, 92, 255, 0.2);
+        }
+
+        .filter-input::placeholder {
+            color: var(--color-text-secondary);
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Image optimization styles */
+        .lazy-image {
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .lazy-image.loaded {
+            opacity: 1;
+        }
+
+        .image-placeholder {
+            background: linear-gradient(90deg, var(--color-surface) 25%, rgba(255,255,255,0.05) 50%, var(--color-surface) 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+
+        @keyframes loading {
+            0% {
+                background-position: 200% 0;
+            }
+            100% {
+                background-position: -200% 0;
+            }
+        }
+
+        .image-error {
+            background: var(--color-surface);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-secondary);
+            font-size: 0.875rem;
+        }
+    </style>
+
+    <!-- Service Worker Registration -->
+    <script>
+        // Page Loading Management
+        document.addEventListener('DOMContentLoaded', function() {
+            // Ensure all critical resources are loaded before hiding the loader
+            const hideLoader = () => {
+                const loader = document.getElementById('pageLoader');
+                if (loader) {
+                    loader.classList.add('fade-out');
+                    setTimeout(() => {
+                        loader.style.display = 'none';
+                    }, 500);
+                }
+            };
+
+            // Wait for Alpine.js initialization to complete
+            document.addEventListener('alpine:init', () => {
+                // Delay a bit to ensure all components are rendered
+                setTimeout(hideLoader, 100);
+            });
+
+            // Fallback: If Alpine.js event doesn't trigger, use window.load
+            window.addEventListener('load', () => {
+                setTimeout(hideLoader, 300);
+            });
+        });
+
+        // Register Service Worker for PWA functionality
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(registration => {
+                        console.log('Service Worker registered successfully:', registration);
+                    })
+                    .catch(error => {
+                        console.log('Service Worker registration failed:', error);
+                    });
+            });
+        }
+
+        // Image Loading Optimization
+        document.addEventListener('DOMContentLoaded', function() {
+            // Lazy loading image handling
+            const lazyImages = document.querySelectorAll('.lazy-image');
+
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.onload = () => {
+                            img.classList.add('loaded');
+                        };
+                        observer.unobserve(img);
+                    }
+                });
+            });
+
+            lazyImages.forEach(img => {
+                imageObserver.observe(img);
+            });
+
+            // Preload critical images
+            const criticalImages = [
+                './image/%E4%B8%8B%E8%BD%BD.jpg',
+                './image/%E4%B8%8B%E8%BD%BD%20(1).jpg',
+                './image/%E4%B8%8B%E8%BD%BD%20(2).jpg'
+            ];
+
+            criticalImages.forEach(src => {
+                const link = document.createElement('link');
+                link.rel = 'preload';
+                link.as = 'image';
+                link.href = src;
+                document.head.appendChild(link);
+            });
+        });
+    </script>
+
+    <!-- Main JavaScript Application -->
+            <script src="./assets/js/main.js"></script>
+</body>
+</html>
