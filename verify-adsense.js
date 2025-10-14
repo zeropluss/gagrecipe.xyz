@@ -19,10 +19,10 @@ class AdSenseVerifier {
 
     verifyFile(filePath) {
         const fileName = path.basename(filePath);
-        console.log(`\n🔍 检查 ${fileName}...`);
+        console.log(`\n🔍 Inspection ${fileName}...`);
         
         if (!fs.existsSync(filePath)) {
-            console.log(`❌ 文件不存在: ${fileName}`);
+            console.log(`❌ File does not exist: ${fileName}`);
             return false;
         }
 
@@ -34,12 +34,12 @@ class AdSenseVerifier {
             checks: {}
         };
 
-        // 检查各个组件
+        // Check the components.
         const checks = [
-            { name: 'AdSense脚本URL', pattern: this.expectedCode.scriptSrc },
-            { name: '发布商ID', pattern: this.expectedCode.clientId },
-            { name: 'crossorigin属性', pattern: this.expectedCode.crossorigin },
-            { name: 'async属性', pattern: 'async src="https://pagead2.googlesyndication.com' }
+            { name: 'AdSenseScriptURL', pattern: this.expectedCode.scriptSrc },
+            { name: 'PublisherID', pattern: this.expectedCode.clientId },
+            { name: 'crossoriginProperties', pattern: this.expectedCode.crossorigin },
+            { name: 'asyncProperties', pattern: 'async src="https://pagead2.googlesyndication.com' }
         ];
 
         checks.forEach(check => {
@@ -47,41 +47,41 @@ class AdSenseVerifier {
             result.checks[check.name] = found;
             
             if (found) {
-                console.log(`  ✅ ${check.name}: 存在`);
+                console.log(`  ✅ ${check.name}: Existence`);
             } else {
-                console.log(`  ❌ ${check.name}: 缺失`);
+                console.log(`  ❌ ${check.name}: Missing`);
                 result.issues.push(check.name);
                 result.passed = false;
             }
         });
 
-        // 检查Google AdSense注释
+        // InspectionGoogle AdSenseComment
         if (content.includes('<!-- Google AdSense -->')) {
-            console.log(`  ✅ Google AdSense注释: 存在`);
-            result.checks['Google AdSense注释'] = true;
+            console.log(`  ✅ Google AdSenseComment: Existence`);
+            result.checks['Google AdSenseComment'] = true;
         } else {
-            console.log(`  ⚠️ Google AdSense注释: 缺失`);
-            result.checks['Google AdSense注释'] = false;
+            console.log(`  ⚠️ Google AdSenseComment: Missing`);
+            result.checks['Google AdSenseComment'] = false;
         }
 
-        // 检查代码位置是否在head中
+        // Check for code locationheadMedium
         const headMatch = content.match(/<head[\s\S]*?<\/head>/i);
         if (headMatch && headMatch[0].includes(this.expectedCode.scriptSrc)) {
-            console.log(`  ✅ 代码位置: 在<head>中`);
-            result.checks['代码位置'] = true;
+            console.log(`  ✅ Code Location: Yes.<head>Medium`);
+            result.checks['Code Location'] = true;
         } else {
-            console.log(`  ❌ 代码位置: 不在<head>中`);
-            result.issues.push('代码位置不正确');
+            console.log(`  ❌ Code Location: No, I'm not.<head>Medium`);
+            result.issues.push('Incorrect code position');
             result.passed = false;
         }
 
         this.results.total++;
         if (result.passed) {
             this.results.passed++;
-            console.log(`  🎉 ${fileName}: 验证通过`);
+            console.log(`  🎉 ${fileName}: Validation pass`);
         } else {
             this.results.failed++;
-            console.log(`  ❌ ${fileName}: 验证失败`);
+            console.log(`  ❌ ${fileName}: Authentication Failed`);
         }
 
         this.results.pages.push(result);
@@ -92,33 +92,33 @@ class AdSenseVerifier {
         const timestamp = new Date().toLocaleString('zh-CN');
         
         console.log('\n' + '='.repeat(80));
-        console.log('📊 Google AdSense 代码验证报告');
+        console.log('📊 Google AdSense Code validation report');
         console.log('='.repeat(80));
-        console.log(`📅 验证时间: ${timestamp}`);
-        console.log(`🆔 发布商ID: ${this.expectedCode.clientId}`);
-        console.log(`📄 总计页面: ${this.results.total}`);
-        console.log(`✅ 通过验证: ${this.results.passed}`);
-        console.log(`❌ 验证失败: ${this.results.failed}`);
-        console.log(`📈 成功率: ${((this.results.passed / this.results.total) * 100).toFixed(1)}%`);
+        console.log(`📅 Validation Time: ${timestamp}`);
+        console.log(`🆔 PublisherID: ${this.expectedCode.clientId}`);
+        console.log(`📄 Total Pages: ${this.results.total}`);
+        console.log(`✅ Validation: ${this.results.passed}`);
+        console.log(`❌ Authentication Failed: ${this.results.failed}`);
+        console.log(`📈 Success rate: ${((this.results.passed / this.results.total) * 100).toFixed(1)}%`);
         console.log('='.repeat(80));
 
-        // 详细结果
+        // Detailed results
         this.results.pages.forEach(page => {
             const status = page.passed ? '✅' : '❌';
             console.log(`\n${status} ${page.fileName}`);
             
             if (page.issues.length > 0) {
-                console.log(`  问题: ${page.issues.join(', ')}`);
+                console.log(`  Problem: ${page.issues.join(', ')}`);
             }
             
-            // 显示检查详情
+            // Show check details
             Object.entries(page.checks).forEach(([check, passed]) => {
                 const checkStatus = passed ? '✅' : '❌';
                 console.log(`    ${checkStatus} ${check}`);
             });
         });
 
-        // 保存报告
+        // Save Report
         const reportData = {
             timestamp,
             expectedClientId: this.expectedCode.clientId,
@@ -127,19 +127,19 @@ class AdSenseVerifier {
         };
 
         fs.writeFileSync('adsense-verification-report.json', JSON.stringify(reportData, null, 2));
-        console.log('\n📄 详细报告已保存到: adsense-verification-report.json');
+        console.log('\n📄 Detailed report saved to: adsense-verification-report.json');
 
         if (this.results.failed === 0) {
-            console.log('\n🎉 恭喜！所有页面的Google AdSense代码都已正确配置！');
-            console.log('💰 现在您的网站可以开始显示广告并产生收益了。');
+            console.log('\n🎉 Congratulations! All PagesGoogle AdSenseCodes are correctly configured!');
+            console.log('💰 Now your website can start showing ads and generate returns.');
         } else {
-            console.log(`\n⚠️ 发现问题，请检查失败的 ${this.results.failed} 个页面。`);
+            console.log(`\n⚠️ If you find a problem, check the failure. ${this.results.failed} a page.`);
         }
     }
 
     verifyAllPages() {
-        console.log('📊 开始验证所有页面的 Google AdSense 代码...');
-        console.log(`🎯 目标发布商ID: ${this.expectedCode.clientId}`);
+        console.log('📊 Start authenticating all pages Google AdSense Code...');
+        console.log(`🎯 Target publisherID: ${this.expectedCode.clientId}`);
         
         const htmlFiles = [
             'index.html',
@@ -158,6 +158,6 @@ class AdSenseVerifier {
     }
 }
 
-// 运行验证
+// Run Authentication
 const verifier = new AdSenseVerifier();
 verifier.verifyAllPages();

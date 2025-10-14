@@ -86,7 +86,7 @@ function gagRecipeApp() {
                     ingredients: ['Tomato', 'Cheese', 'Divine Wheat', 'Bone Blossom'],
                     notes: 'Highest reward recipe currently available. Requires rare Bone Blossom.',
                     emoji: '🍕',
-                    backgroundImage: './image/下载.jpg'
+                    backgroundImage: './image/digital-garden-planning.jpg'
                 },
                 {
                     id: 2,
@@ -99,7 +99,7 @@ function gagRecipeApp() {
                     ingredients: ['Lettuce', 'Prismatic Carrot', 'Crystal Salt'],
                     notes: 'Fast cooking with excellent profit ratio.',
                     emoji: '🥗',
-                    backgroundImage: './image/下载 (2).jpg'
+                    backgroundImage: './image/fresh-ingredients-display.jpg'
                 },
                 {
                     id: 3,
@@ -112,7 +112,7 @@ function gagRecipeApp() {
                     ingredients: ['Beef', 'Legendary Bun', 'Cheese', 'Lettuce'],
                     notes: 'Popular choice for consistent profits.',
                     emoji: '🍔',
-                    backgroundImage: './image/下载 (1).jpg'
+                    backgroundImage: './image/team-kitchen-collaboration.jpg'
                 },
                 {
                     id: 4,
@@ -125,7 +125,7 @@ function gagRecipeApp() {
                     ingredients: ['Water', 'Epic Herbs', 'Vegetables'],
                     notes: 'Good mid-tier option with common ingredients.',
                     emoji: '🍲',
-                    backgroundImage: './image/下载 (2).jpg'
+                    backgroundImage: './image/fresh-ingredients-display.jpg'
                 },
                 {
                     id: 5,
@@ -138,7 +138,7 @@ function gagRecipeApp() {
                     ingredients: ['Pasta', 'Rare Sauce', 'Herbs'],
                     notes: 'Quick and easy recipe for beginners.',
                     emoji: '🍝',
-                    backgroundImage: './image/下载 (1).jpg'
+                    backgroundImage: './image/team-kitchen-collaboration.jpg'
                 },
                 {
                     id: 6,
@@ -151,7 +151,7 @@ function gagRecipeApp() {
                     ingredients: ['Flour', 'Sugar', 'Prismatic Berry', 'Milk'],
                     notes: 'High reward but longer cooking time.',
                     emoji: '🎂',
-                    backgroundImage: './image/下载.jpg'
+                    backgroundImage: './image/digital-garden-planning.jpg'
                 },
                 {
                     id: 7,
@@ -164,7 +164,7 @@ function gagRecipeApp() {
                     ingredients: ['Divine Beef', 'Salt', 'Pepper', 'Garlic'],
                     notes: 'Highest single reward. Perfect for Chris P feeding.',
                     emoji: '🥩',
-                    backgroundImage: './image/下载 (2).jpg'
+                    backgroundImage: './image/fresh-ingredients-display.jpg'
                 },
                 {
                     id: 8,
@@ -177,7 +177,7 @@ function gagRecipeApp() {
                     ingredients: ['Legendary Fish', 'Lemon', 'Herbs'],
                     notes: 'Great source of protein rewards.',
                     emoji: '🐟',
-                    backgroundImage: './image/下载 (1).jpg'
+                    backgroundImage: './image/team-kitchen-collaboration.jpg'
                 },
                 {
                     id: 9,
@@ -513,7 +513,7 @@ function gagRecipeApp() {
             };
         },
 
-        // Utility Functions - 更新为新的暗黑霓虹风配色
+        // Utility Functions - Update to New Dark Neon
         getRarityGradient(rarity) {
             const gradients = {
                 'Common': 'from-gray-400 to-gray-600',

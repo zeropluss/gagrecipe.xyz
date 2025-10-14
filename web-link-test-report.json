@@ -10,44 +10,44 @@
   },
   "details": [
     {
-      "name": "主页",
+      "name": "Home Page",
       "url": "/",
       "type": "page",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/html"
+      "message": "Status: 200 | Content Type: text/html"
     },
     {
-      "name": "测试页面",
+      "name": "Test Page",
       "url": "/test.html",
       "type": "page",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/html"
+      "message": "Status: 200 | Content Type: text/html"
     },
     {
-      "name": "链接测试页面",
+      "name": "Link Test Page",
       "url": "/link-test.html",
       "type": "page",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/html"
+      "message": "Status: 200 | Content Type: text/html"
     },
     {
-      "name": "CSS样式文件",
+      "name": "CSSStyle File",
       "url": "/assets/css/components.css",
       "type": "css",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/css"
+      "message": "Status: 200 | Content Type: text/css"
     },
     {
-      "name": "JavaScript主文件",
+      "name": "JavaScriptMain File",
       "url": "/assets/js/main.js",
       "type": "js",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/javascript"
+      "message": "Status: 200 | Content Type: text/javascript"
     },
     {
       "name": "Service Worker",
@@ -55,23 +55,23 @@
       "type": "js",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/javascript"
+      "message": "Status: 200 | Content Type: text/javascript"
     },
     {
-      "name": "网站图标",
+      "name": "Website Icon",
       "url": "/favicon.ico",
       "type": "icon",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: image/x-icon"
+      "message": "Status: 200 | Content Type: image/x-icon"
     },
     {
-      "name": "食谱API",
+      "name": "The recipe.API",
       "url": "/api/recipes.json",
       "type": "json",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: application/json | JSON格式检查跳过（数据截断）"
+      "message": "Status: 200 | Content Type: application/json | JSONFormat check skip (data cut)"
     },
     {
       "name": "robots.txt",
@@ -79,7 +79,7 @@
       "type": "text",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/plain"
+      "message": "Status: 200 | Content Type: text/plain"
     },
     {
       "name": "sitemap.xml",
@@ -87,7 +87,7 @@
       "type": "xml",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/xml"
+      "message": "Status: 200 | Content Type: text/xml"
     },
     {
       "name": "llms.txt",
@@ -95,63 +95,63 @@
       "type": "text",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/plain"
+      "message": "Status: 200 | Content Type: text/plain"
     },
     {
-      "name": "PWA清单",
+      "name": "PWAList",
       "url": "/manifest.json",
       "type": "json",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: application/json | JSON格式检查跳过（数据截断）"
+      "message": "Status: 200 | Content Type: application/json | JSONFormat check skip (data cut)"
     },
     {
-      "name": "Hero区域锚点",
+      "name": "HeroRegional anchors",
       "url": "/#hero",
       "type": "anchor",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/html"
+      "message": "Status: 200 | Content Type: text/html"
     },
     {
-      "name": "Chris P计时器锚点",
+      "name": "Chris PTimer anchor",
       "url": "/#chrisp-timer",
       "type": "anchor",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/html"
+      "message": "Status: 200 | Content Type: text/html"
     },
     {
-      "name": "食谱查找器锚点",
+      "name": "Spectrum Finder anchor",
       "url": "/#recipe-finder",
       "type": "anchor",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/html"
+      "message": "Status: 200 | Content Type: text/html"
     },
     {
-      "name": "所有食谱锚点",
+      "name": "All recipe anchors",
       "url": "/#recipes",
       "type": "anchor",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/html"
+      "message": "Status: 200 | Content Type: text/html"
     },
     {
-      "name": "社区锚点",
+      "name": "Community anchors",
       "url": "/#community",
       "type": "anchor",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 内容类型: text/html"
+      "message": "Status: 200 | Content Type: text/html"
     },
     {
-      "name": "404错误测试",
+      "name": "404Error Test",
       "url": "/nonexistent-page.html",
       "type": "error",
       "status": "success",
       "httpStatus": 404,
-      "message": "正确返回404错误"
+      "message": "Return correctly404Error"
     },
     {
       "name": "Tailwind CSS CDN",
@@ -159,7 +159,7 @@
       "type": "external",
       "status": "success",
       "httpStatus": 302,
-      "message": "状态: 302 | 外部资源可访问"
+      "message": "Status: 302 | External resources are accessible"
     },
     {
       "name": "Alpine.js CDN",
@@ -167,7 +167,7 @@
       "type": "external",
       "status": "success",
       "httpStatus": 302,
-      "message": "状态: 302 | 外部资源可访问"
+      "message": "Status: 302 | External resources are accessible"
     },
     {
       "name": "Chart.js CDN",
@@ -175,7 +175,7 @@
       "type": "external",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 外部资源可访问"
+      "message": "Status: 200 | External resources are accessible"
     },
     {
       "name": "Fuse.js CDN",
@@ -183,7 +183,7 @@
       "type": "external",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 外部资源可访问"
+      "message": "Status: 200 | External resources are accessible"
     },
     {
       "name": "Google Fonts",
@@ -191,7 +191,7 @@
       "type": "external",
       "status": "success",
       "httpStatus": 200,
-      "message": "状态: 200 | 外部资源可访问"
+      "message": "Status: 200 | External resources are accessible"
     }
   ]
 }

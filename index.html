@@ -68,12 +68,13 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="./assets/css/components.css">
     <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script src="./assets/js/language-switcher.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2" defer></script>
     
     <!-- Loading State CSS -->
     <style>
-        /* 页面加载状态 */
+        /* Page Loading State */
         .page-loader {
             position: fixed;
             top: 0;
@@ -216,24 +217,7 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Language Switcher -->
-                <div class="language-switcher mr-4" x-data="{ open: false }" style="position: relative;">
-                    <button @click="open = !open" class="flex items-center space-x-2 px-3 py-2 rounded-lg hover:bg-white/10 transition-colors">
-                        <span class="text-xl">🇺🇸</span>
-                        <span class="text-sm font-medium hidden sm:inline">EN</span>
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                        </svg>
-                    </button>
-                    <div x-show="open" @click.away="open = false" x-transition style="position: absolute; top: 100%; right: 0; margin-top: 0.5rem; background: var(--color-surface); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 0.5rem; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); min-width: 150px; z-index: 100;">
-                        <a href="/index.html" style="display: block; padding: 0.75rem 1rem; color: var(--color-text-primary); text-decoration: none; background: rgba(123, 92, 255, 0.2);">🇺🇸 English</a>
-                        <a href="/index-de.html" style="display: block; padding: 0.75rem 1rem; color: var(--color-text-primary); text-decoration: none;">🇩🇪 Deutsch</a>
-                        <a href="/index-it.html" style="display: block; padding: 0.75rem 1rem; color: var(--color-text-primary); text-decoration: none;">🇮🇹 Italiano</a>
-                        <a href="/index-fr.html" style="display: block; padding: 0.75rem 1rem; color: var(--color-text-primary); text-decoration: none;">🇫🇷 Français</a>
-                        <a href="/index-es.html" style="display: block; padding: 0.75rem 1rem; color: var(--color-text-primary); text-decoration: none;">🇪🇸 Español</a>
-                    </div>
-                </div>
+                <div class="hidden md:block ml-6" data-language-switcher></div>
 
                 <!-- Mobile Menu Button -->
                 <div class="flex items-center">
@@ -255,6 +239,7 @@
                 <a href="/about.html" class="mobile-nav-link">About</a>
                 <a href="/blog/" class="mobile-nav-link">Blog</a>
                 <a href="/contact.html" class="mobile-nav-link">Contact</a>
+                <div class="pt-3" data-language-switcher></div>
             </div>
         </div>
     </nav>
@@ -267,17 +252,17 @@
         <div class="absolute inset-0 overflow-hidden">
             <!-- Main Gaming Background -->
             <div class="absolute top-10 right-10 w-72 h-48 opacity-15 rounded-2xl overflow-hidden transform rotate-12">
-                <img src="./image/下载.jpg" alt="Gaming Background" class="w-full h-full object-cover lazy-image" loading="lazy" onerror="this.style.opacity='0'" />
+                <img src="./image/digital-garden-planning.jpg" alt="Gaming Background" class="w-full h-full object-cover lazy-image" loading="lazy" onerror="this.style.opacity='0'" />
             </div>
             
             <!-- Food Background Left -->
             <div class="absolute bottom-20 left-10 w-56 h-40 opacity-12 rounded-xl overflow-hidden transform -rotate-6">
-                <img src="./image/下载 (1).jpg" alt="Food Background" class="w-full h-full object-cover lazy-image" loading="lazy" onerror="this.style.opacity='0'" />
+                <img src="./image/team-kitchen-collaboration.jpg" alt="Food Background" class="w-full h-full object-cover lazy-image" loading="lazy" onerror="this.style.opacity='0'" />
             </div>
             
             <!-- Ingredients Background -->
             <div class="absolute top-1/2 left-1/4 w-40 h-40 opacity-8 rounded-full overflow-hidden">
-                <img src="./image/下载 (2).jpg" alt="Ingredients Background" class="w-full h-full object-cover lazy-image" loading="lazy" onerror="this.style.opacity='0'" />
+                <img src="./image/fresh-ingredients-display.jpg" alt="Ingredients Background" class="w-full h-full object-cover lazy-image" loading="lazy" onerror="this.style.opacity='0'" />
             </div>
             
             <!-- Animated Elements -->
@@ -400,10 +385,10 @@
                 <div class="glass-surface gradient-primary p-6 md:p-8 rounded-2xl text-white relative overflow-hidden">
                     <!-- Background Decorations -->
                     <div class="absolute top-0 right-0 w-32 h-32 opacity-10">
-                        <img src="./image/下载 (1).jpg" alt="Timer Background" class="w-full h-full object-cover rounded-full" />
+                        <img src="./image/team-kitchen-collaboration.jpg" alt="Timer Background" class="w-full h-full object-cover rounded-full" />
                     </div>
                     <div class="absolute bottom-0 left-0 w-24 h-24 opacity-8">
-                        <img src="./image/下载 (2).jpg" alt="Ingredients Decoration" class="w-full h-full object-cover rounded-lg" />
+                        <img src="./image/fresh-ingredients-display.jpg" alt="Ingredients Decoration" class="w-full h-full object-cover rounded-lg" />
                     </div>
                     
                     <div class="text-center mb-6 relative z-10">
@@ -434,7 +419,7 @@
                 <div class="glass-surface p-6 md:p-8 rounded-2xl relative overflow-hidden">
                     <!-- Background Image -->
                     <div class="absolute top-0 right-0 w-full h-full opacity-5">
-                        <img src="./image/下载.jpg" alt="Recipe Background" class="w-full h-full object-cover" />
+                        <img src="./image/digital-garden-planning.jpg" alt="Recipe Background" class="w-full h-full object-cover" />
                     </div>
                     
                     <h3 class="text-xl md:text-2xl font-bold mb-6 relative z-10">Optimal Recipe</h3>
@@ -520,7 +505,7 @@
                                  :class="getRarityGradient(recipe.rarity)">
                                 <!-- Dynamic Background Image -->
                                 <div class="absolute inset-0 opacity-30">
-                                    <img :src="recipe.backgroundImage || './image/下载 (1).jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
+                                    <img :src="recipe.backgroundImage || './image/team-kitchen-collaboration.jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
                                 </div>
                                 <span class="relative z-10" x-text="recipe.emoji || '🍽️'">🍽️</span>
                             </div>
@@ -577,7 +562,7 @@
                         <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full bg-gradient-to-br from-red-400 to-pink-600 flex items-center justify-center text-white font-bold text-sm md:text-lg mr-4">1</div>
                         <div class="flex-shrink-0 w-12 h-12 md:w-16 md:h-16 rounded-lg bg-gradient-to-br from-red-400 to-pink-600 flex items-center justify-center text-2xl md:text-3xl mr-4 relative overflow-hidden">
                             <div class="absolute inset-0 opacity-40">
-                                <img src="./image/下载.jpg" alt="Pizza Background" class="w-full h-full object-cover" />
+                                <img src="./image/digital-garden-planning.jpg" alt="Pizza Background" class="w-full h-full object-cover" />
                             </div>
                             <span class="relative z-10">🍕</span>
                         </div>
@@ -615,7 +600,7 @@
                         <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full bg-gradient-to-br from-pink-400 to-purple-600 flex items-center justify-center text-white font-bold text-sm md:text-lg mr-4">2</div>
                         <div class="flex-shrink-0 w-12 h-12 md:w-16 md:h-16 rounded-lg bg-gradient-to-br from-pink-400 to-purple-600 flex items-center justify-center text-2xl md:text-3xl mr-4 relative overflow-hidden">
                             <div class="absolute inset-0 opacity-40">
-                                <img src="./image/下载 (2).jpg" alt="Salad Background" class="w-full h-full object-cover" />
+                                <img src="./image/fresh-ingredients-display.jpg" alt="Salad Background" class="w-full h-full object-cover" />
                             </div>
                             <span class="relative z-10">🥗</span>
                         </div>
@@ -652,7 +637,7 @@
                         <div class="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-full bg-gradient-to-br from-yellow-400 to-orange-600 flex items-center justify-center text-white font-bold text-sm md:text-lg mr-4">3</div>
                         <div class="flex-shrink-0 w-12 h-12 md:w-16 md:h-16 rounded-lg bg-gradient-to-br from-yellow-400 to-orange-600 flex items-center justify-center text-2xl md:text-3xl mr-4 relative overflow-hidden">
                             <div class="absolute inset-0 opacity-40">
-                                <img src="./image/下载 (1).jpg" alt="Burger Background" class="w-full h-full object-cover" />
+                                <img src="./image/team-kitchen-collaboration.jpg" alt="Burger Background" class="w-full h-full object-cover" />
                             </div>
                             <span class="relative z-10">🍔</span>
                         </div>
@@ -699,13 +684,13 @@
     <section id="recipe-finder" class="py-16 relative" style="background-color: #0E0E14;">
         <!-- Background Decorations -->
         <div class="absolute top-10 left-10 w-48 h-32 opacity-6 rounded-2xl overflow-hidden">
-            <img src="./image/下载 (2).jpg" alt="Ingredients Background" class="w-full h-full object-cover" />
+            <img src="./image/fresh-ingredients-display.jpg" alt="Ingredients Background" class="w-full h-full object-cover" />
         </div>
         <div class="absolute bottom-10 right-10 w-40 h-40 opacity-4 rounded-full overflow-hidden">
-            <img src="./image/下载 (1).jpg" alt="Food Background" class="w-full h-full object-cover" />
+            <img src="./image/team-kitchen-collaboration.jpg" alt="Food Background" class="w-full h-full object-cover" />
         </div>
         <div class="absolute top-1/2 right-1/4 w-32 h-32 opacity-3 rounded-xl overflow-hidden transform rotate-45">
-            <img src="./image/下载.jpg" alt="Gaming Background" class="w-full h-full object-cover" />
+            <img src="./image/digital-garden-planning.jpg" alt="Gaming Background" class="w-full h-full object-cover" />
         </div>
         
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -778,7 +763,7 @@
                                          :class="getRarityGradient(recipe.rarity)">
                                         <!-- Dynamic Background Image -->
                                         <div class="absolute inset-0 opacity-40">
-                                            <img :src="recipe.backgroundImage || './image/下载 (1).jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
+                                            <img :src="recipe.backgroundImage || './image/team-kitchen-collaboration.jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
                                         </div>
                                         <span class="relative z-10 font-bold" x-text="recipe.emoji || '🍽️'">🍽️</span>
                                     </div>
@@ -808,10 +793,10 @@
     <section id="recipes" class="py-16 relative" style="background-color: #0E0E14;">
         <!-- Background Decorations -->
         <div class="absolute top-20 left-5 w-36 h-36 opacity-4 rounded-full overflow-hidden">
-            <img src="./image/下载 (1).jpg" alt="Food Background" class="w-full h-full object-cover" />
+            <img src="./image/team-kitchen-collaboration.jpg" alt="Food Background" class="w-full h-full object-cover" />
         </div>
         <div class="absolute bottom-20 right-5 w-44 h-28 opacity-5 rounded-2xl overflow-hidden transform -rotate-12">
-            <img src="./image/下载 (2).jpg" alt="Ingredients Background" class="w-full h-full object-cover" />
+            <img src="./image/fresh-ingredients-display.jpg" alt="Ingredients Background" class="w-full h-full object-cover" />
         </div>
         
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -858,7 +843,7 @@
                                  :class="getRarityGradient(recipe.rarity)">
                                 <!-- Dynamic Background Image -->
                                 <div class="absolute inset-0 opacity-50">
-                                    <img :src="recipe.backgroundImage || './image/下载 (1).jpg'" alt="Recipe Background" class="w-full h-full object-cover rounded-lg" />
+                                    <img :src="recipe.backgroundImage || './image/team-kitchen-collaboration.jpg'" alt="Recipe Background" class="w-full h-full object-cover rounded-lg" />
                                 </div>
                                 <span class="relative z-10 text-white font-bold drop-shadow-lg" x-text="recipe.emoji || '🍽️'">🍽️</span>
                             </div>
@@ -1089,7 +1074,7 @@
                                  :class="getRarityGradient(selectedRecipe.rarity)">
                                 <!-- Dynamic Background Image -->
                                 <div class="absolute inset-0 opacity-50">
-                                    <img :src="selectedRecipe.backgroundImage || './image/下载 (1).jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
+                                    <img :src="selectedRecipe.backgroundImage || './image/team-kitchen-collaboration.jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
                                 </div>
                                 <span class="relative z-10 text-white font-bold" x-text="selectedRecipe.emoji || '🍽️'">🍽️</span>
                             </div>
@@ -1162,7 +1147,7 @@
 
     <!-- Custom Styles -->
     <style>
-        /* 暗黑霓虹风配色系统 */
+        /* Dark neon colour system */
         :root {
             --color-primary: #7B5CFF;
             --color-primary-hover: #6A4CFF;
@@ -1177,7 +1162,7 @@
             --color-success: #23D99A;
             --color-warning: #FF6E42;
             
-            /* 稀有度颜色重新设计 */
+            /* Rare Colour Redesign */
             --rarity-common: #9FA1B7;
             --rarity-uncommon: #23D99A;
             --rarity-rare: #7B5CFF;
@@ -1187,13 +1172,13 @@
             --rarity-divine: #FF6E42;
         }
         
-        /* 全局暗黑主题 */
+        /* Global Dark Theme */
         body {
             background-color: #0E0E14 !important;
             color: var(--color-text-primary) !important;
         }
         
-        /* 重新定义稀有度颜色 */
+        /* Redefining rare colours */
         .text-rarity-common { color: var(--rarity-common) !important; }
         .text-rarity-uncommon { color: var(--rarity-uncommon) !important; }
         .text-rarity-rare { color: var(--rarity-rare) !important; }
@@ -1210,19 +1195,19 @@
         .bg-rarity-prismatic { background-color: var(--rarity-prismatic) !important; }
         .bg-rarity-divine { background-color: var(--rarity-divine) !important; }
         
-        /* 渐变背景 */
+        /* Gradient Background */
         .gradient-primary {
             background: linear-gradient(135deg, var(--color-gradient-start), var(--color-gradient-end));
         }
         
-        /* 暗黑玻璃效果 */
+        /* Dark Glass Effect */
         .glass-surface {
             background: var(--color-surface);
             backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
         
-        /* 霓虹按钮效果 */
+        /* Neon button effect */
         .neon-button {
             background: var(--color-primary);
             color: white;
@@ -1376,7 +1361,7 @@
             margin-bottom: 0.5rem;
         }
         
-        /* 图片优化样式 */
+        /* Picture Optimizing Styles */
         .lazy-image {
             opacity: 0;
             transition: opacity 0.3s ease;
@@ -1415,7 +1400,7 @@
     <script>
         // Page Loading Management
         document.addEventListener('DOMContentLoaded', function() {
-            // 确保所有关键资源加载完成后隐藏加载器
+            // Ensure that all critical resources are loaded and hidden when the loader is completed
             const hideLoader = () => {
                 const loader = document.getElementById('pageLoader');
                 if (loader) {
@@ -1426,13 +1411,13 @@
                 }
             };
 
-            // 等待Alpine.js初始化完成
+            // WaitAlpine.jsInitialization complete
             document.addEventListener('alpine:init', () => {
-                // 延迟一点时间确保所有组件都已渲染
+                // A little delay to ensure that all components are rendered.
                 setTimeout(hideLoader, 100);
             });
 
-            // 备用方案：如果Alpine.js事件没有触发，使用window.load
+            // Alternative scenario: ifAlpine.jsEvent not triggered, usewindow.load
             window.addEventListener('load', () => {
                 setTimeout(hideLoader, 300);
             });
@@ -1453,7 +1438,7 @@
 
         // Image Loading Optimization
         document.addEventListener('DOMContentLoaded', function() {
-            // 懒加载图片处理
+            // Lazy Load Picture Processing
             const lazyImages = document.querySelectorAll('.lazy-image');
             
             const imageObserver = new IntersectionObserver((entries, observer) => {
@@ -1472,7 +1457,7 @@
                 imageObserver.observe(img);
             });
 
-            // 预加载关键图片
+            // Preload key pictures
             const criticalImages = [
                 './image/%E4%B8%8B%E8%BD%BD.jpg',
                 './image/%E4%B8%8B%E8%BD%BD%20(1).jpg',

@@ -1,88 +1,88 @@
-# 🎨 食谱详情弹窗优化报告
+# 🎨 Spectrum details bullet window optimization report
 
-## 🐛 问题识别
+## 🐛 Problem Identification
 
-用户反馈食谱详情弹窗存在以下问题：
-1. **字体不清晰** - 文字对比度不足，难以阅读
-2. **占位符图标** - 显示餐具🍽️而不是实际食物图片
-3. **食材图标单一** - 所有食材都显示🥕胡萝卜图标
+The following questions arise from the feedback of users on the details of the recipe:
+1. **Undefined Font** - Text contrast insufficient to read
+2. **Placeholder Icon** - Show sets🍽️Not the actual food picture.
+3. **Food icon single** - All the food shows.🥕Carrot Icon
 
-## ✅ 优化方案
+## ✅ Programme optimization
 
-### 1. **视觉主题升级**
-将弹窗从传统白色背景升级为暗黑霓虹风格：
+### 1. **Visual theme upgrade**
+To upgrade the bullet window from the traditional white background to the dark neon style:
 
 ```html
-<!-- 修复前 -->
+<!-- Before repair -->
 <div class="bg-white dark:bg-gray-800 rounded-2xl">
 
-<!-- 修复后 -->
+<!-- After repair -->
 <div class="glass-surface rounded-2xl" style="background: var(--color-surface); backdrop-filter: blur(12px);">
 ```
 
-### 2. **字体清晰度优化**
-使用主题色彩变量确保文字清晰可读：
+### 2. **Font clarity optimization**
+Use the theme colour variable to ensure that text is clearly readable:
 
 ```html
-<!-- 标题文字 -->
+<!-- Title Text -->
 <h2 class="text-2xl font-bold" style="color: var(--color-text-primary);">
 
-<!-- 副标题文字 -->
+<!-- Subtitle Text -->
 <p style="color: var(--color-text-secondary);">
 
-<!-- 说明文字 -->
+<!-- Annotations text -->
 <div class="text-sm" style="color: var(--color-text-secondary);">
 ```
 
-### 3. **食谱图标动态化**
-替换静态餐具图标为动态背景图片：
+### 3. **Evolution of recipe icons**
+Replace the static dish icon with a dynamic background image:
 
 ```html
-<!-- 修复前 -->
+<!-- Before repair -->
 <div class="w-20 h-20 rounded-xl bg-gradient-to-br flex items-center justify-center text-4xl">
     🍽️
 </div>
 
-<!-- 修复后 -->
+<!-- After repair -->
 <div class="w-20 h-20 rounded-xl bg-gradient-to-br flex items-center justify-center text-4xl relative overflow-hidden">
-    <!-- 动态背景图片 -->
+    <!-- Dynamic background pictures -->
     <div class="absolute inset-0 opacity-50">
-        <img :src="selectedRecipe.backgroundImage || './image/下载 (1).jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
+        <img :src="selectedRecipe.backgroundImage || './image/team-kitchen-collaboration.jpg'" alt="Recipe Background" class="w-full h-full object-cover" />
     </div>
     <span class="relative z-10 text-white font-bold" x-text="selectedRecipe.emoji || '🍽️'">🍽️</span>
 </div>
 ```
 
-### 4. **统计卡片美化**
-使用玻璃拟态效果和主题色彩：
+### 4. **Statistical card beautification**
+Use glass to define effects and theme colours:
 
 ```html
-<!-- Cook Time 卡片 -->
+<!-- Cook Time Card -->
 <div class="glass-surface p-4 rounded-lg" style="background: rgba(255, 188, 0, 0.1);">
     <div class="text-2xl font-bold" style="color: var(--color-accent);">12 minutes</div>
     <div class="text-sm" style="color: var(--color-text-secondary);">Cook Time</div>
 </div>
 
-<!-- Reward 卡片 -->
+<!-- Reward Card -->
 <div class="glass-surface p-4 rounded-lg" style="background: rgba(255, 77, 145, 0.1);">
     <div class="text-2xl font-bold" style="color: var(--rarity-prismatic);">580 coins</div>
     <div class="text-sm" style="color: var(--color-text-secondary);">Reward</div>
 </div>
 
-<!-- Profit/Min 卡片 -->
+<!-- Profit/Min Card -->
 <div class="glass-surface p-4 rounded-lg" style="background: rgba(123, 92, 255, 0.1);">
     <div class="text-2xl font-bold" style="color: var(--color-primary);">48.3</div>
     <div class="text-sm" style="color: var(--color-text-secondary);">Profit/Min</div>
 </div>
 ```
 
-### 5. **智能食材图标系统**
-创建了完整的食材图标映射：
+### 5. **Smart food icon system**
+Created a complete food icon map:
 
 ```javascript
 getIngredientEmoji(ingredient) {
     const ingredientMap = {
-        // 蔬菜类
+        // Vegetables
         'Tomato': '🍅',
         'Lettuce': '🥬', 
         'Carrot': '🥕',
@@ -94,14 +94,14 @@ getIngredientEmoji(ingredient) {
         'Mushroom': '🍄',
         'Bell Pepper': '🫑',
         
-        // 蛋白质类
+        // Protein
         'Beef': '🥩',
         'Chicken': '🍗',
         'Fish': '🐟',
         'Egg': '🥚',
         'Cheese': '🧀',
         
-        // 谷物面包类
+        // Cereal bread
         'Wheat': '🌾',
         'Divine Wheat': '🌾',
         'Bread': '🍞',
@@ -109,18 +109,18 @@ getIngredientEmoji(ingredient) {
         'Legendary Bun': '🍞',
         'Rice': '🍚',
         
-        // 调料类
+        // Fever type
         'Salt': '🧂',
         'Crystal Salt': '🧂',
         'Pepper': '🧂',
         'Herbs': '🌿',
         
-        // 特殊食材
+        // Special food
         'Bone Blossom': '🌸',
         'Crystal': '💎',
         'Magic Essence': '✨',
         
-        // 默认图标
+        // Default Icon
         'default': '🥄'
     };
     
@@ -128,61 +128,61 @@ getIngredientEmoji(ingredient) {
 }
 ```
 
-### 6. **交互按钮升级**
-添加功能性按钮和动画效果：
+### 6. **Interactive button upgrade**
+Add functional buttons and animation effects:
 
 ```html
-<!-- 收藏按钮 -->
+<!-- Collection button -->
 <button @click="addToFavorites(selectedRecipe)" class="flex-1 neon-button py-3 rounded-lg font-medium hover:scale-105 transition-transform">
     ❤️ Add to Favorites
 </button>
 
-<!-- 分享按钮 -->
+<!-- Sharing button -->
 <button @click="shareRecipe(selectedRecipe)" class="flex-1 accent-button py-3 rounded-lg font-medium hover:scale-105 transition-transform">
     📤 Share Recipe
 </button>
 ```
 
-## 🎯 优化效果对比
+## 🎯 Optimizing results comparisons
 
-### 修复前 ❌
-- 白色背景，对比度不足
-- 所有食谱都显示🍽️餐具图标
-- 所有食材都显示🥕胡萝卜图标
-- 灰色统计卡片，缺乏视觉层次
-- 静态按钮，无交互反馈
+### Before repair ❌
+- White background, insufficient contrast
+- All recipes show.🍽️Cake Icon
+- All the food shows.🥕Carrot Icon
+- Gray statistical card, lack of visual level
+- Static button, no interactive feedback
 
-### 修复后 ✅
-- 🌟 暗黑霓虹风格，高对比度文字
-- 🖼️ 动态食谱背景图片 + emoji组合
-- 🥕 27种智能食材图标映射
-- 🎨 彩色玻璃拟态统计卡片
-- ✨ 动画按钮，丰富交互体验
+### After repair ✅
+- 🌟 Dark neon style, high contrast text
+- 🖼️ Dynamic recipe background pictures + emojiGroup
+- 🥕 27Smart food icon map
+- 🎨 Colour Glass Statistical Card
+- ✨ Animated buttons, rich interactive experience.
 
-## 📱 响应式优化
+## 📱 Response Optimization
 
-### 移动端适配
-- 食材网格：`grid-cols-2 sm:grid-cols-3`
-- 统计卡片：自动适应屏幕宽度
-- 文字大小：响应式字体设置
+### Move End Fit
+- Food grid:`grid-cols-2 sm:grid-cols-3`
+- Statistical card: auto-adapted to screen width
+- Text size: Response font settings
 
-### 交互体验
-- 悬停缩放：`hover:scale-105`
-- 平滑过渡：`transition-transform`
-- 玻璃效果：`backdrop-filter: blur(12px)`
+### Interactive experience
+- Suspended scaling:`hover:scale-105`
+- Smooth transition:`transition-transform`
+- Glass effect:`backdrop-filter: blur(12px)`
 
-## 🎨 色彩设计
+## 🎨 Colour Design
 
-### 主题色彩应用
-- **主色调**: `var(--color-primary)` - 霓虹紫 #7B5CFF
-- **强调色**: `var(--color-accent)` - 亮黄色 #FFBC00  
-- **稀有度色**: `var(--rarity-prismatic)` - 粉红色 #FF4D91
-- **文字主色**: `var(--color-text-primary)` - 高对比度白色
-- **文字副色**: `var(--color-text-secondary)` - 柔和灰色
+### Theme Colour Application
+- **Main Hue**: `var(--color-primary)` - Neon Purple. #7B5CFF
+- **Emphasis on Colour**: `var(--color-accent)` - Light Yellow #FFBC00  
+- **Rare Color**: `var(--rarity-prismatic)` - Pink #FF4D91
+- **Text master colour**: `var(--color-text-primary)` - High Contrast White
+- **Text Color**: `var(--color-text-secondary)` - Soft Grey
 
-### 背景透明度
-- 食谱图标背景：50% 透明度
-- 统计卡片背景：10% 主题色透明度
-- 食材卡片：玻璃拟态效果
+### Background transparency
+- Spectrum icon background:50% Transparency
+- Statistical card background:10% Subject Colour Transparency
+- Food card: Glass formulation effect
 
-现在食谱详情弹窗拥有了完美的视觉效果和用户体验！🎉
+Now the recipe details have perfect visual effects and user experience!🎉

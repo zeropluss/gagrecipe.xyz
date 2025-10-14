@@ -1,4 +1,4 @@
-// GAG Recipe Web链接测试工具
+// GAG Recipe WebLink Test Tool
 const http = require('http');
 const https = require('https');
 const url = require('url');
@@ -16,38 +16,38 @@ class WebLinkTester {
         };
         
         this.testUrls = [
-            // 主要页面
-            { name: '主页', url: '/', type: 'page', expectedStatus: 200 },
-            { name: '测试页面', url: '/test.html', type: 'page', expectedStatus: 200 },
-            { name: '链接测试页面', url: '/link-test.html', type: 'page', expectedStatus: 200 },
+            // Main Page
+            { name: 'Home Page', url: '/', type: 'page', expectedStatus: 200 },
+            { name: 'Test Page', url: '/test.html', type: 'page', expectedStatus: 200 },
+            { name: 'Link Test Page', url: '/link-test.html', type: 'page', expectedStatus: 200 },
             
-            // 静态资源
-            { name: 'CSS样式文件', url: '/assets/css/components.css', type: 'css', expectedStatus: 200 },
-            { name: 'JavaScript主文件', url: '/assets/js/main.js', type: 'js', expectedStatus: 200 },
+            // Static resources
+            { name: 'CSSStyle File', url: '/assets/css/components.css', type: 'css', expectedStatus: 200 },
+            { name: 'JavaScriptMain File', url: '/assets/js/main.js', type: 'js', expectedStatus: 200 },
             { name: 'Service Worker', url: '/sw.js', type: 'js', expectedStatus: 200 },
-            { name: '网站图标', url: '/favicon.ico', type: 'icon', expectedStatus: 200 },
+            { name: 'Website Icon', url: '/favicon.ico', type: 'icon', expectedStatus: 200 },
             
-            // API端点
-            { name: '食谱API', url: '/api/recipes.json', type: 'json', expectedStatus: 200 },
+            // APIPeer
+            { name: 'The recipe.API', url: '/api/recipes.json', type: 'json', expectedStatus: 200 },
             
-            // SEO文件
+            // SEODocumentation
             { name: 'robots.txt', url: '/robots.txt', type: 'text', expectedStatus: 200 },
             { name: 'sitemap.xml', url: '/sitemap.xml', type: 'xml', expectedStatus: 200 },
             { name: 'llms.txt', url: '/llms.txt', type: 'text', expectedStatus: 200 },
-            { name: 'PWA清单', url: '/manifest.json', type: 'json', expectedStatus: 200 },
+            { name: 'PWAList', url: '/manifest.json', type: 'json', expectedStatus: 200 },
             
-            // 锚点链接（通过主页测试）
-            { name: 'Hero区域锚点', url: '/#hero', type: 'anchor', expectedStatus: 200 },
-            { name: 'Chris P计时器锚点', url: '/#chrisp-timer', type: 'anchor', expectedStatus: 200 },
-            { name: '食谱查找器锚点', url: '/#recipe-finder', type: 'anchor', expectedStatus: 200 },
-            { name: '所有食谱锚点', url: '/#recipes', type: 'anchor', expectedStatus: 200 },
-            { name: '社区锚点', url: '/#community', type: 'anchor', expectedStatus: 200 },
+            // anchor link (tested via home page)
+            { name: 'HeroRegional anchors', url: '/#hero', type: 'anchor', expectedStatus: 200 },
+            { name: 'Chris PTimer anchor', url: '/#chrisp-timer', type: 'anchor', expectedStatus: 200 },
+            { name: 'Spectrum Finder anchor', url: '/#recipe-finder', type: 'anchor', expectedStatus: 200 },
+            { name: 'All recipe anchors', url: '/#recipes', type: 'anchor', expectedStatus: 200 },
+            { name: 'Community anchors', url: '/#community', type: 'anchor', expectedStatus: 200 },
             
-            // 404测试
-            { name: '404错误测试', url: '/nonexistent-page.html', type: 'error', expectedStatus: 404 }
+            // 404Test
+            { name: '404Error Test', url: '/nonexistent-page.html', type: 'error', expectedStatus: 404 }
         ];
         
-        // 外部CDN链接测试
+        // ExternalCDNLink Test
         this.externalUrls = [
             { name: 'Tailwind CSS CDN', url: 'https://cdn.tailwindcss.com', type: 'external' },
             { name: 'Alpine.js CDN', url: 'https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js', type: 'external' },
@@ -90,7 +90,7 @@ class WebLinkTester {
                     resolve({
                         status: res.statusCode,
                         headers: res.headers,
-                        data: data.substring(0, 1000), // 只保留前1000字符
+                        data: data.substring(0, 1000), // Save only before1000Character
                         success: res.statusCode >= 200 && res.statusCode < 400
                     });
                 });
@@ -127,34 +127,34 @@ class WebLinkTester {
         if (result.success) {
             if (testItem.expectedStatus && result.status === testItem.expectedStatus) {
                 status = 'success';
-                message = `状态: ${result.status} | 内容类型: ${result.headers['content-type'] || '未知'}`;
+                message = `Status: ${result.status} | Content Type: ${result.headers['content-type'] || 'Unknown'}`;
                 this.results.success++;
             } else if (!testItem.expectedStatus) {
                 status = 'success';
-                message = `状态: ${result.status} | 内容类型: ${result.headers['content-type'] || '未知'}`;
+                message = `Status: ${result.status} | Content Type: ${result.headers['content-type'] || 'Unknown'}`;
                 this.results.success++;
             } else {
                 status = 'warning';
-                message = `状态: ${result.status} (期望: ${testItem.expectedStatus}) | 内容类型: ${result.headers['content-type'] || '未知'}`;
+                message = `Status: ${result.status} (Expectations: ${testItem.expectedStatus}) | Content Type: ${result.headers['content-type'] || 'Unknown'}`;
                 this.results.warning++;
             }
         } else {
             if (testItem.type === 'error' && result.status === testItem.expectedStatus) {
                 status = 'success';
-                message = `正确返回404错误`;
+                message = `Return correctly404Error`;
                 this.results.success++;
             } else {
                 status = 'error';
-                message = result.error || `HTTP错误: ${result.status}`;
+                message = result.error || `HTTPError: ${result.status}`;
                 this.results.error++;
             }
         }
         
-        // 特殊内容检查
+        // Special content check
         if (result.success && result.data) {
             if (testItem.type === 'page' && !result.data.includes('<!DOCTYPE html>')) {
                 status = 'warning';
-                message += ' | 警告: 不是有效的HTML页面';
+                message += ' | Warning: It's not working.HTMLPage';
                 if (status === 'success') {
                     this.results.success--;
                     this.results.warning++;
@@ -163,20 +163,20 @@ class WebLinkTester {
             
             if (testItem.type === 'json') {
                 try {
-                    // 只检查完整的JSON响应，不检查截断的数据
+                    // Only check completeJSONRespond, do not check cut data
                     if (result.data.length < 1000 || result.data.trim().endsWith('}') || result.data.trim().endsWith(']')) {
                         JSON.parse(result.data);
-                        message += ' | JSON格式正确';
+                        message += ' | JSONCorrect format';
                     } else {
-                        message += ' | JSON格式检查跳过（数据截断）';
+                        message += ' | JSONFormat check skip (data cut)';
                     }
                 } catch (e) {
-                    // 如果是因为数据截断导致的解析错误，不算作警告
+                    // Not a warning if it's a resolution error due to a data cut.
                     if (result.data.length >= 1000) {
-                        message += ' | JSON格式检查跳过（数据截断）';
+                        message += ' | JSONFormat check skip (data cut)';
                     } else {
                         status = 'warning';
-                        message += ' | 警告: JSON格式有问题';
+                        message += ' | Warning: JSONThere's a problem with the format.';
                         if (status === 'success') {
                             this.results.success--;
                             this.results.warning++;
@@ -215,11 +215,11 @@ class WebLinkTester {
         
         if (result.success) {
             status = 'success';
-            message = `状态: ${result.status} | 外部资源可访问`;
+            message = `Status: ${result.status} | External resources are accessible`;
             this.results.success++;
         } else {
-            status = 'warning'; // 外部链接失败不算严重错误
-            message = result.error || `外部资源不可访问: ${result.status}`;
+            status = 'warning'; // Failed external link is not a serious error
+            message = result.error || `External resources are not accessible: ${result.status}`;
             this.results.warning++;
         }
         
@@ -244,46 +244,46 @@ class WebLinkTester {
     }
 
     async checkServerStatus() {
-        this.log('检查本地服务器状态...');
+        this.log('Check local server status...');
         
         try {
             const result = await this.makeRequest('/');
             if (result.success) {
-                this.log(`✅ 本地服务器运行正常 (${this.baseUrl})`);
+                this.log(`✅ Local server running normal (${this.baseUrl})`);
                 return true;
             } else {
-                this.log(`❌ 本地服务器无响应: ${result.error || result.status}`);
+                this.log(`❌ No response from local server: ${result.error || result.status}`);
                 return false;
             }
         } catch (error) {
-            this.log(`❌ 无法连接到本地服务器: ${error.message}`);
+            this.log(`❌ Could not connect to local server: ${error.message}`);
             return false;
         }
     }
 
     async runAllTests() {
-        console.log('🌐 开始 GAG Recipe Web链接全面测试...\n');
+        console.log('🌐 Start GAG Recipe WebFull Link Test...\n');
         
-        // 检查服务器状态
+        // Check server status
         const serverOk = await this.checkServerStatus();
         if (!serverOk) {
-            console.log('\n❌ 本地服务器未运行，请先启动服务器:');
+            console.log('\n❌ Local server is not running, please start the server first:');
             console.log('   python -m http.server 8000');
-            console.log('   或');
+            console.log('   or');
             console.log('   npx serve . -p 8000');
             return;
         }
         
-        console.log('\n📄 测试本地页面和资源...');
+        console.log('\n📄 Test local pages and resources...');
         for (const testItem of this.testUrls) {
             await this.testUrl(testItem);
-            await new Promise(resolve => setTimeout(resolve, 100)); // 避免请求过快
+            await new Promise(resolve => setTimeout(resolve, 100)); // Avoid asking too fast.
         }
         
-        console.log('\n🌍 测试外部CDN链接...');
+        console.log('\n🌍 Test ExternalCDNLink...');
         for (const testItem of this.externalUrls) {
             await this.testExternalUrl(testItem);
-            await new Promise(resolve => setTimeout(resolve, 200)); // 外部请求间隔更长
+            await new Promise(resolve => setTimeout(resolve, 200)); // Longer interval between external requests
         }
         
         this.generateReport();
@@ -293,18 +293,18 @@ class WebLinkTester {
         const successRate = ((this.results.success / this.results.total) * 100).toFixed(1);
         
         console.log('\n' + '='.repeat(60));
-        console.log('GAG Recipe Web链接测试报告');
+        console.log('GAG Recipe WebLink Test Report');
         console.log('='.repeat(60));
-        console.log(`测试时间: ${new Date().toLocaleString()}`);
-        console.log(`服务器地址: ${this.baseUrl}`);
-        console.log(`总计测试项目: ${this.results.total}`);
-        console.log(`✅ 成功: ${this.results.success}`);
-        console.log(`❌ 失败: ${this.results.error}`);
-        console.log(`⚠️ 警告: ${this.results.warning}`);
-        console.log(`📊 成功率: ${successRate}%`);
+        console.log(`Test Time: ${new Date().toLocaleString()}`);
+        console.log(`Chile: ${this.baseUrl}`);
+        console.log(`Total test projects: ${this.results.total}`);
+        console.log(`✅ Success: ${this.results.success}`);
+        console.log(`❌ Failed: ${this.results.error}`);
+        console.log(`⚠️ Warning: ${this.results.warning}`);
+        console.log(`📊 Success rate: ${successRate}%`);
         console.log('='.repeat(60));
         
-        // 按类型分组显示结果
+        // Show results by type
         const groupedResults = {};
         this.results.details.forEach(detail => {
             if (!groupedResults[detail.type]) {
@@ -316,7 +316,7 @@ class WebLinkTester {
         Object.entries(groupedResults).forEach(([type, items]) => {
             const successCount = items.filter(item => item.status === 'success').length;
             const totalCount = items.length;
-            console.log(`\n📂 ${type.toUpperCase()}: ${successCount}/${totalCount} 成功`);
+            console.log(`\n📂 ${type.toUpperCase()}: ${successCount}/${totalCount} Success`);
             
             items.forEach(item => {
                 const icon = item.status === 'success' ? '✅' : item.status === 'warning' ? '⚠️' : '❌';
@@ -325,13 +325,13 @@ class WebLinkTester {
         });
         
         if (this.results.error > 0) {
-            console.log('\n❌ 严重错误项目:');
+            console.log('\n❌ Serious error items:');
             this.results.details.filter(d => d.status === 'error').forEach(detail => {
                 console.log(`  - ${detail.name}: ${detail.message}`);
             });
         }
         
-        // 保存详细报告
+        // Save detailed report
         const reportData = {
             timestamp: new Date().toISOString(),
             baseUrl: this.baseUrl,
@@ -346,27 +346,27 @@ class WebLinkTester {
         };
         
         fs.writeFileSync('web-link-test-report.json', JSON.stringify(reportData, null, 2));
-        console.log('\n📄 详细报告已保存到: web-link-test-report.json');
+        console.log('\n📄 Detailed report saved to: web-link-test-report.json');
         
-        // 给出建议
+        // Advice
         if (this.results.error === 0 && this.results.warning === 0) {
-            console.log('\n🎉 恭喜！所有链接测试都通过了！');
-            console.log('您的网站已经准备好部署了。');
+            console.log('\n🎉 Congratulations! All link tests passed!');
+            console.log('Your website is ready for deployment.');
         } else if (this.results.error === 0) {
-            console.log('\n✨ 很好！没有严重错误，只有一些警告需要注意。');
+            console.log('\n✨ Good! There were no serious errors, and only a few warnings required attention.');
         } else {
-            console.log('\n⚠️ 发现一些问题需要修复后再部署。');
+            console.log('\n⚠️ A number of issues were identified for rehabilitation and deployment.');
         }
     }
 }
 
-// 运行测试
+// Run Test
 if (require.main === module) {
     const baseUrl = process.argv[2] || 'http://localhost:8000';
     const tester = new WebLinkTester(baseUrl);
     
     tester.runAllTests().catch(error => {
-        console.error('测试过程中发生错误:', error);
+        console.error('An error occurred during the test:', error);
         process.exit(1);
     });
 }

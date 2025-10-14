@@ -1,85 +1,85 @@
-# 🚀 页面加载卡顿优化报告
+# 🚀 Page Loading Carden Optimization Report
 
-## 🐛 问题诊断
+## 🐛 Problem diagnosis
 
-用户反馈页面加载时出现黑色模态框卡顿现象，经分析发现以下问题：
+The following problems were identified when the user feedback page was loaded with a black modulus box karton phenomenon:
 
-### 1. **HTML文件语法错误**
+### 1. **HTMLDocument Syntax Error**
 ```html
-<!-- 问题代码 -->
-</html>image.png这个地方的image.png
+<!-- Problem code -->
+</html>image.pngThis place.image.png
 ```
-- ❌ HTML文件末尾存在多余文本，导致解析错误
-- ❌ 可能引起浏览器渲染异常
+- ❌ HTMLThere is an redundant text at the end of the file, leading to an error of resolution
+- ❌ Could cause an anomaly in the browser rendering
 
-### 2. **资源路径错误**
+### 2. **Resource Path Error**
 ```javascript
-// 问题代码
-navigator.serviceWorker.register('/sw.js')  // 绝对路径错误
-const criticalImages = ['/image/下载.jpg']   // 绝对路径错误
+// Problem code
+navigator.serviceWorker.register('/sw.js')  // Absolute path error
+const criticalImages = ['/image/digital-garden-planning.jpg']   // Absolute path error
 ```
-- ❌ Service Worker使用绝对路径，本地服务器无法找到
-- ❌ 图片预加载路径错误，导致404错误
-- ❌ 网络请求失败造成加载延迟
+- ❌ Service WorkerUsing absolute path, local server cannot be found
+- ❌ Image preload path error leading to404Error
+- ❌ Network request failed causing delay in loading
 
-### 3. **脚本加载阻塞**
+### 3. **Script Load Block**
 ```html
-<!-- 问题代码 -->
+<!-- Problem code -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
 ```
-- ❌ 同步加载非关键脚本，阻塞页面渲染
-- ❌ 没有加载状态提示，用户感觉卡顿
+- ❌ Synchronize non-critical scripts and block page rendering
+- ❌ No loading status hint. User feels Carton.
 
-### 4. **缺乏加载反馈**
-- ❌ 没有加载器界面，页面显示突兀
-- ❌ Alpine.js初始化期间页面空白
-- ❌ 用户体验差，感觉"卡住了"
+### 4. **Lack of load feedback**
+- ❌ No loader interface, page display spade
+- ❌ Alpine.jsPage Space during Initialization
+- ❌ Poor user experience, feeling"It's stuck."
 
-## ✅ 解决方案
+## ✅ Solutions
 
-### 1. **修复HTML语法错误**
+### 1. **RehabilitationHTMLSyntax Error**
 ```html
-<!-- 修复前 -->
-</html>image.png这个地方的image.png
+<!-- Before repair -->
+</html>image.pngThis place.image.png
 
-<!-- 修复后 -->
+<!-- After repair -->
 </html>
 ```
-- ✅ 清理HTML文件末尾的多余文本
-- ✅ 确保HTML结构完整正确
+- ✅ ClearHTMLExcess text at end of document
+- ✅ EnsureHTMLThe structure is complete.
 
-### 2. **修复资源路径**
+### 2. **Recover resource path**
 ```javascript
-// 修复前
+// Before repair
 navigator.serviceWorker.register('/sw.js')
-const criticalImages = ['/image/下载.jpg']
+const criticalImages = ['/image/digital-garden-planning.jpg']
 
-// 修复后
+// After repair
 navigator.serviceWorker.register('./sw.js')
 const criticalImages = ['./image/%E4%B8%8B%E8%BD%BD.jpg']
 ```
-- ✅ Service Worker路径改为相对路径
-- ✅ 图片路径改为相对路径并URL编码
-- ✅ 避免404错误，提升加载速度
+- ✅ Service WorkerPath to Relative Path
+- ✅ Picture path to relative path andURLEncoded
+- ✅ Avoid404Error, load speed up
 
-### 3. **优化脚本加载**
+### 3. **Optimizing script loading**
 ```html
-<!-- 修复前 -->
+<!-- Before repair -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
 
-<!-- 修复后 -->
+<!-- After repair -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2" defer></script>
 ```
-- ✅ 添加`defer`属性，非阻塞加载
-- ✅ 减少首屏渲染时间
-- ✅ 提升页面响应速度
+- ✅ Add`defer`Properties, unblock loading
+- ✅ Reduce premiere rendering time
+- ✅ Increase page response speed
 
-### 4. **添加优雅的加载状态**
+### 4. **Add elegant load state**
 ```html
-<!-- 新增加载器 -->
+<!-- New Adder -->
 <div id="pageLoader" class="page-loader">
     <div class="loader-content">
         <div class="loader-spinner"></div>
@@ -90,7 +90,7 @@ const criticalImages = ['./image/%E4%B8%8B%E8%BD%BD.jpg']
 ```
 
 ```css
-/* 加载器样式 */
+/* Loader Style */
 .page-loader {
     position: fixed;
     top: 0;
@@ -116,7 +116,7 @@ const criticalImages = ['./image/%E4%B8%8B%E8%BD%BD.jpg']
 ```
 
 ```javascript
-// 智能加载管理
+// Smart Load Management
 document.addEventListener('DOMContentLoaded', function() {
     const hideLoader = () => {
         const loader = document.getElementById('pageLoader');
@@ -128,91 +128,91 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     };
 
-    // 等待Alpine.js初始化完成
+    // WaitAlpine.jsInitialization complete
     document.addEventListener('alpine:init', () => {
         setTimeout(hideLoader, 100);
     });
 
-    // 备用方案
+    // Alternative programme
     window.addEventListener('load', () => {
         setTimeout(hideLoader, 300);
     });
 });
 ```
 
-## 🎨 加载器设计特色
+## 🎨 Loader design features
 
-### 视觉效果
-- 🌌 **渐变背景**: 深空黑到暗紫色的渐变，与主题一致
-- 💫 **霓虹旋转器**: 紫色边框的旋转动画，科技感十足
-- ✨ **品牌文案**: "Loading GAG Recipe Guide" + "Preparing the ultimate cooking experience..."
+### Visual Effects
+- 🌌 **Gradient Background**: Deep space dark to dark purple gradients, consistent with the subject.
+- 💫 **Neon Rotator**: The purple frame's rotational animation. It's full of technology.
+- ✨ **Brand writing**: "Loading GAG Recipe Guide" + "Preparing the ultimate cooking experience..."
 
-### 动画效果
-- 🔄 **旋转动画**: 1秒线性循环，流畅自然
-- 🌊 **淡出效果**: 0.5秒透明度过渡，平滑消失
-- ⚡ **智能时机**: Alpine.js初始化后自动隐藏
+### Animation Effects
+- 🔄 **Rotate Animation**: 1Second linear cycle, flow natural.
+- 🌊 **Fade Effect**: 0.5Second transparency transition, smooth disappearance
+- ⚡ **Smart Time**: Alpine.jsAuto hide after initialization
 
-### 用户体验
-- 📱 **全屏覆盖**: 确保加载期间不显示未完成的页面
-- 🎯 **品牌一致**: 颜色和风格与网站主题完美匹配
-- ⏱️ **合理时长**: 不会过长或过短，刚好覆盖加载时间
+### User experience
+- 📱 **Full Screen Overwrite**: Ensure that unfinished pages are not shown during loading
+- 🎯 **Same brand.**: Colours and styles match the site theme perfectly
+- ⏱️ **Reasonable duration**: Not too long or too short to cover loading time.
 
-## 📊 性能优化效果
+## 📊 Performance optimization
 
-### 加载时间优化
-| 优化项目 | 修复前 | 修复后 | 改善程度 |
+### Load Time Optimization
+| Project optimization | Before repair | After repair | Improvement |
 |---------|--------|--------|----------|
-| HTML解析 | 语法错误延迟 | 立即解析 | ⬆️ 100% |
-| Service Worker | 404错误 | 正常注册 | ⬆️ 100% |
-| 图片预加载 | 路径错误 | 正常加载 | ⬆️ 100% |
-| 脚本加载 | 阻塞渲染 | 异步加载 | ⬆️ 60% |
-| 用户感知 | 突兀卡顿 | 平滑过渡 | ⬆️ 90% |
+| HTMLParsing | Syntax Error Delay | Parsing Now | ⬆️ 100% |
+| Service Worker | 404Error | Normal registration | ⬆️ 100% |
+| Picture preloading | Path error | Load Normal | ⬆️ 100% |
+| Script Load | Block rendering | Step Load | ⬆️ 60% |
+| User perception | Carton. | Smooth Transition | ⬆️ 90% |
 
-### 用户体验提升
-- ✅ **视觉连续性**: 从加载器到页面内容的平滑过渡
-- ✅ **品牌强化**: 加载期间展示品牌信息
-- ✅ **心理预期**: 明确的加载提示，减少等待焦虑
-- ✅ **专业感**: 精致的加载动画提升网站品质感
+### User experience enhancement
+- ✅ **Visual continuity**: Smooth transition from loader to page content
+- ✅ **Brand strengthening**: Display brand information during loading
+- ✅ **Psychological expectations**: Clear loading tips to reduce waiting anxiety
+- ✅ **Professionality**: The finely loaded animation to improve the quality of the site
 
-## 🔧 技术实现亮点
+## 🔧 Technology achieves bright spots
 
-### 1. **智能加载检测**
-- 🎯 优先监听`alpine:init`事件，确保框架就绪
-- 🛡️ 备用`window.load`事件，确保兜底方案
-- ⏰ 合理的延迟时间，平衡速度与稳定性
+### 1. **Smart Load Test**
+- 🎯 Listen first.`alpine:init`Event, make sure the frame is in place
+- 🛡️ Stand by.`window.load`Incidents, make sure the bottom line works.
+- ⏰ Reasonable delay, balancing speed and stability
 
-### 2. **渐进式加载**
+### 2. **Gradual Load**
 ```javascript
-// 分层加载策略
-1. HTML结构 → 立即显示加载器
-2. CSS样式 → 加载器样式生效
-3. Alpine.js → 页面功能就绪
-4. 其他脚本 → 延迟异步加载
+// Layer Load Policy
+1. HTMLStructure → Show loader immediately
+2. CSSStyles → Loader Style Effective
+3. Alpine.js → Page Functions Ready
+4. _Other Organiser → Delay Offset Loading
 ```
 
-### 3. **资源路径标准化**
-- 📁 统一使用相对路径`./`
-- 🔤 中文文件名URL编码
-- 🌐 兼容本地和线上环境
+### 3. **Resource path standardization**
+- 📁 Unified use of relative paths`./`
+- 🔤 Chinese filenameURLEncoded
+- 🌐 Compatible local and online environments
 
-### 4. **优雅降级**
-- 🔄 多重加载完成检测
-- ⏱️ 最大等待时间限制
-- 🚫 防止加载器永久显示
+### 4. **An elegant demotion.**
+- 🔄 Multiple load complete detection
+- ⏱️ Maximum waiting time limit
+- 🚫 Prevent loaders from permanently displaying
 
-## 🎯 测试验证
+## 🎯 Test Authentication
 
-### 加载流程测试
-1. ✅ 页面打开立即显示加载器
-2. ✅ 旋转动画流畅运行
-3. ✅ Alpine.js初始化后自动隐藏
-4. ✅ 页面内容平滑显示
-5. ✅ 无404错误或资源加载失败
+### Loading process testing
+1. ✅ Page Open Show Loader Immediately
+2. ✅ Rotate animated flow running
+3. ✅ Alpine.jsAuto hide after initialization
+4. ✅ Smooth display of page contents
+5. ✅ None404Error or resource loading failed
 
-### 兼容性测试
-- ✅ Chrome/Edge: 完美支持
-- ✅ Firefox: 正常工作
-- ✅ Safari: 兼容良好
-- ✅ 移动端: 响应式适配
+### Compatibility test
+- ✅ Chrome/Edge: Perfect support.
+- ✅ Firefox: Normal work
+- ✅ Safari: Good compatibility.
+- ✅ Move Side: Response fit
 
-现在页面加载时不再出现突兀的卡顿，而是展示优雅的品牌加载器！🎉
+Now, when the page is loaded, there's no more bumpy Cardon, but an elegant brand loader!🎉

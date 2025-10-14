@@ -38,7 +38,7 @@ class ComprehensiveLinkTester {
                     console.log(`✅ ${description}: ${res.statusCode} (${responseTime}ms)`);
                 } else {
                     this.results.failed++;
-                    console.log(`❌ ${description}: ${res.statusCode} (期望: ${expectedStatus})`);
+                    console.log(`❌ ${description}: ${res.statusCode} (Expectations: ${expectedStatus})`);
                 }
 
                 this.results.tests.push(result);
@@ -64,14 +64,14 @@ class ComprehensiveLinkTester {
     }
 
     async checkInternalLinks() {
-        console.log('\n📄 检查内部页面链接...');
+        console.log('\n📄 Check internal page links...');
         
         const internalLinks = [
-            { url: `${this.baseUrl}/`, desc: '主页' },
-            { url: `${this.baseUrl}/privacy.html`, desc: '隐私政策页面' },
-            { url: `${this.baseUrl}/terms.html`, desc: '服务条款页面' },
-            { url: `${this.baseUrl}/test.html`, desc: '测试页面' },
-            { url: `${this.baseUrl}/link-test.html`, desc: '链接测试页面' }
+            { url: `${this.baseUrl}/`, desc: 'Home Page' },
+            { url: `${this.baseUrl}/privacy.html`, desc: 'Privacy policy page' },
+            { url: `${this.baseUrl}/terms.html`, desc: 'Service Terms Page' },
+            { url: `${this.baseUrl}/test.html`, desc: 'Test Page' },
+            { url: `${this.baseUrl}/link-test.html`, desc: 'Link Test Page' }
         ];
 
         for (const link of internalLinks) {
@@ -80,15 +80,15 @@ class ComprehensiveLinkTester {
     }
 
     async checkAssetLinks() {
-        console.log('\n📁 检查资源文件链接...');
+        console.log('\n📁 Check resource file links...');
         
         const assetLinks = [
-            { url: `${this.baseUrl}/assets/js/main.js`, desc: 'JavaScript主文件' },
-            { url: `${this.baseUrl}/assets/css/components.css`, desc: 'CSS样式文件' },
-            { url: `${this.baseUrl}/favicon.ico`, desc: '网站图标' },
-            { url: `${this.baseUrl}/favicon.png`, desc: 'PNG图标' },
+            { url: `${this.baseUrl}/assets/js/main.js`, desc: 'JavaScriptMain File' },
+            { url: `${this.baseUrl}/assets/css/components.css`, desc: 'CSSStyle File' },
+            { url: `${this.baseUrl}/favicon.ico`, desc: 'Website Icon' },
+            { url: `${this.baseUrl}/favicon.png`, desc: 'PNGIcon' },
             { url: `${this.baseUrl}/sw.js`, desc: 'Service Worker' },
-            { url: `${this.baseUrl}/manifest.json`, desc: 'PWA清单' }
+            { url: `${this.baseUrl}/manifest.json`, desc: 'PWAList' }
         ];
 
         for (const link of assetLinks) {
@@ -97,13 +97,13 @@ class ComprehensiveLinkTester {
     }
 
     async checkDataFiles() {
-        console.log('\n📊 检查数据文件链接...');
+        console.log('\n📊 Check data file links...');
         
         const dataLinks = [
-            { url: `${this.baseUrl}/api/recipes.json`, desc: '食谱API数据' },
+            { url: `${this.baseUrl}/api/recipes.json`, desc: 'The recipe.APIData' },
             { url: `${this.baseUrl}/robots.txt`, desc: 'robots.txt' },
-            { url: `${this.baseUrl}/sitemap.xml`, desc: '网站地图' },
-            { url: `${this.baseUrl}/llms.txt`, desc: 'LLM指南文件' }
+            { url: `${this.baseUrl}/sitemap.xml`, desc: 'Map of the website' },
+            { url: `${this.baseUrl}/llms.txt`, desc: 'LLMGuidance document' }
         ];
 
         for (const link of dataLinks) {
@@ -112,15 +112,15 @@ class ComprehensiveLinkTester {
     }
 
     async checkAnchorLinks() {
-        console.log('\n⚓ 检查页面锚点链接...');
+        console.log('\n⚓ Check for anchor link...');
         
         const anchorLinks = [
-            { url: `${this.baseUrl}/#hero`, desc: 'Hero区域锚点' },
-            { url: `${this.baseUrl}/#chrisp-timer`, desc: 'Chris P计时器锚点' },
-            { url: `${this.baseUrl}/#top-recipes`, desc: '热门食谱锚点' },
-            { url: `${this.baseUrl}/#recipe-finder`, desc: '食谱查找器锚点' },
-            { url: `${this.baseUrl}/#recipes`, desc: '所有食谱锚点' },
-            { url: `${this.baseUrl}/#community`, desc: '社区锚点' }
+            { url: `${this.baseUrl}/#hero`, desc: 'HeroRegional anchors' },
+            { url: `${this.baseUrl}/#chrisp-timer`, desc: 'Chris PTimer anchor' },
+            { url: `${this.baseUrl}/#top-recipes`, desc: 'Hot food recipe anchor' },
+            { url: `${this.baseUrl}/#recipe-finder`, desc: 'Spectrum Finder anchor' },
+            { url: `${this.baseUrl}/#recipes`, desc: 'All recipe anchors' },
+            { url: `${this.baseUrl}/#community`, desc: 'Community anchors' }
         ];
 
         for (const link of anchorLinks) {
@@ -129,24 +129,24 @@ class ComprehensiveLinkTester {
     }
 
     async checkImageLinks() {
-        console.log('\n🖼️ 检查图片文件链接...');
+        console.log('\n🖼️ Check image file links...');
         
         const imageLinks = [
             { 
                 url: `${this.baseUrl}/image/ChatGPT%20Image%20Aug%204,%202025,%2005_03_11%20PM.png`, 
-                desc: '网站Logo图片' 
+                desc: 'WebsiteLogoPicture' 
             },
             { 
                 url: `${this.baseUrl}/image/%E4%B8%8B%E8%BD%BD.jpg`, 
-                desc: '装饰图片1' 
+                desc: 'Decorative Pictures1' 
             },
             { 
                 url: `${this.baseUrl}/image/%E4%B8%8B%E8%BD%BD%20(1).jpg`, 
-                desc: '装饰图片2' 
+                desc: 'Decorative Pictures2' 
             },
             { 
                 url: `${this.baseUrl}/image/%E4%B8%8B%E8%BD%BD%20(2).jpg`, 
-                desc: '装饰图片3' 
+                desc: 'Decorative Pictures3' 
             }
         ];
 
@@ -156,21 +156,21 @@ class ComprehensiveLinkTester {
     }
 
     async checkErrorPages() {
-        console.log('\n🚫 检查错误页面处理...');
+        console.log('\n🚫 Check for error page processing...');
         
-        await this.testUrl(`${this.baseUrl}/nonexistent-page.html`, '404错误测试', 404);
+        await this.testUrl(`${this.baseUrl}/nonexistent-page.html`, '404Error Test', 404);
     }
 
     async checkServerStatus() {
-        console.log('🔍 检查服务器状态...');
+        console.log('🔍 Check server status...');
         
         try {
-            await this.testUrl(this.baseUrl, '服务器根路径');
-            console.log('✅ 本地服务器运行正常');
+            await this.testUrl(this.baseUrl, 'Server Root Path');
+            console.log('✅ Local server running normal');
             return true;
         } catch (error) {
-            console.log('❌ 本地服务器无法访问');
-            console.log('💡 请确保运行: python -m http.server 8000');
+            console.log('❌ Local server cannot access');
+            console.log('💡 Make sure you run.: python -m http.server 8000');
             return false;
         }
     }
@@ -180,40 +180,40 @@ class ComprehensiveLinkTester {
         const successRate = ((this.results.passed / this.results.total) * 100).toFixed(1);
         
         console.log('\n' + '='.repeat(80));
-        console.log('🔗 GAG Recipe 网站链接全面测试报告');
+        console.log('🔗 GAG Recipe Comprehensive web link testing report');
         console.log('='.repeat(80));
-        console.log(`📅 测试时间: ${timestamp}`);
-        console.log(`🌐 服务器地址: ${this.baseUrl}`);
-        console.log(`📊 总计测试: ${this.results.total}`);
-        console.log(`✅ 成功: ${this.results.passed}`);
-        console.log(`❌ 失败: ${this.results.failed}`);
-        console.log(`⚠️ 警告: ${this.results.warnings}`);
-        console.log(`📈 成功率: ${successRate}%`);
+        console.log(`📅 Test Time: ${timestamp}`);
+        console.log(`🌐 Chile: ${this.baseUrl}`);
+        console.log(`📊 Total tests: ${this.results.total}`);
+        console.log(`✅ Success: ${this.results.passed}`);
+        console.log(`❌ Failed: ${this.results.failed}`);
+        console.log(`⚠️ Warning: ${this.results.warnings}`);
+        console.log(`📈 Success rate: ${successRate}%`);
         console.log('='.repeat(80));
 
-        // 按类型分组显示结果
+        // Show results by type
         const categories = {
-            '页面': this.results.tests.filter(t => t.url.includes('.html') || t.url.endsWith('/')),
-            '资源文件': this.results.tests.filter(t => 
+            'Page': this.results.tests.filter(t => t.url.includes('.html') || t.url.endsWith('/')),
+            'Resource file': this.results.tests.filter(t => 
                 t.url.includes('/assets/') || 
                 t.url.includes('favicon') || 
                 t.url.includes('sw.js') || 
                 t.url.includes('manifest.json')
             ),
-            '数据文件': this.results.tests.filter(t => 
+            'Data Files': this.results.tests.filter(t => 
                 t.url.includes('.json') || 
                 t.url.includes('.txt') || 
                 t.url.includes('.xml')
             ),
-            '锚点链接': this.results.tests.filter(t => t.url.includes('#')),
-            '图片文件': this.results.tests.filter(t => t.url.includes('/image/')),
-            '错误测试': this.results.tests.filter(t => t.expectedStatus === 404)
+            'anchor link': this.results.tests.filter(t => t.url.includes('#')),
+            'Photo Files': this.results.tests.filter(t => t.url.includes('/image/')),
+            'Error Test': this.results.tests.filter(t => t.expectedStatus === 404)
         };
 
         Object.entries(categories).forEach(([category, tests]) => {
             if (tests.length > 0) {
                 const passed = tests.filter(t => t.success).length;
-                console.log(`\n📂 ${category}: ${passed}/${tests.length} 成功`);
+                console.log(`\n📂 ${category}: ${passed}/${tests.length} Success`);
                 tests.forEach(test => {
                     const status = test.success ? '✅' : '❌';
                     const time = test.responseTime ? ` (${test.responseTime}ms)` : '';
@@ -222,7 +222,7 @@ class ComprehensiveLinkTester {
             }
         });
 
-        // 保存详细报告
+        // Save detailed report
         const reportData = {
             timestamp,
             baseUrl: this.baseUrl,
@@ -231,30 +231,30 @@ class ComprehensiveLinkTester {
         };
 
         fs.writeFileSync('comprehensive-link-test-report.json', JSON.stringify(reportData, null, 2));
-        console.log('\n📄 详细报告已保存到: comprehensive-link-test-report.json');
+        console.log('\n📄 Detailed report saved to: comprehensive-link-test-report.json');
 
-        // 给出建议
+        // Advice
         if (this.results.failed > 0) {
-            console.log('\n⚠️ 发现问题，建议检查:');
+            console.log('\n⚠️ We have a problem.:');
             this.results.tests.filter(t => !t.success).forEach(test => {
                 console.log(`  • ${test.description}: ${test.error || test.statusCode}`);
             });
         } else {
-            console.log('\n🎉 恭喜！所有链接测试都通过了！');
-            console.log('✨ 您的网站已经准备好部署了。');
+            console.log('\n🎉 Congratulations! All link tests passed!');
+            console.log('✨ Your website is ready for deployment.');
         }
     }
 
     async runAllTests() {
-        console.log('🔗 开始 GAG Recipe 网站链接全面测试...\n');
+        console.log('🔗 Start GAG Recipe Site Link Comprehensive Test...\n');
         
-        // 检查服务器状态
+        // Check server status
         const serverOk = await this.checkServerStatus();
         if (!serverOk) {
             return;
         }
 
-        // 运行所有测试
+        // Run all tests
         await this.checkInternalLinks();
         await this.checkAssetLinks();
         await this.checkDataFiles();
@@ -262,11 +262,11 @@ class ComprehensiveLinkTester {
         await this.checkImageLinks();
         await this.checkErrorPages();
 
-        // 生成报告
+        // Generate Report
         this.generateReport();
     }
 }
 
-// 运行测试
+// Run Test
 const tester = new ComprehensiveLinkTester();
 tester.runAllTests().catch(console.error);

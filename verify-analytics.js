@@ -23,10 +23,10 @@ class AnalyticsVerifier {
 
     verifyFile(filePath) {
         const fileName = path.basename(filePath);
-        console.log(`\n🔍 检查 ${fileName}...`);
+        console.log(`\n🔍 Inspection ${fileName}...`);
         
         if (!fs.existsSync(filePath)) {
-            console.log(`❌ 文件不存在: ${fileName}`);
+            console.log(`❌ File does not exist: ${fileName}`);
             return false;
         }
 
@@ -38,15 +38,15 @@ class AnalyticsVerifier {
             checks: {}
         };
 
-        // 检查各个组件
+        // Check the components.
         const checks = [
-            { name: 'Google tag注释', pattern: this.expectedCode.comment },
-            { name: 'gtag.js脚本', pattern: this.expectedCode.scriptSrc },
-            { name: '跟踪ID配置', pattern: this.expectedCode.trackingId },
-            { name: 'dataLayer初始化', pattern: this.expectedCode.dataLayer },
-            { name: 'gtag函数定义', pattern: this.expectedCode.gtagFunction },
-            { name: 'gtag时间戳', pattern: this.expectedCode.gtagJs },
-            { name: 'gtag配置', pattern: this.expectedCode.gtagConfig }
+            { name: 'Google tagComment', pattern: this.expectedCode.comment },
+            { name: 'gtag.jsScript', pattern: this.expectedCode.scriptSrc },
+            { name: 'TrackIDConfigure', pattern: this.expectedCode.trackingId },
+            { name: 'dataLayerInitialize', pattern: this.expectedCode.dataLayer },
+            { name: 'gtagFunction Definition', pattern: this.expectedCode.gtagFunction },
+            { name: 'gtagTimetamp', pattern: this.expectedCode.gtagJs },
+            { name: 'gtagConfigure', pattern: this.expectedCode.gtagConfig }
         ];
 
         checks.forEach(check => {
@@ -54,40 +54,40 @@ class AnalyticsVerifier {
             result.checks[check.name] = found;
             
             if (found) {
-                console.log(`  ✅ ${check.name}: 存在`);
+                console.log(`  ✅ ${check.name}: Existence`);
             } else {
-                console.log(`  ❌ ${check.name}: 缺失`);
+                console.log(`  ❌ ${check.name}: Missing`);
                 result.issues.push(check.name);
                 result.passed = false;
             }
         });
 
-        // 检查是否有旧的ID
+        // Check for old ones.ID
         const oldIds = ['G-GYW3YX2BDD'];
         oldIds.forEach(oldId => {
             if (content.includes(oldId)) {
-                console.log(`  ⚠️ 发现旧ID: ${oldId}`);
-                result.issues.push(`包含旧ID: ${oldId}`);
+                console.log(`  ⚠️ Found oldID: ${oldId}`);
+                result.issues.push(`Include oldID: ${oldId}`);
                 result.passed = false;
             }
         });
 
-        // 检查Plausible Analytics是否也存在
+        // InspectionPlausible AnalyticsDoes it exist?
         if (content.includes('click.pageview.click/js/script.js')) {
-            console.log(`  ✅ Plausible Analytics: 存在`);
+            console.log(`  ✅ Plausible Analytics: Existence`);
             result.checks['Plausible Analytics'] = true;
         } else {
-            console.log(`  ⚠️ Plausible Analytics: 缺失`);
+            console.log(`  ⚠️ Plausible Analytics: Missing`);
             result.checks['Plausible Analytics'] = false;
         }
 
         this.results.total++;
         if (result.passed) {
             this.results.passed++;
-            console.log(`  🎉 ${fileName}: 验证通过`);
+            console.log(`  🎉 ${fileName}: Validation pass`);
         } else {
             this.results.failed++;
-            console.log(`  ❌ ${fileName}: 验证失败`);
+            console.log(`  ❌ ${fileName}: Authentication Failed`);
         }
 
         this.results.pages.push(result);
@@ -98,33 +98,33 @@ class AnalyticsVerifier {
         const timestamp = new Date().toLocaleString('zh-CN');
         
         console.log('\n' + '='.repeat(80));
-        console.log('📊 Google Analytics 代码验证报告');
+        console.log('📊 Google Analytics Code validation report');
         console.log('='.repeat(80));
-        console.log(`📅 验证时间: ${timestamp}`);
-        console.log(`🆔 目标跟踪ID: ${this.expectedCode.trackingId}`);
-        console.log(`📄 总计页面: ${this.results.total}`);
-        console.log(`✅ 通过验证: ${this.results.passed}`);
-        console.log(`❌ 验证失败: ${this.results.failed}`);
-        console.log(`📈 成功率: ${((this.results.passed / this.results.total) * 100).toFixed(1)}%`);
+        console.log(`📅 Validation Time: ${timestamp}`);
+        console.log(`🆔 Target trackingID: ${this.expectedCode.trackingId}`);
+        console.log(`📄 Total Pages: ${this.results.total}`);
+        console.log(`✅ Validation: ${this.results.passed}`);
+        console.log(`❌ Authentication Failed: ${this.results.failed}`);
+        console.log(`📈 Success rate: ${((this.results.passed / this.results.total) * 100).toFixed(1)}%`);
         console.log('='.repeat(80));
 
-        // 详细结果
+        // Detailed results
         this.results.pages.forEach(page => {
             const status = page.passed ? '✅' : '❌';
             console.log(`\n${status} ${page.fileName}`);
             
             if (page.issues.length > 0) {
-                console.log(`  问题: ${page.issues.join(', ')}`);
+                console.log(`  Problem: ${page.issues.join(', ')}`);
             }
             
-            // 显示检查详情
+            // Show check details
             Object.entries(page.checks).forEach(([check, passed]) => {
                 const checkStatus = passed ? '✅' : '❌';
                 console.log(`    ${checkStatus} ${check}`);
             });
         });
 
-        // 保存报告
+        // Save Report
         const reportData = {
             timestamp,
             expectedTrackingId: this.expectedCode.trackingId,
@@ -133,18 +133,18 @@ class AnalyticsVerifier {
         };
 
         fs.writeFileSync('analytics-verification-report.json', JSON.stringify(reportData, null, 2));
-        console.log('\n📄 详细报告已保存到: analytics-verification-report.json');
+        console.log('\n📄 Detailed report saved to: analytics-verification-report.json');
 
         if (this.results.failed === 0) {
-            console.log('\n🎉 恭喜！所有页面的Google Analytics代码都已正确配置！');
+            console.log('\n🎉 Congratulations! All PagesGoogle AnalyticsCodes are correctly configured!');
         } else {
-            console.log(`\n⚠️ 发现问题，请检查失败的 ${this.results.failed} 个页面。`);
+            console.log(`\n⚠️ If you find a problem, check the failure. ${this.results.failed} a page.`);
         }
     }
 
     verifyAllPages() {
-        console.log('📊 开始验证所有页面的 Google Analytics 代码...');
-        console.log(`🎯 目标跟踪ID: ${this.expectedCode.trackingId}`);
+        console.log('📊 Start authenticating all pages Google Analytics Code...');
+        console.log(`🎯 Target trackingID: ${this.expectedCode.trackingId}`);
         
         const htmlFiles = [
             'index.html',
@@ -163,6 +163,6 @@ class AnalyticsVerifier {
     }
 }
 
-// 运行验证
+// Run Authentication
 const verifier = new AnalyticsVerifier();
 verifier.verifyAllPages();

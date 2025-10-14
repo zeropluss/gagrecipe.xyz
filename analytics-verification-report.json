@@ -11,13 +11,13 @@
         "passed": true,
         "issues": [],
         "checks": {
-          "Google tag注释": true,
-          "gtag.js脚本": true,
-          "跟踪ID配置": true,
-          "dataLayer初始化": true,
-          "gtag函数定义": true,
-          "gtag时间戳": true,
-          "gtag配置": true,
+          "Google tagComment": true,
+          "gtag.jsScript": true,
+          "TrackIDConfigure": true,
+          "dataLayerInitialize": true,
+          "gtagFunction Definition": true,
+          "gtagTimetamp": true,
+          "gtagConfigure": true,
           "Plausible Analytics": true
         }
       },
@@ -26,13 +26,13 @@
         "passed": true,
         "issues": [],
         "checks": {
-          "Google tag注释": true,
-          "gtag.js脚本": true,
-          "跟踪ID配置": true,
-          "dataLayer初始化": true,
-          "gtag函数定义": true,
-          "gtag时间戳": true,
-          "gtag配置": true,
+          "Google tagComment": true,
+          "gtag.jsScript": true,
+          "TrackIDConfigure": true,
+          "dataLayerInitialize": true,
+          "gtagFunction Definition": true,
+          "gtagTimetamp": true,
+          "gtagConfigure": true,
           "Plausible Analytics": true
         }
       },
@@ -41,13 +41,13 @@
         "passed": true,
         "issues": [],
         "checks": {
-          "Google tag注释": true,
-          "gtag.js脚本": true,
-          "跟踪ID配置": true,
-          "dataLayer初始化": true,
-          "gtag函数定义": true,
-          "gtag时间戳": true,
-          "gtag配置": true,
+          "Google tagComment": true,
+          "gtag.jsScript": true,
+          "TrackIDConfigure": true,
+          "dataLayerInitialize": true,
+          "gtagFunction Definition": true,
+          "gtagTimetamp": true,
+          "gtagConfigure": true,
           "Plausible Analytics": true
         }
       },
@@ -56,13 +56,13 @@
         "passed": true,
         "issues": [],
         "checks": {
-          "Google tag注释": true,
-          "gtag.js脚本": true,
-          "跟踪ID配置": true,
-          "dataLayer初始化": true,
-          "gtag函数定义": true,
-          "gtag时间戳": true,
-          "gtag配置": true,
+          "Google tagComment": true,
+          "gtag.jsScript": true,
+          "TrackIDConfigure": true,
+          "dataLayerInitialize": true,
+          "gtagFunction Definition": true,
+          "gtagTimetamp": true,
+          "gtagConfigure": true,
           "Plausible Analytics": true
         }
       },
@@ -71,13 +71,13 @@
         "passed": true,
         "issues": [],
         "checks": {
-          "Google tag注释": true,
-          "gtag.js脚本": true,
-          "跟踪ID配置": true,
-          "dataLayer初始化": true,
-          "gtag函数定义": true,
-          "gtag时间戳": true,
-          "gtag配置": true,
+          "Google tagComment": true,
+          "gtag.jsScript": true,
+          "TrackIDConfigure": true,
+          "dataLayerInitialize": true,
+          "gtagFunction Definition": true,
+          "gtagTimetamp": true,
+          "gtagConfigure": true,
           "Plausible Analytics": true
         }
       },
@@ -86,13 +86,13 @@
         "passed": true,
         "issues": [],
         "checks": {
-          "Google tag注释": true,
-          "gtag.js脚本": true,
-          "跟踪ID配置": true,
-          "dataLayer初始化": true,
-          "gtag函数定义": true,
-          "gtag时间戳": true,
-          "gtag配置": true,
+          "Google tagComment": true,
+          "gtag.jsScript": true,
+          "TrackIDConfigure": true,
+          "dataLayerInitialize": true,
+          "gtagFunction Definition": true,
+          "gtagTimetamp": true,
+          "gtagConfigure": true,
           "Plausible Analytics": true
         }
       }
@@ -104,13 +104,13 @@
       "passed": true,
       "issues": [],
       "checks": {
-        "Google tag注释": true,
-        "gtag.js脚本": true,
-        "跟踪ID配置": true,
-        "dataLayer初始化": true,
-        "gtag函数定义": true,
-        "gtag时间戳": true,
-        "gtag配置": true,
+        "Google tagComment": true,
+        "gtag.jsScript": true,
+        "TrackIDConfigure": true,
+        "dataLayerInitialize": true,
+        "gtagFunction Definition": true,
+        "gtagTimetamp": true,
+        "gtagConfigure": true,
         "Plausible Analytics": true
       }
     },
@@ -119,13 +119,13 @@
       "passed": true,
       "issues": [],
       "checks": {
-        "Google tag注释": true,
-        "gtag.js脚本": true,
-        "跟踪ID配置": true,
-        "dataLayer初始化": true,
-        "gtag函数定义": true,
-        "gtag时间戳": true,
-        "gtag配置": true,
+        "Google tagComment": true,
+        "gtag.jsScript": true,
+        "TrackIDConfigure": true,
+        "dataLayerInitialize": true,
+        "gtagFunction Definition": true,
+        "gtagTimetamp": true,
+        "gtagConfigure": true,
         "Plausible Analytics": true
       }
     },
@@ -134,13 +134,13 @@
       "passed": true,
       "issues": [],
       "checks": {
-        "Google tag注释": true,
-        "gtag.js脚本": true,
-        "跟踪ID配置": true,
-        "dataLayer初始化": true,
-        "gtag函数定义": true,
-        "gtag时间戳": true,
-        "gtag配置": true,
+        "Google tagComment": true,
+        "gtag.jsScript": true,
+        "TrackIDConfigure": true,
+        "dataLayerInitialize": true,
+        "gtagFunction Definition": true,
+        "gtagTimetamp": true,
+        "gtagConfigure": true,
         "Plausible Analytics": true
       }
     },
@@ -149,13 +149,13 @@
       "passed": true,
       "issues": [],
       "checks": {
-        "Google tag注释": true,
-        "gtag.js脚本": true,
-        "跟踪ID配置": true,
-        "dataLayer初始化": true,
-        "gtag函数定义": true,
-        "gtag时间戳": true,
-        "gtag配置": true,
+        "Google tagComment": true,
+        "gtag.jsScript": true,
+        "TrackIDConfigure": true,
+        "dataLayerInitialize": true,
+        "gtagFunction Definition": true,
+        "gtagTimetamp": true,
+        "gtagConfigure": true,
         "Plausible Analytics": true
       }
     },
@@ -164,13 +164,13 @@
       "passed": true,
       "issues": [],
       "checks": {
-        "Google tag注释": true,
-        "gtag.js脚本": true,
-        "跟踪ID配置": true,
-        "dataLayer初始化": true,
-        "gtag函数定义": true,
-        "gtag时间戳": true,
-        "gtag配置": true,
+        "Google tagComment": true,
+        "gtag.jsScript": true,
+        "TrackIDConfigure": true,
+        "dataLayerInitialize": true,
+        "gtagFunction Definition": true,
+        "gtagTimetamp": true,
+        "gtagConfigure": true,
         "Plausible Analytics": true
       }
     },
@@ -179,13 +179,13 @@
       "passed": true,
       "issues": [],
       "checks": {
-        "Google tag注释": true,
-        "gtag.js脚本": true,
-        "跟踪ID配置": true,
-        "dataLayer初始化": true,
-        "gtag函数定义": true,
-        "gtag时间戳": true,
-        "gtag配置": true,
+        "Google tagComment": true,
+        "gtag.jsScript": true,
+        "TrackIDConfigure": true,
+        "dataLayerInitialize": true,
+        "gtagFunction Definition": true,
+        "gtagTimetamp": true,
+        "gtagConfigure": true,
         "Plausible Analytics": true
       }
     }

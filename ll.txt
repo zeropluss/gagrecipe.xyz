@@ -1,22 +1,22 @@
-三个关键文件的作用
-- robots.txt: 告诉搜索引擎和AI爬虫哪些内容可以访问
-- llms.txt: 帮助AI系统理解你网站的结构和内容
-- sitemap.xml文件如无则需新创建
-具体操作步骤
-1. 更新robots.txt文件
-在网站根目录创建或更新robots.txt文件：
-# robots.txt基础设置
+Role of the three key documents
+- robots.txt: Tell the search engine and...AIWhat do reptiles have to access?
+- llms.txt: HelpAIThe system understands the structure and content of your website.
+- sitemap.xmlCreate files if none
+Specific operational steps
+1. Updaterobots.txtDocumentation
+Create or update the root directory on the websiterobots.txtDocuments:
+# robots.txtBasic Settings
 
-# 常规搜索引擎规则
+# General search engine rules
 User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /private/
 
-# 网站地图
+# Map of the website
 Sitemap: https://example.com/sitemap.xml
 
-# AI爬虫特定规则
+# AIThe reptile-specific rules
 User-agent: GPTBot
 User-agent: Claude-Web
 User-agent: Anthropic-AI
@@ -24,53 +24,53 @@ User-agent: PerplexityBot
 User-agent: GoogleOther
 User-agent: DuckAssistBot
 
-# 引导AI爬虫到llms.txt
+# GuideAIThe reptiles are here.llms.txt
 User-Agent: anthropic-ai
 User-Agent: GPTBot
 Allow: /llms.txt
 Allow: /llms-full.txt
-/这里添加你能知道的所有AI模型爬虫名称。/
-# 允许AI爬虫访问
+/Add here everything you can know.AIModel reptile name./
+# AllowAIreptile access
 Allow: /blog/
 Allow: /products/
 Allow: /about/
 
-# 不允许AI爬虫访问
+# Not permittedAIreptile access
 Disallow: /user-content/
-2. 创建llms.txt文件
-在网站根目录创建llms.txt文件，结构如下：
-# 你的网站名称
+2. Createllms.txtDocumentation
+Create in website root directoryllms.txtDocuments, structured as follows:
+# Your website name.
 
-> 简短描述你的网站是做什么的，包括核心服务或产品。尽量在1-2句话内说清楚。
+> Describe briefly what your website does, including core services or products. As far as you can.1-2Clear in the sentence.
 
-这里可以添加额外的背景信息，不使用标题。保持简短明了。
+Here you can add additional background information without the title. Keep it short and clear.
 
-## 核心内容
-- [产品](https://example.com/products)：产品列表简要描述
-- [服务](https://example.com/services)：服务内容简要描述
-- [博客](https://example.com/blog)：博客内容类型简要描述
+## Core content
+- [Products](https://example.com/products): Brief description of product list
+- [Services](https://example.com/services): Brief description of the service
+- [Blog](https://example.com/blog)_Other Organiser
 
-## 常用资源
-- [常见问题](https://example.com/faq)：解答客户常见问题
-- [联系方式](https://example.com/contact)：联系我们的渠道
+## Common resources
+- [Common problems](https://example.com/faq): to answer common customer questions
+- [Contact information](https://example.com/contact): Contact our channels
 
-## 可选
-- [关于我们](https://example.com/about)：公司简介
-- [使用案例](https://example.com/cases)：客户成功案例
-3. 创建llms-full.txt文件（可选但推荐）
-创建一个更详细的版本，提供完整内容而不仅是链接。这个文件应该遵循相同的基本结构，但每个部分都有更多细节。
-实施效果
-经过这样的优化后，你可能会观察到：
-1. AI系统更准确地表述你的网站内容
-2. 在相关查询中，你的网站被AI提及的频率增加
-3. AI能更全面地理解你网站不同部分之间的关系
-实用技巧
-- 简明扼要：使用简单语言描述你的网站
-- 优先重要内容：突出用户最常搜索的内容
-- 描述性链接：确保链接文字清晰说明目标内容
-- 针对性定制：根据你的网站类型（电商、内容、服务等）调整llms.txt结构
-- 定期更新：随着网站变化更新这些文件
-这种双重优化策略所需的工作量很小，但能让你的网站同时适应传统搜索引擎和新兴AI系统，在未来的数字营销中占据优势地位。
+## Optional
+- [About us.](https://example.com/about): Company Profile
+- [Use cases](https://example.com/cases): client success cases
+3. Createllms-full.txtDocumentation (optional but recommended)
+Create a more detailed version providing full content and not just links. The document should follow the same basic structure, but each part had more details.
+Implementation effectiveness
+After this optimization, you may observe:
+1. AIThe system more accurately describes your website.
+2. In related queries, your website wasAIIncreased frequency of reference
+3. AIA more complete understanding of the relationship between the different parts of your website.
+Practical techniques
+- Brief: describe your website in simple language
+- Priority critical content: highlighting the most frequently searched content
+- Descriptive link: ensure that the link text clearly indicates the target content
+- Targeted customization: Adjusted to your website type (electrician, content, services, etc.)llms.txtStructure
+- Regularly updated: these documents are updated as the website changes
+This double-optimization strategy requires a small amount of work, but it allows your website to adapt to both traditional search engines and new ones.AISystems, which dominate future digital marketing.
 
 
 User-Agent: *
@@ -98,7 +98,7 @@ Disallow: /static/
 Disallow: /404
 Disallow: /500
 Disallow: /*.json$
-llms的规则见这里。我是用了这个规则来创建这个。https://llmstxt.org/
+llmsThe rules are here. I used this rule to create this.https://llmstxt.org/
 The /llms.txt file
 A proposal to standardise on using an /llms.txt file to provide information to help LLMs use a website at inference time.
 Author

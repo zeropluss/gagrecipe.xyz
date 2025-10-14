@@ -1,6 +1,6 @@
 {
   "timestamp": "2025-08-04T11:08:49.421Z",
-  "testSuite": "GAG Recipe 网站综合测试",
+  "testSuite": "GAG Recipe Comprehensive web site testing",
   "version": "1.0.0",
   "summary": {
     "totalTests": 72,
@@ -11,7 +11,7 @@
   },
   "categories": {
     "fileSystem": {
-      "name": "文件系统测试",
+      "name": "File System Test",
       "status": "PASSED",
       "details": {
         "timestamp": "2025-08-04T11:05:43.148Z",
@@ -27,187 +27,187 @@
             "type": "directory",
             "name": "assets",
             "status": "checked",
-            "message": "目录结构检查"
+            "message": "Directory Structure Check"
           },
           {
             "type": "directory",
             "name": "assets/js",
             "status": "checked",
-            "message": "目录结构检查"
+            "message": "Directory Structure Check"
           },
           {
             "type": "directory",
             "name": "assets/css",
             "status": "checked",
-            "message": "目录结构检查"
+            "message": "Directory Structure Check"
           },
           {
             "type": "directory",
             "name": "api",
             "status": "checked",
-            "message": "目录结构检查"
+            "message": "Directory Structure Check"
           },
           {
             "type": "file",
             "name": "index.html",
             "status": "success",
-            "message": "文件存在 (83492 bytes)"
+            "message": "File Exists (83492 bytes)"
           },
           {
             "type": "file",
             "name": "test.html",
             "status": "success",
-            "message": "文件存在 (8473 bytes)"
+            "message": "File Exists (8473 bytes)"
           },
           {
             "type": "file",
             "name": "link-test.html",
             "status": "success",
-            "message": "文件存在 (17997 bytes)"
+            "message": "File Exists (17997 bytes)"
           },
           {
             "type": "file",
             "name": "README.md",
             "status": "success",
-            "message": "文件存在 (6593 bytes)"
+            "message": "File Exists (6593 bytes)"
           },
           {
             "type": "file",
             "name": "robots.txt",
             "status": "success",
-            "message": "文件存在 (1109 bytes)"
+            "message": "File Exists (1109 bytes)"
           },
           {
             "type": "file",
             "name": "sitemap.xml",
             "status": "success",
-            "message": "文件存在 (1818 bytes)"
+            "message": "File Exists (1818 bytes)"
           },
           {
             "type": "file",
             "name": "llms.txt",
             "status": "success",
-            "message": "文件存在 (3048 bytes)"
+            "message": "File Exists (3048 bytes)"
           },
           {
             "type": "file",
             "name": "manifest.json",
             "status": "success",
-            "message": "文件存在 (2779 bytes)"
+            "message": "File Exists (2779 bytes)"
           },
           {
             "type": "file",
             "name": "sw.js",
             "status": "success",
-            "message": "文件存在 (13018 bytes)"
+            "message": "File Exists (13018 bytes)"
           },
           {
             "type": "file",
             "name": "favicon.ico",
             "status": "success",
-            "message": "文件存在 (1649 bytes)"
+            "message": "File Exists (1649 bytes)"
           },
           {
             "type": "file",
             "name": "assets/js/main.js",
             "status": "success",
-            "message": "文件存在 (27636 bytes)"
+            "message": "File Exists (27636 bytes)"
           },
           {
             "type": "file",
             "name": "assets/css/components.css",
             "status": "success",
-            "message": "文件存在 (7927 bytes)"
+            "message": "File Exists (7927 bytes)"
           },
           {
             "type": "file",
             "name": "api/recipes.json",
             "status": "success",
-            "message": "文件存在 (10218 bytes)"
+            "message": "File Exists (10218 bytes)"
           },
           {
             "type": "anchor",
             "name": "index.html#hero",
             "status": "success",
-            "message": "锚点元素存在"
+            "message": "Organisation"
           },
           {
             "type": "anchor",
             "name": "index.html#chrisp-timer",
             "status": "success",
-            "message": "锚点元素存在"
+            "message": "Organisation"
           },
           {
             "type": "anchor",
             "name": "index.html#top-recipes",
             "status": "success",
-            "message": "锚点元素存在"
+            "message": "Organisation"
           },
           {
             "type": "anchor",
             "name": "index.html#recipe-finder",
             "status": "success",
-            "message": "锚点元素存在"
+            "message": "Organisation"
           },
           {
             "type": "anchor",
             "name": "index.html#recipes",
             "status": "success",
-            "message": "锚点元素存在"
+            "message": "Organisation"
           },
           {
             "type": "anchor",
             "name": "index.html#community",
             "status": "success",
-            "message": "锚点元素存在"
+            "message": "Organisation"
           },
           {
             "type": "content",
-            "name": "DOCTYPE声明",
+            "name": "DOCTYPEStatement",
             "status": "success",
-            "message": "关键内容检查"
+            "message": "Key content checks"
           },
           {
             "type": "content",
             "name": "Alpine.js",
             "status": "success",
-            "message": "关键内容检查"
+            "message": "Key content checks"
           },
           {
             "type": "content",
             "name": "Tailwind CSS",
             "status": "success",
-            "message": "关键内容检查"
+            "message": "Key content checks"
           },
           {
             "type": "content",
-            "name": "GAG Recipe标题",
+            "name": "GAG RecipeTitle",
             "status": "success",
-            "message": "关键内容检查"
+            "message": "Key content checks"
           },
           {
             "type": "content",
-            "name": "Chris P计时器",
+            "name": "Chris PTimer",
             "status": "success",
-            "message": "关键内容检查"
+            "message": "Key content checks"
           },
           {
             "type": "content",
-            "name": "食谱查找器",
+            "name": "Spectrum Finder",
             "status": "success",
-            "message": "关键内容检查"
+            "message": "Key content checks"
           },
           {
             "type": "content",
-            "name": "Service Worker注册",
+            "name": "Service WorkerRegistration",
             "status": "success",
-            "message": "关键内容检查"
+            "message": "Key content checks"
           }
         ]
       }
     },
     "webLinks": {
-      "name": "Web链接测试",
+      "name": "WebLink Test",
       "status": "PASSED",
       "details": {
         "timestamp": "2025-08-04T11:07:16.591Z",
@@ -221,44 +221,44 @@
         },
         "details": [
           {
-            "name": "主页",
+            "name": "Home Page",
             "url": "/",
             "type": "page",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/html"
+            "message": "Status: 200 | Content Type: text/html"
           },
           {
-            "name": "测试页面",
+            "name": "Test Page",
             "url": "/test.html",
             "type": "page",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/html"
+            "message": "Status: 200 | Content Type: text/html"
           },
           {
-            "name": "链接测试页面",
+            "name": "Link Test Page",
             "url": "/link-test.html",
             "type": "page",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/html"
+            "message": "Status: 200 | Content Type: text/html"
           },
           {
-            "name": "CSS样式文件",
+            "name": "CSSStyle File",
             "url": "/assets/css/components.css",
             "type": "css",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/css"
+            "message": "Status: 200 | Content Type: text/css"
           },
           {
-            "name": "JavaScript主文件",
+            "name": "JavaScriptMain File",
             "url": "/assets/js/main.js",
             "type": "js",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/javascript"
+            "message": "Status: 200 | Content Type: text/javascript"
           },
           {
             "name": "Service Worker",
@@ -266,23 +266,23 @@
             "type": "js",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/javascript"
+            "message": "Status: 200 | Content Type: text/javascript"
           },
           {
-            "name": "网站图标",
+            "name": "Website Icon",
             "url": "/favicon.ico",
             "type": "icon",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: image/x-icon"
+            "message": "Status: 200 | Content Type: image/x-icon"
           },
           {
-            "name": "食谱API",
+            "name": "The recipe.API",
             "url": "/api/recipes.json",
             "type": "json",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: application/json | JSON格式检查跳过（数据截断）"
+            "message": "Status: 200 | Content Type: application/json | JSONFormat check skip (data cut)"
           },
           {
             "name": "robots.txt",
@@ -290,7 +290,7 @@
             "type": "text",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/plain"
+            "message": "Status: 200 | Content Type: text/plain"
           },
           {
             "name": "sitemap.xml",
@@ -298,7 +298,7 @@
             "type": "xml",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/xml"
+            "message": "Status: 200 | Content Type: text/xml"
           },
           {
             "name": "llms.txt",
@@ -306,63 +306,63 @@
             "type": "text",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/plain"
+            "message": "Status: 200 | Content Type: text/plain"
           },
           {
-            "name": "PWA清单",
+            "name": "PWAList",
             "url": "/manifest.json",
             "type": "json",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: application/json | JSON格式检查跳过（数据截断）"
+            "message": "Status: 200 | Content Type: application/json | JSONFormat check skip (data cut)"
           },
           {
-            "name": "Hero区域锚点",
+            "name": "HeroRegional anchors",
             "url": "/#hero",
             "type": "anchor",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/html"
+            "message": "Status: 200 | Content Type: text/html"
           },
           {
-            "name": "Chris P计时器锚点",
+            "name": "Chris PTimer anchor",
             "url": "/#chrisp-timer",
             "type": "anchor",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/html"
+            "message": "Status: 200 | Content Type: text/html"
           },
           {
-            "name": "食谱查找器锚点",
+            "name": "Spectrum Finder anchor",
             "url": "/#recipe-finder",
             "type": "anchor",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/html"
+            "message": "Status: 200 | Content Type: text/html"
           },
           {
-            "name": "所有食谱锚点",
+            "name": "All recipe anchors",
             "url": "/#recipes",
             "type": "anchor",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/html"
+            "message": "Status: 200 | Content Type: text/html"
           },
           {
-            "name": "社区锚点",
+            "name": "Community anchors",
             "url": "/#community",
             "type": "anchor",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 内容类型: text/html"
+            "message": "Status: 200 | Content Type: text/html"
           },
           {
-            "name": "404错误测试",
+            "name": "404Error Test",
             "url": "/nonexistent-page.html",
             "type": "error",
             "status": "success",
             "httpStatus": 404,
-            "message": "正确返回404错误"
+            "message": "Return correctly404Error"
           },
           {
             "name": "Tailwind CSS CDN",
@@ -370,7 +370,7 @@
             "type": "external",
             "status": "success",
             "httpStatus": 302,
-            "message": "状态: 302 | 外部资源可访问"
+            "message": "Status: 302 | External resources are accessible"
           },
           {
             "name": "Alpine.js CDN",
@@ -378,7 +378,7 @@
             "type": "external",
             "status": "success",
             "httpStatus": 302,
-            "message": "状态: 302 | 外部资源可访问"
+            "message": "Status: 302 | External resources are accessible"
           },
           {
             "name": "Chart.js CDN",
@@ -386,7 +386,7 @@
             "type": "external",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 外部资源可访问"
+            "message": "Status: 200 | External resources are accessible"
           },
           {
             "name": "Fuse.js CDN",
@@ -394,7 +394,7 @@
             "type": "external",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 外部资源可访问"
+            "message": "Status: 200 | External resources are accessible"
           },
           {
             "name": "Google Fonts",
@@ -402,45 +402,45 @@
             "type": "external",
             "status": "success",
             "httpStatus": 200,
-            "message": "状态: 200 | 外部资源可访问"
+            "message": "Status: 200 | External resources are accessible"
           }
         ]
       }
     },
     "functionality": {
-      "name": "功能测试",
+      "name": "Function Test",
       "status": "PASSED",
       "details": {
         "tests": [
           {
-            "name": "Alpine.js 交互功能",
+            "name": "Alpine.js Interactive function",
             "status": "PASSED",
-            "message": "检测到Alpine.js指令"
+            "message": "DetectedAlpine.jsCommand"
           },
           {
-            "name": "响应式设计",
+            "name": "Response Design",
             "status": "PASSED",
-            "message": "检测到响应式CSS类"
+            "message": "Response detectedCSSCategory"
           },
           {
-            "name": "PWA功能",
+            "name": "PWAFunctions",
             "status": "PASSED",
             "message": "Service Worker: ✓, Manifest: ✓"
           },
           {
-            "name": "搜索功能",
+            "name": "Search function",
             "status": "PASSED",
-            "message": "检测到搜索相关功能"
+            "message": "Search related functions detected"
           },
           {
-            "name": "食谱数据库功能",
+            "name": "Spectrum database function",
             "status": "PASSED",
-            "message": "检测到食谱相关代码"
+            "message": "Spectrum-related code detected"
           },
           {
-            "name": "Chris P计时器功能",
+            "name": "Chris PTimer function",
             "status": "PASSED",
-            "message": "检测到计时器相关代码"
+            "message": "Timer-related code detected"
           }
         ],
         "summary": {
@@ -450,39 +450,39 @@
       }
     },
     "performance": {
-      "name": "性能测试",
+      "name": "Performance test",
       "status": "WARNING",
       "details": {
         "tests": [
           {
-            "name": "主页文件大小",
+            "name": "Home page file size",
             "status": "WARNING",
-            "message": "81.5KB (限制: 50KB)"
+            "message": "81.5KB (Limits: 50KB)"
           },
           {
-            "name": "JavaScript文件大小",
+            "name": "JavaScriptFile Size",
             "status": "PASSED",
-            "message": "27.0KB (限制: 30KB)"
+            "message": "27.0KB (Limits: 30KB)"
           },
           {
-            "name": "CSS文件大小",
+            "name": "CSSFile Size",
             "status": "PASSED",
-            "message": "7.7KB (限制: 15KB)"
+            "message": "7.7KB (Limits: 15KB)"
           },
           {
-            "name": "API数据文件大小",
+            "name": "APIData File Size",
             "status": "PASSED",
-            "message": "10.0KB (限制: 20KB)"
+            "message": "10.0KB (Limits: 20KB)"
           },
           {
-            "name": "图片文件数量",
+            "name": "Number of Photo Files",
             "status": "PASSED",
-            "message": "发现 4 个图片文件"
+            "message": "Found 4 Picture file"
           },
           {
-            "name": "外部依赖数量",
+            "name": "Quantity of external dependency",
             "status": "PASSED",
-            "message": "6 个外部脚本, 2 个外部样式"
+            "message": "6 External script, 2 External Style"
           }
         ],
         "summary": {
@@ -492,44 +492,44 @@
       }
     },
     "seo": {
-      "name": "SEO优化测试",
+      "name": "SEOOptimizing testing",
       "status": "PASSED",
       "details": {
         "tests": [
           {
-            "name": "robots.txt 文件",
+            "name": "robots.txt Documentation",
             "status": "PASSED",
-            "message": "文件存在"
+            "message": "File Exists"
           },
           {
-            "name": "sitemap.xml 文件",
+            "name": "sitemap.xml Documentation",
             "status": "PASSED",
-            "message": "文件存在"
+            "message": "File Exists"
           },
           {
-            "name": "llms.txt 文件",
+            "name": "llms.txt Documentation",
             "status": "PASSED",
-            "message": "文件存在"
+            "message": "File Exists"
           },
           {
-            "name": "manifest.json 文件",
+            "name": "manifest.json Documentation",
             "status": "PASSED",
-            "message": "文件存在"
+            "message": "File Exists"
           },
           {
-            "name": "HTML Meta标签",
+            "name": "HTML MetaLabel",
             "status": "PASSED",
             "message": "Title: ✓, Description: ✓, Keywords: ✓, OG: ✓, Twitter: ✓"
           },
           {
-            "name": "结构化数据",
+            "name": "Structured Data",
             "status": "PASSED",
-            "message": "检测到JSON-LD结构化数据"
+            "message": "DetectedJSON-LDStructured Data"
           },
           {
-            "name": "语义HTML标签",
+            "name": "SemanticHTMLLabel",
             "status": "PASSED",
-            "message": "使用了语义HTML5标签"
+            "message": "Use semantics.HTML5Label"
           }
         ],
         "summary": {
@@ -542,15 +542,15 @@
   "recommendations": [
     {
       "priority": "MEDIUM",
-      "category": "性能测试",
-      "issue": "性能测试测试有警告",
-      "suggestion": "建议优化性能测试相关功能以提升网站质量"
+      "category": "Performance test",
+      "issue": "The performance test was warned.",
+      "suggestion": "It is recommended that performance testing be optimized to improve website quality"
     },
     {
       "priority": "MEDIUM",
-      "category": "性能优化",
-      "issue": "网站性能可以进一步优化",
-      "suggestion": "考虑压缩图片、启用Gzip压缩、使用CDN加速等优化措施"
+      "category": "Performance optimization",
+      "issue": "Website performance can be further optimized",
+      "suggestion": "Consider compressing pictures, enablingGzipCompress, useCDNOptimization measures such as acceleration"
     }
   ],
   "deploymentReadiness": false

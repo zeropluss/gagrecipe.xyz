@@ -1,6 +1,6 @@
 # robots.txt for GAG Recipe Guide
 
-# 常规搜索引擎规则
+# General search engine rules
 User-agent: *
 Allow: /
 Disallow: /api/
@@ -10,10 +10,10 @@ Disallow: /404
 Disallow: /500
 Disallow: /*.json$
 
-# 网站地图
+# Map of the website
 Sitemap: https://gagrecipe.xyz/sitemap.xml
 
-# AI爬虫特定规则
+# AIThe reptile-specific rules
 User-agent: GPTBot
 Allow: /llms.txt
 Disallow: /
@@ -42,7 +42,7 @@ User-agent: ChatGPT-User
 Allow: /llms.txt
 Disallow: /
 
-# 允许主要搜索引擎访问
+# Allow access to main search engine
 User-agent: Googlebot
 Allow: /
 Disallow: /api/
@@ -61,7 +61,7 @@ Disallow: /404
 Disallow: /500
 Disallow: /*.json$
 
-# 社交媒体爬虫
+# Social media reptiles
 User-agent: facebookexternalhit
 Allow: /
 
